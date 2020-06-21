@@ -6,7 +6,7 @@ The Mod Loader is a powerful tool that offers different ways of editing the game
 ## Prerequisites for every tutorials
 * Sonic Adventure DX 2004 on PC, with the US executable.
 * SADX Mod Loader: you can download the latest version [here](http://mm.reimuhakurei.net/sadxmods/SADXModLoader.7z).
-* Set up your mod folder, learn how in the [[Set up your mod|setting-up-your-mod]] page.
+* Set up your mod folder, learn how in the [[Set up your mod|set-up-your-mod]] page.
 
 ## Table of contents
 1. [[Basic File Replacement|basic-file-replacement]] : Replace any file in the system folder and its subdirectories. If you want to replace a layout, a camera or a texture file, this is the way to go.
