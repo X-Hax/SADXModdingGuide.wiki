@@ -168,14 +168,38 @@ extern "C"
 
 	__declspec(dllexport) void __cdecl OnInput()
 	{
-		// Executed when an input is pressed or held
+		// Executed before the game processes input
+	}
+
+	__declspec(dllexport) void __cdecl OnControl()
+	{
+		// Executed when the game processes input
 	}
 
 	__declspec(dllexport) void __cdecl OnRenderDeviceReset()
 	{
 		// Executed when the window size changes
 	}
+
+	__declspec(dllexport) void __cdecl OnRenderDeviceLost()
+	{
+		// Executed when the game fails to render the scene
+	}
+
+	__declspec(dllexport) void __cdecl OnRenderSceneStart()
+	{
+		// Executed before the game starts rendering the scene
+	}
+
+	__declspec(dllexport) void __cdecl OnRenderSceneEnd()
+	{
+		// Executed when the game finishes rendering the scene
+	}
 	
+	__declspec(dllexport) void __cdecl OnExit()
+	{
+		// Executed when the game is about to terminate
+	}
 	__declspec(dllexport) ModInfo SADXModInfo = { ModLoaderVer };
 }
 ```
