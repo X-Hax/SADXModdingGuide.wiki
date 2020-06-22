@@ -192,6 +192,6 @@ The DLL will be located in the Debug/Release folder at the root of your poject. 
 ![](https://user-images.githubusercontent.com/32032763/85241610-ac4d3580-b43c-11ea-8989-36e3477fbd04.jpg)
 ![](https://user-images.githubusercontent.com/32032763/85241611-ad7e6280-b43c-11ea-92e1-7563b0dea766.jpg)
 
-[Screenshot of the "basic" method result](https://user-images.githubusercontent.com/32032763/85241746-2b426e00-b43d-11ea-8d40-0d0b13eb40fc.jpg)
+[Screenshot of the result](https://user-images.githubusercontent.com/32032763/85241746-2b426e00-b43d-11ea-8d40-0d0b13eb40fc.jpg)
 
 **Important:** If you want to release your mod, be sure to set the build mode to "Release" as only people with the debugger will be able to run the application, and it will be unoptimized.
