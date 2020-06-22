@@ -8,10 +8,10 @@ While Mod Loader allows easy replacement of gamefiles and modification of some d
 * Modifying the game's code freely. While it is possible to do that using the Mod Loaders' Codes.lst system, editing values is easier in code.
 * Load custom models and create custom object code. This is used extensively in [Heroes Conversion](https://github.com/kellsnc/sadx-heroes-mod), [Windy Valley Autodemo](https://github.com/ItsEasyActually/AutoDemo_WindyValley) or [SA2 Conversion](https://github.com/Sora-yx/SADX-SA2-Mod).
 * Create new levels from scratch, leaving sadx stages untouched.
-* Completely change SADX functions to replace existing ones
+* Completely change SADX functions to replace existing ones.
 * Create configurations for your mods, like the extremely configurable [Dreamcast Conversion](https://github.com/PiKeyAr/sadx_dreamcast)
 * Use Mod Loader features like HelperFunctions (set of tools to ensure compatibility between mods that edit similar data.)
-* Everything the Mod Loader allows you to do without dll mods
+* Everything the Mod Loader allows you to do without dll mods.
 * Do crazy things (see the github accounts of [MainMemory](https://github.com/MainMemory), [SonicFreak94](https://github.com/michael-fadely), [PkR](https://github.com/PiKeyAr), [ItsEasyActually](https://github.com/ItsEasyActually), [Sora](https://github.com/Sora-yx), [Exant](https://github.com/Exant64) or [Kell](https://github.com/kellsnc) to learn about the possibilities.)
 
 You should use DLL mods if you plan on doing more than replacing assets. If you just want to replace an existing level or character for example, use SA Tools and let it build the mod for you. If you want to make new set files, just put your new set file in your mod's system folder. If your mod doesn't need a dll, it should not use one.
@@ -27,7 +27,7 @@ In the installation configuration, click "Desktop Development with c++" and hit 
 _Note: if you don't want everything it gives you, you only need the toolkit (the latest is v142), the SDK and the debugger._
 
 ![GIF showing how to download c++ components into VS](https://user-images.githubusercontent.com/32032763/85238731-4490ed80-b430-11ea-9a9e-d51ab161ccb7.gif)
-* (optional) You can download [Git](https://git-scm.com/downloads) which will allow you to keep track of your changes or publish your code on github.
+* (optional) You can download either [Git](https://git-scm.com/downloads) (command line) which will allow you to keep track of your changes or publish your code on github.
 * (optional) If you have Visual Studio 2017 or lower, you can download the [GitHub Extension](https://marketplace.visualstudio.com/items?itemName=GitHub.GitHubExtensionforVisualStudio). It is by default on Visual Studio 2019.
 
 ## 2. Set up the DLL Project
@@ -47,18 +47,60 @@ If you're experienced with Visual Studio, just create an empty dll project, othe
 
 ![Example of step 3](https://user-images.githubusercontent.com/32032763/85239537-7015d700-b434-11ea-9e0c-6c5817cb415b.jpg)
 
-## 3. Set up the mod loader includes and libraries
+Navigate to the location you've chose for the project. The folder where the `.sln` file is is called the "Project folder", the subfolder containing the `.vcxproj`s files is called the "Solution folder".
 
-Now you have two choices. 
+## 3. (Optional) Use Git to control your source code
 
-* Set up a [basic project](#set-up-basic-mod-project) : access to all known sadx functions and variables, HelperFunctions. We won't be using Git, it will be easy and straightforward.
-* Set up a [full project](#set-up-full-mod-project-using-git) : access to all known sadx functions and variables, HelperFunctions, config files, model and animation file classes, history of your mod codebase, ability to publish your mod on GitHub, cleaner project, etc. We will use Git.
+Git allows you to keep an history of every commit you do. A commit is like a checkpoint. Whenever you've added a feature, you can commit it and it will be saved. That way, if you made a big mistake and do not know how to revert it, you can go back to a previous version of your codebase. You can also cancel modifications of a specific file. The other advantage of using git is that you'll be able to add your project to GitHub easily, and you'll be able to work with submodules: a way to always have the mod loader files up to date, and to not have local copies of outdated ones.
 
-If you just want to learn the basics of dll modding and see if you're able to do c++ mods, I recommend starting with a basic project. You will still be able to "upgrade" your project later or do a new one.
+### 3. a. Create your repository using the Visual Studio plugin (beginners)
 
-Note that by "basic" I mean easy and quick to do, it's not an official terminology or whatever.
+Installed by default in Visual Studio 2019, and available for download bellow this version, the Git plugin is in the bottom right-hand corner.
 
-### 3. a. Set up Basic Mod Project
+1. Click "Add to Source Control"
+
+![](https://user-images.githubusercontent.com/32032763/85297539-27e1cd80-b4a3-11ea-930e-b0c1a487c806.jpg)
+
+2. It's done, Visual Studio has created the gitignore and gitattributes files that prevent temporary files to be sent, and has pushed your project.
+3. You can now click on the Pen to push (save) modifications and on the up arrow to publish on GitHub.
+
+![](https://user-images.githubusercontent.com/32032763/85297541-287a6400-b4a3-11ea-90fb-9416bdbfca5c.jpg)
+
+### 3. b. Create your repository using Git commands
+
+1. Double click on `git-cmd.exe`.
+2. You need to do this only once ever, run `git config --global user.name "GITHUB NAME"` and `git config --global user.email "GIT EMAIL"`.
+3. Run `cd PathToYourModProjectFolder` (where the `.sln` file is.)
+4. Run `git init`.
+5. Download Visual Studio's[.gitignore](https://github.com/github/gitignore/blob/master/VisualStudio.gitignore) and [.gitattributes](https://github.com/alexkaratarakis/gitattributes/blob/master/VisualStudio.gitattributes). They must be named `.gitignore` and `.gitattributes` respectively and need to be in your project folder. Those files prevent temporary or useless files to be sent on GitHub, since they usually contain local information and since they are taking a lot of space.
+6. Add all modified files (in this case, every file) with `git add --all`.
+
+![](https://user-images.githubusercontent.com/32032763/85297546-2912fa80-b4a3-11ea-8a36-a600381b2e50.jpg)
+
+7. Create your first commit by running `git commit -m "Initial commit"`
+8. To publish on GitHub use:
+
+```
+git remote add origin TheUrlProvidedOnYourGitHubRepository
+git push origin master
+```
+
+And it is done. Now when you want to make a commit (or a checkpoint if you prefer), use this routine:
+
+```
+git add --all
+git commit -m "CommitName"
+git push origin master
+```
+
+## 4. Set up the mod loader includes and libraries
+
+* Set up a [basic project](#set-up-basic-mod-project) : if you are not using Git or don't want to use git submodules, follow this. It's also the fastest way, and what I recommend for beginners.
+* Set up a [full project](#set-up-full-mod-project-using-git) : if you are using Git, we can set up a working environment that can automatically retrieve Mod Loader updates, and prevent having to put Mod Loader files into your project.
+
+### 4. a. Set up Basic Mod Project (beginners)
+
+You now have 2 options:
 
 1. Download the [SADX Mod Loader source code](https://github.com/sonicretro/sadx-mod-loader) by clicking on "Clone" then "Download as ZIP"
 2. Navigate to `SADXModLoader\include` and extract its content to your solution folder (where `my-mod.vcxproj` is)
@@ -72,9 +114,31 @@ If compilation fails be sure that you are compiling in x86 mode (top panel), tha
 
 If it doesn't complain about anything, well done it's almost finished! You can jump to [Create the Entry Point](#create-the-entry-point).
 
-### 3. b. Set up Full Mod Project (using Git)
+Note that to use configuration files, we'll have to add includes from libmodutils and the IniFile and TextConv cpp files.
 
-## 4. Create the Entry Point
+### 4. b. Set up Full Mod Project (using Git)
+
+You need Git installed to do this, as the Visual Studio plugin does not support submodule addition.
+
+1. Run "git-cmd.exe"
+2. Type "cd PathToYourModProjectFolder"
+3. Type `git submodule add https://github.com/sonicretro/sadx-mod-loader`
+4. Type `git submodule update --init --recursive`<br>Your project now contains the Mod Loader files in `YourProjectFolder\sadx-mod-loader`!
+
+![](https://user-images.githubusercontent.com/32032763/85297543-287a6400-b4a3-11ea-8baf-f0f5ae45e61d.jpg)
+
+5. In Visual Studio, click "Project" (top panel) -> "Properties"
+5. a. Navigate to "C/C++" -> "General" -> "Additional Include Directories" and enter `$(ProjectDir)..\sadx-mod-loader\libmodutils;$(ProjectDir)..\sadx-mod-loader\mod-loader-common\ModLoaderCommon;$(ProjectDir)..\sadx-mod-loader\SADXModLoader\include`
+5. b. Navigate to "Linker -> "Input" -> "Additional Dependencies" and enter `$(ProjectDir)..\bin\ModLoaderCommon.lib;$(ProjectDir)..\bin\libmodutils.lib;%(AdditionalDependencies)`<br>
+There you go, you have every feature of the Mod Loader, you don't need to retrieve include files anymore.<br>
+If you are upgrading from the basic version, you can now delete the Mod Loader include files we've put into your solution folder.
+
+![](https://user-images.githubusercontent.com/32032763/85297804-86a74700-b4a3-11ea-9b03-3c5dc99b3556.jpg)
+
+6. In Visual Sutdio, open `pch.h` or `stdafx.h` depending on your environment, and add `#include "SADXModLoader.ini"` bellow the existing include.
+7. Build the solution ("Build" in the top panel -> "Build Solution") to check if it works, make sure you are in x86 mode (top panel.)
+
+## 5. Create the Entry Point
 
 In Visual Studio, add a new cpp file in the "Source Files" filter.
 
@@ -116,7 +180,7 @@ The way it works is simple: the Mod Loader loads your dll, and searches for the 
 
 To test if it works, you can add `Rings = 999` in OnFrames and it will, everyframe, set the number of Rings to `999`
 
-## 5. Add our DLL to the mod folder
+## 6. Add our DLL to the mod folder
 
 Now the last thing you need to do is add `DLLFile=DLLNAME.dll` to your mod.ini and the DLL in your mod folder. <br> 
 The DLL will be located in the Debug/Release folder at the root of your poject. Don't forget to enable the mod!
