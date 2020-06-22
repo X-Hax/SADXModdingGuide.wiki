@@ -1,4 +1,4 @@
-If you have [[set up your mod|setting-up-your-mod]], you should have a mod folder now. <br>
+If you have [[set up your mod|set-up-your-mod]], you should have a mod folder now. <br>
 First, create a "System" folder in your mod's folder, then do the following:
 
 1. Copy the file you want to edit
