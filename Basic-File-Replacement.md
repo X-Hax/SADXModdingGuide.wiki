@@ -12,4 +12,4 @@ If you want to edit a sound file, you must copy the file hierarchy: if you want 
 Note that the Mod Loader brings support to _every sound format_ supported by [Bass](http://www.un4seen.com) and [vgmstream](https://github.com/losnoco/vgmstream#supported-file-types) to BGM and Voices.
 Sound Effects are still limited to the original format, but you can skip the use of DAT archives using [[Sound Pack Replacement|sound-pack-replacement]].
 
-You can replace PVMs by editing them with Texture Editor (SA Tools) and saving them as PVM. However, this reduces the quality of your textures. If you want to use high quality textures, you can save them as PVMX and use [[Texture Pack Replacement|texture-pack-replacement]].
+You can replace PVMs by editing them with Texture Editor (SA Tools) and saving them as PVM. However, this reduces the quality of your textures. If you want to use high quality textures, you can save them as PVMX and use [[Texture Pack Replacement|texture-pack-replacement]] by placing them in `YOURMOD\textures`.
