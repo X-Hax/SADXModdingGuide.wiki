@@ -18,6 +18,8 @@ You should use DLL mods if you plan on doing more than replacing assets. If you 
 
 Most people think coding is complicated but it's alright. The SADX Modding scene as numerous open source mods online and a Discord server to help you. You can start by copying and editing existing mods to learn things, and little by little do your own things. We will go through the most basic way to set up a dll project, but know that you can [download source codes of existing mods](#download-a-dll-mod-source).
 
+**Note:** point _3_ and _4. b_ are entirely optional. The guide might seem long or complicated with these points, but they are just quality of life things for the future. You don't need them if you're just doing a test mod!
+
 # Set up a DLL Mod Project
 
 ## 1. Prerequisites
@@ -49,9 +51,11 @@ If you're experienced with Visual Studio, just create an empty dll project, othe
 
 Navigate to the location you've chose for the project. The folder where the `.sln` file is is called the "Project folder", the subfolder containing the `.vcxproj`s files is called the "Solution folder".
 
-## 3. (Optional) Use Git to control your source code
+## 3. _(Optional)_ Use Git to control your source code
 
 Git allows you to keep an history of every commit you do. A commit is like a checkpoint. Whenever you've added a feature, you can commit it and it will be saved. That way, if you made a big mistake and do not know how to revert it, you can go back to a previous version of your codebase. You can also cancel modifications of a specific file. The other advantage of using git is that you'll be able to add your project to GitHub easily, and you'll be able to work with submodules: a way to always have the mod loader files up to date, and to not have local copies of outdated ones.
+
+**Important:** this is not needed, you can jump to [setting up a basic project](#set-up-basic-mod-project-beginners) if you don't want to use Git. Git should be used if you want to make a big project, or if you want to publish the source code easily. If it's just a test mod, you can either set Git later, or don't set it at all!
 
 ### 3. a. Create your repository using the Visual Studio plugin (beginners)
 
@@ -95,12 +99,12 @@ git push origin master
 
 ## 4. Set up the mod loader includes and libraries
 
-* Set up a [basic project](#set-up-basic-mod-project) : if you are not using Git or don't want to use git submodules, follow this. It's also the fastest way, and what I recommend for beginners.
+You now have 2 options:
+
+* Set up a [basic project](#set-up-basic-mod-project-beginners) : if you are not using Git or don't want to use git submodules, follow this. It's also the fastest way, and what I recommend for beginners.
 * Set up a [full project](#set-up-full-mod-project-using-git) : if you are using Git, we can set up a working environment that can automatically retrieve Mod Loader updates, and prevent having to put Mod Loader files into your project.
 
 ### 4. a. Set up Basic Mod Project (beginners)
-
-You now have 2 options:
 
 1. Download the [SADX Mod Loader source code](https://github.com/sonicretro/sadx-mod-loader) by clicking on "Clone" then "Download as ZIP"
 2. Navigate to `SADXModLoader\include` and extract its content to your solution folder (where `my-mod.vcxproj` is)
