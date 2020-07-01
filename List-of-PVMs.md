@@ -1,4 +1,7 @@
-The following table lists all PVMs found in the game's system folder. The PVMs listed as `(Dreamcast)` are not used in SADX.
+The following table lists all PVMs found in the game's system folder. 
+
+Files listed as `(Dreamcast)` are not used in SADX. Files listed as `(DX)` are not used in the Dreamcast version.
+
 | PVM file name              | Description                                                                      |
 |----------------------------|----------------------------------------------------------------------------------|
 | A\_HEAD                    | Unused / Amy's talking head                                                      |
