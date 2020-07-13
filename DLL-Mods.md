@@ -139,7 +139,7 @@ If you are upgrading from the basic version, you can now delete the Mod Loader i
 
 ![](https://user-images.githubusercontent.com/32032763/85297804-86a74700-b4a3-11ea-9b03-3c5dc99b3556.jpg)
 
-6. In Visual Sutdio, open `pch.h` or `stdafx.h` depending on your environment, and add `#include "SADXModLoader.ini"` bellow the existing include.
+6. In Visual Sutdio, open `pch.h` or `stdafx.h` depending on your environment, and add `#include "SADXModLoader.h"` bellow the existing include.
 7. Build the solution ("Build" in the top panel -> "Build Solution") to check if it works, make sure you are in x86 mode (top panel.)
 
 ## 5. Create the Entry Point
