@@ -111,10 +111,10 @@ You now have 2 options:
 
 ![Screenshot of the result of step 2](https://user-images.githubusercontent.com/32032763/85241482-43fe5400-b43c-11ea-8493-9d2d2ad5583a.jpg)
 
-3. In Visual Sutdio, open `pch.h` or `stdafx.h` depending on your environment, and add `#include "SADXModLoader.ini"` bellow the existing include.
+3. In Visual Sutdio, open `pch.h` or `stdafx.h` depending on your environment, and add `#include "SADXModLoader.h"` bellow the existing include.
 4. Build the solution ("Build" in the top panel -> "Build Solution") to check if it works.
 
-If compilation fails be sure that you are compiling in x86 mode (top panel), that `#include "SADXModLoader.ini"` is bellow everything and that in the properties of your project ("Project" in the top panel -> "Properties") you are using an existing SDK and toolset. If it tells you none exist, you need to modify your Visual Studio Installation.
+If compilation fails be sure that you are compiling in x86 mode (top panel), that `#include "SADXModLoader.h"` is bellow everything and that in the properties of your project ("Project" in the top panel -> "Properties") you are using an existing SDK and toolset. If it tells you none exist, you need to modify your Visual Studio Installation.
 
 If it doesn't complain about anything, well done it's almost finished! You can jump to [Create the Entry Point](#create-the-entry-point).
 
