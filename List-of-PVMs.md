@@ -676,5 +676,5 @@ Files listed as `(Dreamcast)` are not used in SADX. Files listed as `(DX)` are n
 | WINDY03                    | Windy Valley Act 3 \(Sonic/Tails\)                                               |
 | WING\_P                    | Pink Flicky \(Gamma\)                                                            |
 | WING\_T                    | Grey Flicky \(Beta\)                                                             |
-| YOUGAN\_ANIM               | Lava animation                                                                   |
+| YOUGAN\_ANIM               | Red Mountain lava textures                                                       |
 | ZOU                        | Elephant \(Chao animal\)                                                         |
