@@ -1,5 +1,5 @@
 This page lists all file formats/extensions and SA1 Dreamcast and SADX along with the tools to work with these files.
-| Name or extension       | Description                                                                                           | Tool(s)                                                                    |
+| Extension       | Description                                                                                           | Tool(s)                                                                    |
 | ----------------------- | ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
 | PVR                     | Dreamcast PowerVR texture                                                                             | Texture Editor, ArchiveTool, Puyo Tools, PVRViewer, WinPVR etc.            |
 | PVP                     | External palette for a PVR texture                                                                    | Puyo Tools                                                                 |
