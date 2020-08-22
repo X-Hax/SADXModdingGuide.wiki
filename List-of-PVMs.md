@@ -43,7 +43,7 @@ Files listed as `(Dreamcast)` are not used in SADX. Files listed as `(DX)` are n
 | AL\_ENT\_TITLE\_J\_TEX     | Japanese Chao Race entry headers \(DX\)                                          |
 | AL\_EYE                    | Chao Eyes \(DX\)                                                                 |
 | AL\_GARDEN00SS\_2D         | Chao Garden Sonic Team Website screen \(DX\)                                     |
-| AL\_ICON                   | The thing about the Chao's head \(DX\)                                           |
+| AL\_ICON                   | The thing above the Chao's head \(DX\)                                           |
 | AL\_JEWEL                  | Chao worn jewels \(DX\)                                                          |
 | AL\_MOUTH                  | Chao mouth textures \(DX\)                                                       |
 | AL\_OBJECT                 | Chao Fruits, seeds etc\. \(DX\)                                                  |
@@ -223,7 +223,7 @@ Files listed as `(Dreamcast)` are not used in SADX. Files listed as `(DX)` are n
 | EC\_EGGLIFT                | Unused                                                                           |
 | EC\_IKADA                  | Egg Carrier raft that takes you to the Mystic Ruins                              |
 | EC\_LIGHT                  | Egg Carrier 2 in Perfect Chaos cutscene                                          |
-| EC\_SEA                    | Sea textures for crashed Egg Carrier \(only the cloud texture is used DX\)       |
+| EC\_SEA                    | Sea textures for crashed Egg Carrier \(only the cloud texture is used in DX\)    |
 | EC\_SKY                    | Egg Carrier Skybox textures                                                      |
 | EC\_STATION                | Unused / Monorail station                                                        |
 | EC\_TARAI                  | Egg Carrier EGGMAN button puzzle                                                 |
