@@ -14,7 +14,11 @@ This page lists all file formats/extensions and SA1 Dreamcast and SADX along wit
 | NB                      | Models+animations binary                                                                              | SplitNB                                                                    |
 | PB                      | Dreamcast texture archive (headerless)                                                                | ArchiveTool                                                                |
 | DLL                     | Binaries containing models for characters, Adventure Fields, Chaos 0 and the Mystic Ruins Chao garden | Project Manager, Usplit                                                    |
-| BIN files               |                                                                                                       |                                                                            |
+
+
+**BIN files**
+| Name or extension       | Description                                                                                           | Tool(s)                                                                    |
+| ----------------------- | ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
 | SET\*.BIN               | Object layout for a level                                                                             | SADXLVL2, SETEdit, DXEdit etc.                                             |
 | SETMI\*.BIN             | Mission layout for a level                                                                            | SADXLVL2                                                                   |
 | PRMMI\*.BIN             | Mission parameters for a level                                                                        | SADXLVL2                                                                   |
