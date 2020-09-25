@@ -6,7 +6,7 @@
    * **[[TexturePack Replacement|Texture-Pack-Replacement]]**
    * **[[Sound Pack Replacement|sound-pack-replacement]]**
 * **[[Create Cheat Codes|cheat-code-mods]]**
-* **[[Crate a DLL Mod|Create-a-DLL-Mod]]**
+* **[[Create a DLL Mod|Create-a-DLL-Mod]]**
 
 **[[File formats|File-formats]]**
 
