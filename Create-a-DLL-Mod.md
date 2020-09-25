@@ -39,8 +39,8 @@ Navigate to the location you've chose for the project. The folder where the `.sl
 
 The Mod Loader includes contain the location of a lot of SADX functions and variables. Since this is a beginner guide, we will put the includes directly in the project, it will be enough for you. If you want to go further, I will do a tutorial on Git and project dependencies later on.
 
-1. Download the [SADX Mod Loader source code](https://github.com/sonicretro/sadx-mod-loader) by clicking on "Clone" then "Download as ZIP"
-2. Navigate to `SADXModLoader\include` and extract its content to your solution folder (where `my-mod.vcxproj` is)
+1. Open the `programming` folder that is in your game's folder (it is included with the [Mod Loader](https://github.com/sonicretro/sadx-mod-loader))
+2. Copy the files into your Solution folder (where `my-mod.vcxproj` is) <br> _Note that only the files in the screenshots are necessary, the rest is optional._
 
 ![Screenshot of the result of step 2](https://user-images.githubusercontent.com/32032763/85241482-43fe5400-b43c-11ea-8493-9d2d2ad5583a.jpg)
 
