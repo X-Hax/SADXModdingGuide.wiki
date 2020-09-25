@@ -8,9 +8,4 @@ This guide aims at explaining the different methods available to mod Sonic Adven
 * Set up your mod folder, learn how in the [[Set up your mod|set-up-your-mod]] page.
 
 ## Table of contents
-1. [[Basic File Replacement|basic-file-replacement]] : Replace any file in the system folder and its subfolders.
-2. [[Texture Pack Replacement|texture-pack-replacement]] : Replace PVMs (the texture pack format used by SADX) with PVMXs (a custom format by [SonicFreak94](https://github.com/michael-fadely)) which supports hd textures.
-3. [[Sound Pack Replacement|sound-pack-replacement]] : Replace DATs (the sound format used by SADX) with a folder structure (easier to manage.)
-4. [[Cheat Code Method|cheat-code-mods]] : Modify the game's code at load time with simple instructions, convenient for cheat codes.
-5. [[IniFile Method|inifile-mods]] : Replace data located in the game's code, without the need of code. These are done automatically by the build system of [SA Tools](https://github.com/sonicretro/sa_tools/tree/master/SA%20Tools).
-6. [[DLL Method|Create-a-DLL-Mod]] : An advanced method that let you edit the game's code, and run your own code.
+Please use the sidebar to navigate through this wiki.
