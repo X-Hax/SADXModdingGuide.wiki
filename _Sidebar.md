@@ -7,10 +7,11 @@
    * **[[Sound Pack Replacement|sound-pack-replacement]]**
 * **[[Create Cheat Codes|cheat-code-mods]]**
 * **[[Create a DLL Mod|Create-a-DLL-Mod]]**
+   * **[[Custom Objects|Custom-objects]]**
 
-**[[File formats|File-formats]]**
+**[[File Formats|File-formats]]**
 
-**[[Useful lists|useful-lists]]**
+**[[Useful Lists|useful-lists]]**
 
-* **[[List of PVM files|List-of-PVMs]]**
+* **[[List of PVM Files|List-of-PVMs]]**
 * **[[List of Cutscenes|List-of-cutscenes]]**
