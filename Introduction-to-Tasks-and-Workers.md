@@ -1,4 +1,4 @@
-# Introduction to Tasks and Workers
+# What are Tasks?
 
 Almost everything that happens or exists in the game (menus, characters, interactable objects, bosses etc.) is set up using structures called tasks (also known as `ObjectMaster` structures). As the game runs, it loops through a list of tasks that tell it what should happen every frame. Every time a new object is created, the game adds a task for it that remains on the task list until the object is deleted, either manually or automatically (e.g. when you leave the level where the object is). Tasks can also add or remove their own sub-tasks (child tasks), which execute together with the parent task and are removed when the parent task is removed.
 
