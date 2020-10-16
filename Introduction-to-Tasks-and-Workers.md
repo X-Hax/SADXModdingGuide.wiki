@@ -57,12 +57,25 @@ struct taskwk
   eventwk *ewp;                              // Event worker pointer
 };
 ```
-
 # Creating Tasks
 To create a new task, you need to call the function `CreateElementalTask` like this:
 ```
 task* obj = CreateElementalTask(LoadObjFlags, index, YourObjectLoadFunction);
 ```
+
+`LoadObjFlags` is an 8-bit integer that specifies flags which control memory allocation for workers. If you want your object to have a certain worker type, you need to include the flag bit for that worker.
+```
+enum LoadObj : __int8
+{
+  LoadObj_MotionWk = 0x1,
+  LoadObj_TaskWk   = 0x2,
+  LoadObj_ForceWk  = 0x4,
+  LoadObj_AnyWk    = 0x8,
+};
+```
+So if you need your task to have `taskwk` and `motionwk`, your `LoadObjFlags` would be 0x3, and if you want to load all workers, it would be 0xF. 
+For a basic interactable object you only need to set up a `taskwk`, so 0x2 is sufficient in most cases.
+
 `index` is an integer value from 0 to 7. It is used to control the order in which the game processes tasks. Up to 8 tasks can be processed at once. At the moment it is not clear whether this value has any real impact on how the task is executed. Here are some examples of how the game uses them:
 
 | Index | Used by                                                                          |
@@ -77,16 +90,3 @@ task* obj = CreateElementalTask(LoadObjFlags, index, YourObjectLoadFunction);
 | 7     | Child tasks                                                                      |
 
 In general, 2 or 3 should work just fine.
-
-`LoadObjFlags` is an 8-bit integer that specifies flags which control memory allocation for workers. If you want your object to have a certain worker type, you need to include the flag bits for that worker.
-```
-enum LoadObj : __int8
-{
-  LoadObj_MotionWk = 0x1,
-  LoadObj_TaskWk   = 0x2,
-  LoadObj_ForceWk  = 0x4,
-  LoadObj_AnyWk    = 0x8,
-};
-```
-So if you need your task to have `taskwk` and `motionwk`, your `LoadObjFlags` would be 0x3, and if you want to load all workers, it would be 0xF. 
-For a basic interactable object you only need to set up a `taskwk`, so 0x2 is sufficient in most cases.
