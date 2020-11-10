@@ -8,6 +8,7 @@
 * **[[Create Cheat Codes|cheat-code-mods]]**
 * **[[Create a DLL Mod|Create-a-DLL-Mod]]**
    * **[[Custom Objects|Custom-objects]]**
+   * **[[Tasks and Workers|Introduction-to-Tasks-and-Workers]]**
 
 **[[File Formats|File-formats]]**
 
