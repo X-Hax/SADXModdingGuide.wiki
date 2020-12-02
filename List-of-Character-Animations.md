@@ -308,7 +308,7 @@ Unused animations:
 ### Cutscene animations
 | ID CHRMODELS | Description |
 |-|-|
-|29 - 34|Kissing fists|
+|29 - 34|Upgrade animations (looking at fists)|
 |36|Climbing over something|
 |41|Interjection|
 |66|Hitting fists together (start)|
