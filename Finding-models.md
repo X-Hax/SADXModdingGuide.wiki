@@ -1,6 +1,6 @@
 This guide elaborates on different ways to find models in SA1 and SADX.
 
-# Where are the models?
+## Where are the models?
 Unlike many other games that store models in special archives or as separate files, Sonic Adventure has levels and models compiled directly into the game's code. This carried over to the ports too, and the file structure is different depending on the version of the game. In the case of the 2004 PC port, the majority of the game's levels and models are in `sonic.exe`, but some assets are also stored in DLL files in the `system` folder. If you're looking for something specific you need to know which file it is, so first let's have a look at the file structure.
 
 ### DLLs in the `system` folder
