@@ -1,4 +1,4 @@
-The following table lists all PVMs found in the game's system folder. 
+The following table lists all PVMs found in the game's `system` folder. 
 
 Files listed as `(Dreamcast)` are not used in SADX. Files listed as `(DX)` are not used in the Dreamcast version.
 
@@ -299,7 +299,7 @@ Files listed as `(Dreamcast)` are not used in SADX. Files listed as `(DX)` are n
 | ENDBG\_TAILS\_1            | Screenshots for Tails' credits                                                   |
 | ENDBG\_TAILS\_2            | Screenshots for Tails' credits                                                   |
 | ER\_9000\_EGGMANROBO       | Unused                                                                           |
-| EROBO                      | Zero boss \(DC version uses \.NB file\)                                          |
+| EROBO                      | Zero boss \(DC version uses \.PB file\)                                          |
 | EV\_ALIFE                  | Chao in Past cutscenes                                                           |
 | EV\_CHAOS0\_MANJU          | Chaos puddle in cutscenes                                                        |
 | EV\_CHAOS1                 | Chaos 1 in cutscenes                                                             |
