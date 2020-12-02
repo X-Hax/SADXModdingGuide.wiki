@@ -9,10 +9,10 @@ Characters are listed in their internal character index order:
 1. [Sonic (Metal/Super Sonic)](#sonic)
 2. [Eggman (unused)](#eggman)
 3. Tails
-4. Knuckles
+4. [Knuckles](#knuckles)
 5. [Tikal (unused)](#tikal)
 6. [Amy](#amy)
-7. Gamma
+7. [Gamma](#gamma)
 8. [Big](#big)
 
 ## Sonic
@@ -147,6 +147,68 @@ Sonic and Metal Sonic share the same actions, Metal Sonic being a reskin. Super 
 |10|KILL|Death|
 |11|EDIT|Debug|
 
+## Knuckles
+| ID | Dev name | Description |
+|-|-|-|
+|0 |INIT|Initialize|
+|1 |STND|Stand|
+|2 |WALK|Walk|
+|3 |1DWK|Path1|
+|4 |ROLL|Roll|
+|5 |1DSP|Path2|
+|6 |JUMP|Jump|
+|7 |SPRG|Spring|
+|8 |LNCH|Launched|
+|9 |FALL|Fall, jump cancel|
+|10|STOP|Brake|
+|11|GLID|Glide|
+|12|GTRN|Glide out of level boundaries|
+|13|PUSH|Push|
+|14|DAMG|Hurt, damage|
+|15|BACK|Unknown|
+|16|PLON|Object Control|
+|17|CRSH|Knocked back|
+|18|HMG0|Max Heat Attack|
+|19|DIGD|Dig (start)|
+|20|DIGU|Dig|
+|21|DIGT|Dig (jump off)|
+|22|DGX0|Cannot dig 1|
+|23|DGX1|Cannot dig 2|
+|24|CLIM|Climb|
+|25|CLIU|Climb end (reached the top)|
+|26|PUNC|Punch|
+|27|PICK|Pick object|
+|28|PUT_|Put object|
+|29|HOLD|Hold object|
+|30|TOCH|Hold tree|
+|31|HWLK|Walk with object|
+|32|THRW|Throw object|
+|33|HSTP|Brake with object|
+|34|HFLL|Fall with object|
+|35|HJMP|Jump with object|
+|36|HSPR|Spring with object|
+|37|HLNC|Launched with object|
+|38|PULL|Pull|
+|39|THRU|Throw object in air|
+|40|SHAK|Shaken|
+|41|ESHK|Shaken by enemy|
+|42|HGWT|On monkey bars|
+|43|HGGO|Moving on monkey bars|
+|44|LDWT|On ladder|
+|45|LDGO|Climbing ladder|
+|46|PNJP|Jumping from Jump Panel|
+|47|PNWT|Standing on Jump Panel|
+|48|ICED|Frozen|
+|49|EVENT|Event|
+|50|DOZA|Drowning|
+|51|KILL|Death|
+|52|S3A2_CART|Bumper Car|
+|53|CNADE_START|Pet chao (start)|
+|54|CNADE_LOOP|Pet chao|
+|55|CNADE_END|Pet chao (release)|
+|56|CFUE|Whistle|
+|57|EDIT|Debug|
+
 ## Amy
 | ID | Dev name | Description |
 |-|-|-|
@@ -205,19 +267,84 @@ Sonic and Metal Sonic share the same actions, Metal Sonic being a reskin. Super 
 |52|CFUE|Whistle|
 |53|EDIT|Debug|
 
+## Gamma
+| ID | Dev name | Description |
+|-|-|-|
+|0|INIT|Initialize|
+|1|STND|Stand|
+|2|WALK|Walk|
+|3|1DWK|Path|
+|4|JUMP|Jump|
+|5|SPRG|Spring|
+|6|LNCH|Launched|
+|7|FALL|Fall|
+|8|STOP|Brake|
+|9|PUSH|Push|
+|10|DAMG|Hurt, damage|
+|11|BACK|Unknown|
+|12|CRSH|Knocked back|
+|13|SLID|Slide|
+|14|PLON|ObjectControl|
+|15|PICK|Pick object|
+|16|PUT_|Put object|
+|17|HOLD|Hold object|
+|18|TOCH|Hold tree|
+|19|HWLK|Walk with object|
+|20|THRW|Throw object|
+|21|HSTP|Brake with object|
+|22|HFLL|Fall with object|
+|23|HJMP|Jump with object|
+|24|HSPR|Spring with object|
+|25|HLNC|Launched with object|
+|26|PULL|Pull|
+|27|THRU|Throw object in air|
+|28|SHAK|Shaken|
+|29|PJUMP|Unknown|
+|30|PHJMP|Unknown|
+|31|GRUN|Wheel mode|
+|32|GRNH|Unknown|
+|33|WRUN|Hover mode|
+|34|WRNH|Unknown|
+|35|WJMP|Hover jump|
+|36|WJPH|Unknown|
+|37|GJMP|Wheel jump|
+|38|GJPH|Unknown|
+|39|GSTP|Wheel brake|
+|40|GHST|Unknown|
+|41|AP_JUMP_I|Unknown|
+|42|AP_JUMP|Unknown|
+|43|AP_FALL|Unknown|
+|44|AP_HOVER|Unknown|
+|45|AP_CHG_R|Dashpanel wheel transition|
+|46|AP_CHG_W|Unknown|
+|47|LDWT|On ladder|
+|48|LDGO|Climbing ladder|
+|49|TIMEOVER1|Time Over 1|
+|50|TIMEOVER2|Time Over 2|
+|51|KILL|Death|
+|52|KIME|Winning pose|
+|53|CART|Bumper Car|
+|54|ESHK|Shaken (by Egg Keeper)|
+|55|CNADE_START|Pet chao (start)|
+|56|CNADE_LOOP|Pet chao|
+|57|CNADE_END|Pet chao (release)|
+|58|CFUE|Whistle|
+|59|EVENT|Event|
+|60|EDIT|Debug|
+
 ## Big
 | ID | Dev name | Description |
 |-|-|-|
-|0 |INIT|Initialize|
-|1 |STND|Stand|
-|2 |WALK|Walk|
-|3 |1DWK|Path1|
-|4 |JUMP|Jump|
-|5 |SPRG|Spring|
-|6 |LNCH|Launched|
-|7 |PARA|Thrown, paralyzed|
-|8 |FALL|Fall|
-|9 |STOP|Brake|
+|0|INIT|Initialize|
+|1|STND|Stand|
+|2|WALK|Walk|
+|3|1DWK|Path1|
+|4|JUMP|Jump|
+|5|SPRG|Spring|
+|6|LNCH|Launched|
+|7|PARA|Thrown, paralyzed|
+|8|FALL|Fall|
+|9|STOP|Brake|
 |10|PUSH|Push|
 |11|DAMG|Damage|
 |12|CRSH|Knocked back|
