@@ -1,0 +1,185 @@
+Character actions ("modes" for the game developers) are the main character states. They can be set without crashing the game, but they most will return to the normal state immediately.
+
+Pointers to the main characters data ("taskwk" for the game developers) are listed at `0x03B42E10`, one per player (8 players are possible internally, but only the first and second for the AI are used). The action is the very first byte that the pointer points to.
+
+In code, you can change the action by simply doing `EntityData1Ptrs[CharID]->Action = ActionID`. "EntityData1Ptrs" is actually what is at `0x03B42E10`.
+
+Characters are listed in their internal character index order:
+
+1. [Sonic (Metal/Super Sonic)](#sonic)
+2. Eggman (unused)
+3. Tails
+4. Knuckles
+5. [Tikal (unused)](#tikal)
+6. [Amy](#amy)
+7. Gamma
+8. Big
+
+## Sonic
+Sonic and Metal Sonic share the same actions, Metal Sonic being a reskin. Super Sonic is technically the same character object as well, but it has its own set of actions.
+
+| ID | Dev name | Description |
+|-|-|-|
+|0|INIT|Initialize|
+|1|STND|Stand|
+|2|WALK|Walk|
+|3|1DWK|Path1|
+|4|SPIN|Spindash|
+|5|SPDS|Roll|
+|6|LSDS|Light Speed Dash|
+|7|1DSP|Path2|
+|8|JUMP|Jump|
+|9|SPRG|Spring|
+|10|LNCH|Launched|
+|11|PARA|Thrown, paralyzed|
+|12|FALL|Fall|
+|13|STOP|Brake|
+|14|SPAT|Homing Attack|
+|15|PUSH|Push|
+|16|DAMG|Hurt, damage|
+|17|BACK|Unknown|
+|18|CRSH|Knocked back|
+|19|SLID|Slide|
+|20|PLON|ObjectControl|
+|21|PICK|Pick object|
+|22|PUT_|Put object|
+|23|HOLD|Hold object|
+|24|TOCH|Hold tree|
+|25|HWLK|Walk with object|
+|26|THRW|Throw object|
+|27|HSTP|Brake with object|
+|28|HFLL|Fall with object|
+|29|HJMP|Jump with object|
+|30|HSPR|Spring with object|
+|31|HLNC|Launched with object|
+|32|PULL|Pull|
+|33|THRU|Throw object in air|
+|34|SHAK|Shake tree|
+|35|ESHK|Shaken, nuzzle|
+|36|HGWT|On monkey bars|
+|37|HGGO|Moving on monkey bars|
+|38|LDWT|On ladder|
+|39|LDGO|Climbing ladder|
+|40|PNJP|Jumping from Jump Panel|
+|41|PNWT|Standing on Jump Panel|
+|42|CAPT|Captured|
+|43|ICED|Frozen|
+|44|LSA_|Light Speed Attack|
+|45|S3A2_CART|Bumper Car|
+|46|S4A2_WALK|SH: Run down building|
+|47|S4A2_SPDS|SH: Roll down building|
+|48|S4A2_FALL|SH: Fall while running down building|
+|49|S4A2_JUMP|SH: Jump while running down building|
+|50|S4A2_CRSH|SH: Hurt while running down building|
+|51|S6A1_WAIT|Unknown level action (stand)|
+|52|S6A1_SLID|Unknown level action (slide)|
+|53|S6A1_LROT|Unknown level action (left)|
+|54|S6A1_RROT|Unknown level action (right)|
+|55|S8A2_WAIT|IC: Hang on icicle|
+|56|S8A2_SLIP|IC: Slip off icicle|
+|57|S8A2_LROT|IC: Move left around icicle|
+|58|S8A2_RROT|IC: Move right around icicle|
+|59|S8A2_JUMP|IC: Jump off icicle|
+|60|S8A2_CLMB|IC: Climb up icicle|
+|61|S8A2_FLY_|IC: Launch off icicle|
+|62|S8A3_SLID|Board slide|
+|63|S8A3_FSLD|Board slide faster|
+|64|S8A3_BRAK|Board break|
+|65|S8A3_FALL|Board fall|
+|66|S8A3_JUMP|Board jump|
+|67|S8A3_SPEC|Board trick launch|
+|68|S8A3_CRSH|Board hurt|
+|69|S9A1_PINB|Pinball mode|
+|70|S9A1_PINF|Pinball falling|
+|71|CNADE_START|Pet chao (start)|
+|72|CNADE_LOOP|Pet chao|
+|73|CNADE_END|Pet chao (release)|
+|74|CFUE|Whistle|
+|75|STND|Super Sonic Stand|
+|76|WALK|Super Sonic Walk|
+|77|1DWK|Super Sonic Path|
+|78|FALL|Super Sonic Fall|
+|79|LNCH|Super Sonic Launched|
+|80|SPRG|Super Sonic Spring|
+|81|SPAT|Super Sonic Homing Attack|
+|82|JUMP|Super Sonic Jump|
+|83|POSE|Showering|
+|84|EVENT|Event|
+|85|DOZA|Drowning|
+|86|KILL|Death|
+|87|EDIT|Debug|
+
+## Tikal
+| ID | Dev name | Description |
+|-|-|-|
+|0|INIT|Initialize|
+|1|STND|Stand|
+|2|WALK|Walk|
+|3|JUMP|Jump|
+|4|SPRG|Spring|
+|5|LNCH|Launched|
+|6|FALL|Fall|
+|7|STOP|Brake|
+|8|PLON|ObjectControl|
+|9|EVENT|Event|
+|10|KILL|Death|
+|11|EDIT|Debug|
+
+## Amy
+| ID | Dev name | Description |
+|-|-|-|
+|0|INIT|Initialization|
+|1|STND|Stand|
+|2|WALK|Walk|
+|3|1DWK|Path1|
+|4|1DSP|Path2|
+|5|JUMP|Jump|
+|6|SPRG|Spring|
+|7|LNCH|Launched|
+|8|FALL|Fall|
+|9|STOP|Brake|
+|10|PUSH|Push|
+|11|DAMG|Damage|
+|12|BACK|Unknown|
+|13|PLON|ObjectControl|
+|14|CRSH|Knocked back|
+|15|HNDL|Handle|
+|16|BLNC|Balance (statue in Hot Shelter)|
+|17|DRTK|Put on barrel|
+|18|DROF|Put off barrel|
+|19|HAT_|Hammer Attack|
+|20|RHM_|Hammer Spin|
+|21|HMJ_|Hammer Jump|
+|22|FHM_|Air Hammer Attack|
+|23|PICK|Pick Object|
+|24|PUT_|Put Object|
+|25|HOLD|Hold Object|
+|26|TOCH|Hold tree|
+|27|HWLK|Walk with object|
+|28|THRW|Throw object|
+|29|HSTP|Brake with object|
+|30|HFLL|Fall with object|
+|31|HJMP|Jump with object|
+|32|HSPR|Spring with object|
+|33|HLNC|Launched with object|
+|34|PULL|Pull|
+|35|THRU|Throw object in air|
+|36|SHAK|Shaken (by Egg Keeper)|
+|37|ESHK|Shaken end|
+|38|HGWT|On monkey bars|
+|39|HGGO|Moving on monkey bars|
+|40|LDWT|On ladder|
+|41|LDGO|Climbing ladder|
+|42|PNJP|Jumping from Jump Panel|
+|43|PNWT|Standing on Jump Panel|
+|44|CAPT|Captured|
+|45|EVENT|Event|
+|46|DOZA|Drowning|
+|47|KILL|Death|
+|48|S3A2_CART|BumperCar|
+|49|CNADE_START|Pet chao (start)|
+|50|CNADE_LOOP|Pet chao|
+|51|CNADE_END|Pet chao (leave)|
+|52|CFUE|Whistle|
+|53|EDIT|Debug|
+
