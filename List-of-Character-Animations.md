@@ -64,8 +64,8 @@ Unused animations:
 |36|sonic.exe 0x3C5D528|Unknown|
 |37|43|Hurt|
 |38|9|Drowning|
-|39|?|Victory|
-|40|?|Victory -> Standing|
+|39|sonic.exe|Victory|
+|40|sonic.exe|Victory -> Standing|
 |41|0|Digging (begin)|
 |42|1|Digging (loop)|
 |43|2|Emerging from digging|
@@ -148,8 +148,8 @@ Unused animations:
 |36|Climbing over something|
 |41|Interjection|
 |66|Hitting fists together (start)|
-|67|Hitting fists together(loop)|
-|68|Hitting fists together(stop)|
+|67|Hitting fists together (loop)|
+|68|Hitting fists together (stop)|
 |80|Threatening pose (start)|
 |81|Threatening pose (loop)|
 |84|Walk|
