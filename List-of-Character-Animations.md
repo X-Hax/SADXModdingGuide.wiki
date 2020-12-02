@@ -15,8 +15,172 @@ Characters are listed in their internal character index order:
 7. [Gamma](#gamma)
 8. [Big](#big)
 
+## Sonic
+There is 146 animation entries for the player, and 147 different animations in the DLL.
+
+### Player animations
+**Sonic & Metal Sonic (SADX)**
+| ID INGAME | ID CHRMODELS | Description |
+|-|-|-|
+|0|1|Standing|
+|1|122|Standing -> Surf Stance|
+|2|123|Surf Stance|
+|3|2|Looking around|
+|4|120|Bored Comment|
+|5|121|Bored Comment 2|
+|6|120|Bored Comment 2 -> Standing|
+|7|96|Standing on upward slope|
+|8|97|Standing on downward slope|
+|9|3|Walk 1|
+|10|4|Walk 2|
+|11|5|Walk 3|
+|12|6|Run 1|
+|13|18|Run 2|
+|14|14|Jump (in air)/Spindash (on ground)|
+|15|14|Roll|
+|16|8|Spring flight|
+|17|9|Spring flight -> Falling|
+|18|10|Falling|
+|19|11|Landing|
+|20|7|Braking|
+|21|12|Push (start)|
+|22|13|Push (loop)|
+|23|116|Take damage|
+|24|117|Hurt landing|
+|25|7|Braking|
+|26|15|Caught in updraft|
+|27|16|Hit wall|
+|28|17|Hit wall recovery|
+|29|22|Uncurl from rolling|
+|30|20|Turn around|
+|31|19|Skidding on slope|
+|32|21|Spin Ball (no flash)|
+|33|23|Pick up object|
+|34|31|Object run|
+|35|32|Object stop|
+|36|33|Object turn around|
+|37|34|Object stand|
+|38|35|Object walk|
+|39|8|Trampoline Flight|
+|40|45|Trampoline Backflip|
+|41|8|Trampoline Flight 2|
+|42|46|Trampoline Flip 2|
+|43|8|Trampoline Flight 3|
+|44|44|Slip|
+|45|47|Landing on trampoline|
+|46|49|Slam into pillar/sign in Speed Highway 2|
+|47|50|Hanging from helicopter/pulley|
+|48|37|Pull|
+|49|36|Shake Tree|
+|50|124|Pick up object|
+|51|125|Shake object|
+|52|126|Stop shaking|
+|53|42|Standing -> Pick up|
+|54|43|Idle holding tree|
+|55|27|object jump|
+|56|28|object jump -> object fall|
+|57|29|Object fall|
+|58|30|Object landing|
+|59|38|Throw object|
+|60|39|Toss object|
+|61|40|Air throw|
+|62|41|Air toss|
+|63|23|Put object down|
+|64|119|Light dash flight|
+|65|48|Ready to pull and riding in bumper car/rollercoaster|
+|66|51|Climbing monkey bars|
+|67|53|Hold onto monkey bars (left arm forward)|
+|68|52|Hold onto monkey bars (right arm forward)|
+|69|93|Climbing ladder|
+|70|94|Shot from cannon|
+|71|95|Slipping on ice|
+|72|113|Jump panel flip|
+|73|114|Flight to next jump panel|
+|74|123|Standing on jump panel|
+|75|sonic.exe|Win level|
+|76|sonic.exe|Win -> Standing|
+|77|42|Standing -> holding tree/rocket|
+|78|43|holding tree/rocket|
+|79|99|Holding horizontal rocket|
+|80|98|Holding vertical rocket|
+|81|103|Captured by Egg Keeper|
+|82|116|Frozen by enemy (same as last frame of damage animation)|
+|83|14|Spin|
+|84|115|Breathe bubble|
+|85|127|Drowning|
+|86|116|Begin death animation (midair, same as taking damage)|
+|87|118|Death animation|
+|88|102|Sliding down water current|
+|89|106|Sky Deck grasping cylinder|
+|90|105|Sky Deck cylinder shimmy (Left)|
+|91|104|Sky Deck cylinder shimmy (Right)|
+|92|128|Slide down Sky Deck cylinder|
+|93|129|Slide down Sky Deck cylinder -> Sky Deck grasping cylinder|
+|94|91|Holding onto icicle|
+|95|92|Slipping on icicle|
+|96|87|Jumping from icicle|
+|97|88|Flight from icicle|
+|98|88|Latching onto icicle|
+|99|89|Moving left on icicle|
+|100|90|Moving right on icicle|
+|101|90|Climbing icicle|
+|102|62|Neutral on board|
+|103|58|Braking right on board|
+|104|59|Braking left on board|
+|105|61|Falling with board from jump|
+|106|60|Jumping with Board|
+|107|54|Lean right on board|
+|108|55|Lean left on board|
+|109|56|Hit on board (moving left to right)|
+|110|57|hit on board (moving right to left)|
+|111|64|Falling with board from uneven terrain|
+|112|65|Falling on board|
+|113|66|Hit on board|
+|114|67|Standing on board|
+|115|68|Losing balance on board|
+|116|69|Super-High Jump (Backflip)|
+|117|70|Super-High Jump (Sideflip)|
+|118|109|Super-High Jump (Sideflip with twist)|
+|119|109|Super-High Jump (Alternate Sideflip with twist)|
+|120|71|Ramp jump (horizontal spin)|
+|121|107|Ramp jump (short horizontal spin)|
+|122|108|Spin jump trick -> Falling on Board|
+|123|72|Ramp jump (grabbing board on the left)|
+|124|63|Crouch on board|
+|125|14|Spin (Pinball tables)|
+|126|135|Shower 1|
+|127|136|Shower 2|
+|128|137|Shower 3|
+|129|134|Shake off water|
+|130|145|Pet chao (SADX Only)|
+|131|146|Pet chao loop (SADX Only)|
+|132|147|Stop petting chao (SADX Only)|
+|133|148|Whistle (SADX Only)|
+|146|0|Metal Sonic Hover (SADX Only)|
+
+**Super Sonic**
+| ID INGAME SADX | ID IG DREAMCAST | ID CHRMODELS | Description |
+|-|-|-|-|
+|134|130|130|Standing|
+|135|131|131|Standing->Moving 1|
+|136|132|132|Moving 1|
+|137|133|133|Moving 2|
+|138|134|133|Moving 3|
+|139|135|138|Spring Flight|
+|140|136|139|Spring Flight->Falling|
+|141|137|140|Falling|
+|142|138|141|Landing|
+|143|139|143|Victory|
+|144|140|144|Victory->Standing|
+|145|141|142|Jumping
+
+### Cutscene animations
+| ID CHRMODELS | Description |
+|-|-|
+| | |
+
 ## Knuckles
-There is 115 animation entry in the InGame list, for 89 different animations in the DLL.
+There is 115 animation entries for players, for 89 different animations in the DLL.
 
 Unused animations:
 * Slot 9 in CHRMODELS is empty
