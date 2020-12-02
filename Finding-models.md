@@ -157,6 +157,7 @@ All binaries except `1ST_READ.BIN` are PRS compressed. The following stage files
 | MINICART  | C900000  | Twinkle Circuit                         |
 | SBOARD    | C900000  | Sand Hill                               |
 | SHOOTING  | C900000  | Sky Chase                               |
+| EV....    | CB80000  | Cutscenes                               |
 | A\_MOT    | CC00000  | Amy’s animations                        |
 | B\_MOT    | CC00000  | Big's animations                        |
 | E\_MOT    | CC00000  | Gamma's animations                      |
