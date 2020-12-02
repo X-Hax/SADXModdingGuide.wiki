@@ -8,7 +8,7 @@ Characters are listed in their internal character index order:
 
 1. [Sonic (Metal/Super Sonic)](#sonic)
 2. [Eggman (unused)](#eggman)
-3. Tails
+3. [Tails](#tails)
 4. [Knuckles](#knuckles)
 5. [Tikal (unused)](#tikal)
 6. [Amy](#amy)
@@ -131,21 +131,77 @@ Sonic and Metal Sonic share the same actions, Metal Sonic being a reskin. Super 
 |16|KILL|Death|
 |17|EDIT|Debug|
 
-## Tikal
+## Tails
 | ID | Dev name | Description |
 |-|-|-|
 |0|INIT|Initialize|
 |1|STND|Stand|
 |2|WALK|Walk|
-|3|JUMP|Jump|
-|4|SPRG|Spring|
-|5|LNCH|Launched|
-|6|FALL|Fall|
-|7|STOP|Brake|
-|8|PLON|ObjectControl|
-|9|EVENT|Event|
-|10|KILL|Death|
-|11|EDIT|Debug|
+|3|1DWK|Path1|
+|4|ROLL|Roll|
+|5|1DSP|Path2|
+|6|JUMP|Jump|
+|7|SPRG|Spring|
+|8|LNCH|Launched|
+|9|PARA|Paralized|
+|10|FALL|Fall, jump cancel|
+|11|STOP|Brake|
+|12|PUSH|Push|
+|13|DAMG|Damage|
+|14|BACK|Unknown|
+|15|FLY_|Fly|
+|16|CRSH|Knocked back|
+|17|SLID|Slide|
+|18|PLON|ObjectControl|
+|19|TIRE|Tired|
+|20|TATK|Tail attack|
+|21|PICK|Pick object|
+|22|PUT_|Put object|
+|23|HOLD|Hold object|
+|24|TOCH|Hold tree|
+|25|HWLK|Walk with object|
+|26|THRW|Throw object|
+|27|HSTP|Brake with object|
+|28|HFLL|Fall with object|
+|29|HJMP|Jump with object|
+|30|HSPR|Spring with object|
+|31|HLNC|Launched with object|
+|32|PULL|Pull|
+|33|THRU|Throw object in air|
+|34|SHAK|Shaken|
+|35|ESHK|Shaken by object|
+|36|HGWT|On monkey bars|
+|37|HGGO|Moving on monkey bars|
+|38|LDWT|On ladder|
+|39|LDGO|Climbing ladder|
+|40|PNJP|Jumping from Jump Panel|
+|41|PNWT|Standing on Jump Panel|
+|42|CAPT|Captured|
+|43|S3A2_CART|Bumper Car|
+|44|S6A1_WAIT|Unknown level action (stand)|
+|45|S6A1_SLID|Unknown level action (slide)|
+|46|S6A1_LROT|Unknown level action (left)|
+|47|S6A1_RROT|Unknown level action (right)|
+|48|S8A3_SLID|Board slide|
+|49|S8A3_FSLD|Board slide faster|
+|50|S8A3_BRAK|Board brake|
+|51|S8A3_FALL|Board fall|
+|52|S8A3_JUMP|Board jump|
+|53|S8A3_SPEC|Board trick|
+|54|S8A3_CRSH|Board hurt|
+|55|S9A1_PINB|Pinball mode|
+|56|S9A1_PINF|Pinball fall|
+|57|POSE|Shower (incomplete)|
+|58|EVENT|Event|
+|59|DOZA|Drowning|
+|60|KILL|Death|
+|61|PROP|Dash Hoop|
+|62|KIME|Won/lost level|
+|63|CNADE_START|Pet chao (start)|
+|64|CNADE_LOOP|Pet chao|
+|65|CNADE_END|Pet chao (release)|
+|66|CFUE|Whistle|
+|67|EDIT|Debug|
 
 ## Knuckles
 | ID | Dev name | Description |
@@ -208,6 +264,22 @@ Sonic and Metal Sonic share the same actions, Metal Sonic being a reskin. Super 
 |55|CNADE_END|Pet chao (release)|
 |56|CFUE|Whistle|
 |57|EDIT|Debug|
+
+## Tikal
+| ID | Dev name | Description |
+|-|-|-|
+|0|INIT|Initialize|
+|1|STND|Stand|
+|2|WALK|Walk|
+|3|JUMP|Jump|
+|4|SPRG|Spring|
+|5|LNCH|Launched|
+|6|FALL|Fall|
+|7|STOP|Brake|
+|8|PLON|ObjectControl|
+|9|EVENT|Event|
+|10|KILL|Death|
+|11|EDIT|Debug|
 
 ## Amy
 | ID | Dev name | Description |
