@@ -1,4 +1,4 @@
-Character actions ("modes" for the game developers) are the main character states. They can be set without crashing the game, but they most will return to the normal state immediately.
+Character actions ("modes" for the game developers) are the main character states. They can be set without crashing the game, but most will return to the normal state immediately because of failsafes.
 
 Pointers to the main characters data ("taskwk" for the game developers) are listed at `0x03B42E10`, one per player (8 players are possible internally, but only the first and second for the AI are used). The action is the very first byte that the pointer points to.
 
