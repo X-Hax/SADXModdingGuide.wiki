@@ -1,7 +1,7 @@
 This guide elaborates on different ways to find models in SA1 and SADX.
 
 # Where are the models?
-Unlike many other games that store models in special archives or as separate files, the Dreamcast version of SA1 has levels and models compiled directly into the game's code, so each of the level binaries contains the models used in the level, and `1st_read.bin` contains common object models and characters. This carried over to the ports too, and the file structure is different depending on the version of the game. In the case of the 2004 PC port, the majority of the game's levels and models are in `sonic.exe`, but some assets are also stored in DLL files in the `system` folder. If you're looking for something specific you need to know which file it is, so first let's have a look at the file structure.
+Unlike many other games that store models in special archives or as separate files, Sonic Adventure has levels and models compiled directly into the game's code. This carried over to the ports too, and the file structure is different depending on the version of the game. In the case of the 2004 PC port, the majority of the game's levels and models are in `sonic.exe`, but some assets are also stored in DLL files in the `system` folder. If you're looking for something specific you need to know which file it is, so first let's have a look at the file structure.
 
 ### DLLs in the `system` folder
 | File                               | Contents                                           |
@@ -30,12 +30,12 @@ Before you can work with the models, you need to extract ("split") them from the
 ![image](https://user-images.githubusercontent.com/23312549/100864438-54c9f000-34d9-11eb-8b07-cae58521ee4b.png)
 ![image](https://user-images.githubusercontent.com/23312549/100864526-732feb80-34d9-11eb-8813-fb17661d853a.png)
 
-3. Run the batch file `splitall.bat` in `SATools\SADXPC`. This batch file extracts models from the EXE and all DLLs. If you're only interested in the EXE, run `splitsonic.bat`. There are also batch files for individual DLLs if you want to run them separately.
-The split data will be in the `output` folder. Each DLL has its individual subfolder, while stuff in `sonic.exe` is spread out throughout the main folder.
+3. Run the batch file `splitall.bat` in `SATools\SADXPC`. This batch file extracts models from the EXE and all DLLs. If you're only interested in the EXE, run `splitsonic.bat`. There are also batch files for individual DLLs if you want to split them separately.
+The split data will be in the `output` folder. Each DLL has its individual subfolder, while the data from `sonic.exe` is spread out throughout the main folder.
 
 ![image](https://user-images.githubusercontent.com/23312549/100866359-e175ad80-34db-11eb-8763-d1909b17ccf1.png)
 
-4. To find models in the DLLs, locate the corresponding subfolder in split data (such as `ADV00MODELS` for Station Square) and look through the subfolder with the name ending with `_OBJECTS`, `_MODELS` or `_ACTIONS`. Unfortunately there are no labels for DLL models at the moment, so you have to look through all of them. The models extracted from the EXE are labelled for the most part. To find models in the EXE, look through the remainder of the subfolders.
+4. To find models in the DLLs, go to the corresponding folder in split data (such as `ADV00MODELS` for Station Square) and look through subfolders with names ending with `_OBJECTS`, `_MODELS` or `_ACTIONS`. Unfortunately there are no labels for DLL models at the moment, so you have to look through all of them. The models extracted from the EXE are labelled for the most part. To find models in the EXE, look through the remainder of the folders in split data.
 
 SA Tools and split data are works in progress. Folder structure of split data may change over time, and not all models from `sonic.exe` are included in it. If the model you're looking for isn't included in split data, you can use other ways to find it. Some of such ways are described below.
 
@@ -62,7 +62,7 @@ Double click the function to jump to it. If you see assembly, press TAB to see p
 
 ![image](https://user-images.githubusercontent.com/23312549/100869887-12a4ac80-34e1-11eb-9754-0c7dcdf8387c.png)
 
-`YASI2_OBJECT` is the model we're looking for. Click the label to jump to its address.
+If you see a label that ends with `_MODEL` or `_OBJECT`, this is it. Here, `YASI2_OBJECT` is the model we're looking for. Click the label to jump to its address.
 
 ![image](https://user-images.githubusercontent.com/23312549/100869962-2ea84e00-34e1-11eb-85c2-449f60b95a38.png)
 
@@ -70,7 +70,7 @@ Double click the function to jump to it. If you see assembly, press TAB to see p
 
 * Memory address = file address + key. The key for `sonic.exe` is `0x400000`. Therefore, `103ED2C` in the disassembly is `C3ED2C` in the EXE. While `C3ED2C` is the offset in the actual file (e.g. if you open it in a HEX editor), you can use either address in SAMDL.
 
-Luckily the object's display code is reusing another object's code and only swaps the model, so we can see it right away. However, in most cases display code looks more like this:
+Luckily `YASI2`'s display code is reusing another object's code and only swaps the model, so we could see it right away. However, in most cases display code looks more like this:
 
 ![image](https://user-images.githubusercontent.com/23312549/100870213-99f22000-34e1-11eb-9f95-010590df1e2b.png)
 
@@ -78,7 +78,7 @@ Models are drawn using a variety of draw functions, which you can identify by su
 
 ![image](https://user-images.githubusercontent.com/23312549/100870858-a9be3400-34e2-11eb-9199-ba52051fbed3.png)
 
-There are two models in this case: one at `0x10C7FF0` and one at `0x10C8058`. We open them in SAMDL like this:
+There are two models in this case: one at `0x10C7FF0` and one at `0x10C8058`. They aren't labelled but we can still open them in SAMDL like this:
 
 ![image](https://user-images.githubusercontent.com/23312549/100871512-c1e28300-34e3-11eb-843b-b85efbc0e81d.png)
 
