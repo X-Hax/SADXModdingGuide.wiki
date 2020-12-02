@@ -1,7 +1,7 @@
 This guide elaborates on different ways to find models in SA1 and SADX.
 
 ## Where are the models?
-Unlike many other games that store models in special archives or as separate files, Sonic Adventure has levels and models compiled directly into the game's code. This carried over to the ports too, and the file structure is different depending on the version of the game. In the case of the 2004 PC port, the majority of the game's levels and models are in `sonic.exe`, but some assets are also stored in DLL files in the `system` folder. If you're looking for something specific you need to know which file it is, so first let's have a look at the file structure.
+Unlike many other games that store models in special archives or as separate files, Sonic Adventure has levels and models compiled directly into the game's code. This carried over to the ports too, and the file structure is different depending on the version of the game. In the 2004 PC port, the majority of levels and models are in `sonic.exe`, but some assets are also stored in DLL files in the `system` folder. If you're looking for something specific you need to know which file it is, so first let's have a look at the file structure.
 
 ### DLLs in the `system` folder
 | File                               | Contents                                           |
@@ -88,7 +88,7 @@ There are two models in this case: one at `0x10C7FF0` and one at `0x10C8058`. Th
 
 ## Finding models in the Dreamcast version - using split data
 The Dreamcast version also has split data in SA Tools. **Only version 1.005 is supported** (US with animated title screen, not European, Japanese or International). Before you can split data, you need to extract the image. You can use [GDROM Explorer](https://www.romhacking.net/utilities/1459/) for .GDI or CDI images, or [cdirip](https://github.com/jozip/cdirip), ISOBuster or UltraISO for CDI images.
-To extract models from the Dreamcast version, copy 1ST_READ.BIN and the SONICADV folder (just the PRS files is enough) to `SA Tools\SA1\data`. It should look like this:
+To extract models from the Dreamcast version, copy `1ST_READ.BIN` and the `SONICADV` folder (just the PRS and NB files is enough) to `SA Tools\SA1\data`. It should look like this:
 
 ![image](https://user-images.githubusercontent.com/23312549/100882194-3fad8b00-34f2-11eb-9d5a-9da2edfa4fae.png)
 ![image](https://user-images.githubusercontent.com/23312549/100882269-57850f00-34f2-11eb-8dfa-e87ed72abee5.png)
@@ -164,6 +164,8 @@ All binaries except `1ST_READ.BIN` are PRS compressed. The following stage files
 | K\_MOT    | CC00000  | Knuckles' animations                    |
 | S\_MOT    | CC00000  | Sonic's animations                      |
 | S\_SBMOT  | CB08000  | Snowboard animations \(Sonic\)          |
+
+* `S_SBMOT` contains the snowboard model. Other MOT files only contain animations. Their corresponding model files are in `1ST_READ`.
 
 ## Finding models in the Dreamcast version - Using the object scanner
 The object scanner is a command line program `ObjScan.exe` in SA Tools' `bin` folder. For ease of access, add this folder to your `PATH` environment variable in system settings. After doing that you will be able to launch the object scanner and other command line tools from any folder.
