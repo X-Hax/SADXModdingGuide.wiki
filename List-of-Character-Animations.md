@@ -16,8 +16,13 @@ Characters are listed in their internal character index order:
 8. [Big](#big)
 
 ## Knuckles
-There is 115 animation data in the InGame list, for 90 different animations in the DLL.
+There is 115 animation entry in the InGame list, for 89 different animations in the DLL.
 
+Unused animations:
+* Slot 9 in chrmodel is empty
+* Slot 38 looks like an early climbing animation
+
+### Player animations
 | ID INGAME | ID CHRMODELS | Description |
 |-|-|-|
 |0|82|Standing|
@@ -135,3 +140,17 @@ There is 115 animation data in the InGame list, for 90 different animations in t
 |112|87|Petting Chao|
 |113|88|Stop petting Chao|
 |114|89|Whistle|
+
+### Cutscene animations
+| ID CHRMODELS | Description |
+|-|-|
+|29 - 34|Kissing fists|
+|36|Climbing over something|
+|41|Interjection|
+|66|Hitting fists together (start)|
+|67|Hitting fists together(loop)|
+|68|Hitting fists together(stop)|
+|80|Threatening pose (start)|
+|81|Threatening pose (loop)|
+|84|Walk|
+|85|Falling, balancing arms & legs|
