@@ -7,13 +7,13 @@ In code, you can change the action by simply doing `EntityData1Ptrs[CharID]->Act
 Characters are listed in their internal character index order:
 
 1. [Sonic (Metal/Super Sonic)](#sonic)
-2. Eggman (unused)
+2. [Eggman (unused)](#eggman)
 3. Tails
 4. Knuckles
 5. [Tikal (unused)](#tikal)
 6. [Amy](#amy)
 7. Gamma
-8. Big
+8. [Big](#big)
 
 ## Sonic
 Sonic and Metal Sonic share the same actions, Metal Sonic being a reskin. Super Sonic is technically the same character object as well, but it has its own set of actions.
@@ -109,6 +109,28 @@ Sonic and Metal Sonic share the same actions, Metal Sonic being a reskin. Super 
 |86|KILL|Death|
 |87|EDIT|Debug|
 
+## Eggman
+| ID | Dev name | Description |
+|-|-|-|
+|0|INIT|Initialize|
+|1|STND|Stand|
+|2|WALK|Walk|
+|3|1DWK|Path1|
+|4|1DSP|Path2|
+|5|JUMP|Jump|
+|6|SPRG|Spring|
+|7|LNCH|Launch|
+|8|FALL|Fall|
+|9|STOP|Brake|
+|10|PUSH|Push|
+|11|DAMG|Hurt, damage|
+|12|BACK|Unknown|
+|13|PLON|ObjectControl|
+|14|CRSH|Knocked back|
+|15|EVENT|Event|
+|16|KILL|Death|
+|17|EDIT|Debug|
+
 ## Tikal
 | ID | Dev name | Description |
 |-|-|-|
@@ -176,10 +198,73 @@ Sonic and Metal Sonic share the same actions, Metal Sonic being a reskin. Super 
 |45|EVENT|Event|
 |46|DOZA|Drowning|
 |47|KILL|Death|
-|48|S3A2_CART|BumperCar|
+|48|S3A2_CART|Bumper Car|
 |49|CNADE_START|Pet chao (start)|
 |50|CNADE_LOOP|Pet chao|
 |51|CNADE_END|Pet chao (leave)|
 |52|CFUE|Whistle|
 |53|EDIT|Debug|
 
+## Big
+| ID | Dev name | Description |
+|-|-|-|
+|0 |INIT|Initialize|
+|1 |STND|Stand|
+|2 |WALK|Walk|
+|3 |1DWK|Path1|
+|4 |JUMP|Jump|
+|5 |SPRG|Spring|
+|6 |LNCH|Launched|
+|7 |PARA|Thrown, paralyzed|
+|8 |FALL|Fall|
+|9 |STOP|Brake|
+|10|PUSH|Push|
+|11|DAMG|Damage|
+|12|CRSH|Knocked back|
+|13|SLID|Slide|
+|14|PLON|ObjectControl|
+|15|PICK|Pick Object|
+|16|PUT_|Put Object|
+|17|HOLD|Hold Object|
+|18|TOCH|Hold tree|
+|19|HWLK|Walk with object|
+|20|THRW|Throw object|
+|21|HSTP|Brake with object|
+|22|HFLL|Fall with object|
+|23|HJMP|Jump with object|
+|24|HSPR|Spring with object|
+|25|HLNC|Launched with object|
+|26|PULL|Pull|
+|27|THRU|Throw object in air|
+|28|SHAK|Shaken|
+|29|LDWT|On ladder|
+|30|LDGO|Climbing ladder|
+|31|ATCK|Rod attack|
+|32|CAST|Cast line|
+|33|CAS1|Adjust line left|
+|34|CAS2|Adjust line right|
+|35|FISH|Fishing|
+|36|SAO_|Fish lured|
+|37|JOY_|Caught a fish|
+|38|POSE|Win pose|
+|39|MISS|Missed a fish|
+|40|W_CAST|Cast line on water|
+|41|W_CAS1|Adjust line left on water|
+|42|W_CAS2|Adjust line right on water|
+|43|W_FISH|Fish on water|
+|44|WSAO|Fish lured on water|
+|45|WJOY|Caught a fish on water|
+|46|W_POSE|Win pose on water|
+|47|W_WAIT|Floating on water|
+|48|W_SWIM|Swimming on water|
+|49|W_DIVE|Diving in water|
+|50|ESHK|Shaken by enemy|
+|51|CNADE_START|Pet chao (start)|
+|52|CNADE_LOOP|Pet chao|
+|53|CNADE_END|Pet chao (release)|
+|54|CFUE|Whistle|
+|55|CART|Bumper Car|
+|56|EVENT|Event|
+|57|DOZA|Drowning|
+|58|KILL|Death|
+|59|EDIT|Debug|
