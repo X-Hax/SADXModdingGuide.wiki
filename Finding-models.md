@@ -85,3 +85,88 @@ There are two models in this case: one at `0x10C7FF0` and one at `0x10C8058`. Th
 * If the label in the disassembly says `_MODEL` or the "Object" option doesn't work, try "Model (Attach)".
 * If you can't find the display code or the exact location of the model isn't referenced in it, try looking in the object's main or load function.
 * Not all models have a labelled structure in the disassembly. However, you can still find them by looking at their display code and tracing the pointers used by it.
+
+## Finding models in the Dreamcast version - using split data
+The Dreamcast version also has split data in SA Tools. **Only version 1.005 is supported** (US with animated title screen, not European, Japanese or International). Before you can split data, you need to extract the image. You can use [GDROM Explorer](https://www.romhacking.net/utilities/1459/) for .GDI or CDI images, or [cdirip](https://github.com/jozip/cdirip), ISOBuster or UltraISO for CDI images.
+To extract models from the Dreamcast version, copy 1ST_READ.BIN and the SONICADV folder (just the PRS files is enough) to `SA Tools\SA1\data`. It should look like this:
+
+![image](https://user-images.githubusercontent.com/23312549/100882194-3fad8b00-34f2-11eb-9d5a-9da2edfa4fae.png)
+![image](https://user-images.githubusercontent.com/23312549/100882269-57850f00-34f2-11eb-8dfa-e87ed72abee5.png)
+
+Run `SATools\SA1\splitSA1.bat`. The data will be in the 'output' folder.
+
+The SA1 split is a work in progress and not all models are included in it. You can scan the level binary manually using the object scanner in SA Tools to find models that aren't included in split.
+
+## File structure in the Dreamcast version
+The Dreamcast version is a little easier to look through than the PC port because each stage is compiled into a separate binary. Character models, common objects, badniks etc. are located in `1ST_READ.BIN`, key `8C010000`. Stage-specific objects use the corresponding stage binary. 
+All binaries except `1ST_READ.BIN` are PRS compressed. The following stage files are used:
+
+### Action Stages ("STG" files)
+| Filename | Key     | Description     |
+|----------|---------|-----------------|
+| STG00    | C900000 | Hedgehog Hammer |
+| STG01    | C900000 | Emerald Coast   |
+| STG02    | C900000 | Windy Valley    |
+| STG03    | C900000 | Twinkle Park    |
+| STG04    | C900000 | Speed Highway   |
+| STG05    | C900000 | Red Mountain    |
+| STG06    | C900000 | Sky Deck        |
+| STG07    | C900000 | Lost World      |
+| STG08    | C900000 | Ice Cap         |
+| STG09    | C900000 | Casinopolis     |
+| STG10    | C900000 | Final Egg       |
+| STG12    | C900000 | Hot Shelter     |
+
+### Adventure Fields ("ADV" files)
+| Filename | Key     | Description             |
+|----------|---------|-------------------------|
+| ADV00    | C900000 | Station Square          |
+| ADV0100  | C920000 | Egg Carrier \(outside\) |
+| ADV0130  | C920000 | Egg Carrier \(inside\)  |
+| ADV02    | C900000 | Mystic Ruins            |
+| ADV03    | C900000 | Mystic Ruins \(Past\)   |
+
+### Bosses ("B" files)
+| Filename   | Key     | Description   |
+|------------|---------|---------------|
+| B\_CHAOS0  | C900000 | Chaos 0       |
+| B\_CHAOS2  | C900000 | Chaos 2       |
+| B\_CHAOS4  | C900000 | Chaos 4       |
+| B\_CHAOS6  | C900000 | Chaos 6       |
+| B\_CHAOS7  | C900000 | Perfect Chaos |
+| B\_E101    | C900000 | E\-101 Beta   |
+| B\_E101\_R | C900000 | E\-101 MK II  |
+| B\_EGM1    | C900000 | Egg Hornet    |
+| B\_EGM2    | C900000 | Egg Walker    |
+| B\_EGM3    | C900000 | Egg Viper     |
+| B\_ROBO    | C900000 | ZERO          |
+
+### Chao ("AL" files)
+| Filename     | Key     | Description                |
+|--------------|---------|----------------------------|
+| AL\_MAIN     | C900000 | Chao body and related models    |
+| AL\_RACE     | CB80000 | Chao Stadium and Chao Race |
+| AL\_GARDEN00 | CB80000 | Station Square Garden      |
+| AL\_GARDEN01 | CB80000 | Egg Carrier Garden         |
+| AL\_GARDEN02 | CB80000 | Mystic Ruins Garden        |
+
+### Other files
+| Filename  | Key      | Description                             |
+|-----------|----------|-----------------------------------------|
+| ADVERTISE | 8C900000 | Title screen, Super Sonic question mark |
+| MINICART  | C900000  | Twinkle Circuit                         |
+| SBOARD    | C900000  | Sand Hill                               |
+| SHOOTING  | C900000  | Sky Chase                               |
+| A\_MOT    | CC00000  | Amy’s animations                        |
+| B\_MOT    | CC00000  | Big's animations                        |
+| E\_MOT    | CC00000  | Gamma's animations                      |
+| K\_MOT    | CC00000  | Knuckles' animations                    |
+| S\_MOT    | CC00000  | Sonic's animations                      |
+| S\_SBMOT  | CB08000  | Snowboard animations \(Sonic\)          |
+
+## Finding models in the Dreamcast version - Using the object scanner
+The object scanner is a command line program `ObjScan.exe` in SA Tools' `bin` folder. For ease of access, add this folder to your `PATH` environment variable in system settings. After doing that you will be able to launch the object scanner and other command line tools from any folder.
+Using the tables above find the binary file you need to scan. Open the command line in the folder with the binary file and run the scanner as follows:
+`objscan SA1 STG01.PRS C900000 all` (replace `STG01.PRS` with your binary filename and `C900000` with its corresponding key).
+The scanner will create a subfolder with the same name as the binary file. Inside there will be a `levels` folder with level models, and a `basicmodels` folder with all other models.
+* If you want to rip level models as separate `.sa1mdl` files, add the `-keepland` switch to the command line, or use `basicmodel` instead of `all`.
