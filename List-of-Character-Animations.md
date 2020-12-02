@@ -1,6 +1,6 @@
-Animations are stored in the CHRMODELS DLL. If you want to edit an animation, you'd have to use SA Tools and change the appropriate animation in the `SADXPC/CHRMODELS` folder. They are named by their position in the DLL list, this list will tell you which ID is what.
+Animations are stored in the CHRMODELS DLL. If you want to edit an animation, you'd have to use SA Tools and change the appropriate animation in the `SADXPC/CHRMODELS` folder. They are named by their position in the DLL list, the lists bellow will tell you which ID is what. The DLL contains animations for both in-game characters and cutscenes. A little amount of animations are located in the executable, it will be stated in the table if so.
 
-When the game is loaded, it fills out one animation table per player. These tables contain the animations taken from the DLL and additional parameters: _speed_, _transition speed_, _playing mode_ (normal, repeat, reverse)... This means several entries can contain the same animation data, but with a different speed.
+When the game is loaded, it fills out one animation table per player. These tables contain most animations taken from the DLL and additional parameters: _speed_, _transition speed_, _playing mode_ (normal, repeat, reverse)... This means several entries can contain the same animation data, but with a different speed.
 
 To edit the currently playing animation you need to get the CharObj2 ("motionwk" internally) of your player. There is an array of CharObj2 pointers at `0x03B3CDF0`, one pointer per player (8 players, but only the first two are used). The 0x124 offset is the current animation ID, you should put the InGame ID. In code, you can simply do `CharObj2Ptrs[PlayerID]->AnimationThing->Index = InGameID`.
 
