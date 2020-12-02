@@ -19,7 +19,7 @@ Characters are listed in their internal character index order:
 There is 115 animation entry in the InGame list, for 89 different animations in the DLL.
 
 Unused animations:
-* Slot 9 in chrmodel is empty
+* Slot 9 in CHRMODELS is empty
 * Slot 38 looks like an early climbing animation
 
 ### Player animations
