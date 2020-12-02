@@ -71,10 +71,10 @@ Sonic and Metal Sonic share the same actions, Metal Sonic being a reskin. Super 
 |48|S4A2_FALL|SH: Fall while running down building|
 |49|S4A2_JUMP|SH: Jump while running down building|
 |50|S4A2_CRSH|SH: Hurt while running down building|
-|51|S6A1_WAIT|Unknown level action (stand)|
-|52|S6A1_SLID|Unknown level action (slide)|
-|53|S6A1_LROT|Unknown level action (left)|
-|54|S6A1_RROT|Unknown level action (right)|
+|51|S6A1_WAIT|SD: Cylinder stand|
+|52|S6A1_SLID|SD: Cylinder slide down|
+|53|S6A1_LROT|SD: Cylinder left|
+|54|S6A1_RROT|SD: Cylinder Right|
 |55|S8A2_WAIT|IC: Hang on icicle|
 |56|S8A2_SLIP|IC: Slip off icicle|
 |57|S8A2_LROT|IC: Move left around icicle|
@@ -178,10 +178,10 @@ Sonic and Metal Sonic share the same actions, Metal Sonic being a reskin. Super 
 |41|PNWT|Standing on Jump Panel|
 |42|CAPT|Captured|
 |43|S3A2_CART|Bumper Car|
-|44|S6A1_WAIT|Unknown level action (stand)|
-|45|S6A1_SLID|Unknown level action (slide)|
-|46|S6A1_LROT|Unknown level action (left)|
-|47|S6A1_RROT|Unknown level action (right)|
+|44|S6A1_WAIT|SD: Cylinder stand|
+|45|S6A1_SLID|SD: Cylinder slide down|
+|46|S6A1_LROT|SD: Cylinder left|
+|47|S6A1_RROT|SD: Cylinder right|
 |48|S8A3_SLID|Board slide|
 |49|S8A3_FSLD|Board slide faster|
 |50|S8A3_BRAK|Board brake|
