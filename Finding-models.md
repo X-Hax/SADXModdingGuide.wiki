@@ -82,5 +82,5 @@ There are two models in this case: one at `0x10C7FF0` and one at `0x10C8058`. We
 
 ![image](https://user-images.githubusercontent.com/23312549/100871512-c1e28300-34e3-11eb-843b-b85efbc0e81d.png)
 
-* If the label in the disassembly says `_MODEL` or the "Object" option doesn't work, try "Model".
+* If the label in the disassembly says `_MODEL` or the "Object" option doesn't work, try "Model (Attach)".
 * If you can't find the display code or the exact location of the model isn't referenced in it, try looking in the object's main or load function.
