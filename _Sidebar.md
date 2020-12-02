@@ -13,5 +13,6 @@
 
 **[[Useful Lists|useful-lists]]**
 * **[[List of Character Actions|List-of-Character-Actions]]**
+* **[[List of Character Animations|List-of-Character-Animations]]**
 * **[[List of PVM Files|List-of-PVMs]]**
 * **[[List of Cutscenes|List-of-cutscenes]]**
