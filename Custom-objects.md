@@ -334,4 +334,25 @@ void __cdecl CustomObject_Main(ObjectMaster* obj) {
 Note: when you initialize a collision, it is put in `data1->CollisionInfo`. You can modify the object collision by going into `data1->CollisionInfo->CollisionArray[index]`.
 
 ### Dynamic collisions
-These are collisions made out of models, this section is currently WIP.
+These are collisions made out of models, it uses the same system as the level collision but in a different list.
+
+Dynamic collisions use a list of NJS_OBJECTs, to get an empty object from this list do: `NJS_OBJECT* object = ObjectArray_GetFreeObject();`.
+Your dyncol is going to use the information on that NJS_OBJECT to work.
+
+* object->pos = position
+* object->rot = rotation
+* object->scl = scale
+* object->basicdxmodel = the collision model in BASIC format.
+
+Once your dyncol object is set up, you need to save it somewhere in your task object for example in `obj->Data1->Object` so that we can either update it or remove it later.
+
+Final step is initializing the dynamic collision:
+`DynamicCOL_Add(colflag, entity, object);`
+
+1. colflag = the surface flag that your object will have, you most likely want to use `ColFlags_Solid`. You can combine colflags using `|`. For example if you want a collision to be solid and hurting the player, put `(ColFlags)(ColFlags_Solid | ColFlags_Hurt)`
+2. entity = the pointer to the ObjectMaster entity (or "task")
+3. object = the dyncol object
+
+You can the list of ColFlags by looking for the enum in the Mod Loader headers.
+
+Code example of dyncols: [DynamicCollision.cpp](https://github.com/kellsnc/sadx-modding-guide/blob/master/Object%20Editing/DynamicCollision.cpp), [MovingDynamicCollision.cpp](https://github.com/kellsnc/sadx-modding-guide/blob/master/Object%20Editing/MovingDynamicCollision.cpp).
