@@ -344,7 +344,7 @@ Your dyncol is going to use the information on that NJS_OBJECT to work.
 * object->scl = scale
 * object->basicdxmodel = the collision model in BASIC format.
 
-Once your dyncol object is set up, you need to save it somewhere in your task object for example in `obj->Data1->Object` so that we can either update it or remove it later.
+Once your dyncol object is set up, you need to save it somewhere in your game object for example in `obj->Data1->Object` so that we can either update it or remove it later.
 
 Final step is initializing the dynamic collision:
 `DynamicCOL_Add(colflag, entity, object);`
@@ -354,5 +354,7 @@ Final step is initializing the dynamic collision:
 3. object = the dyncol object
 
 You can the list of ColFlags by looking for the enum in the Mod Loader headers.
+
+Finally, you will need to release the collision when your game object is deleted otherwise the game will likely crash. It can be done by adding `DynamicCOL_Remove(GameObjectPtr, DyncolObjectPtr);` in the delete sub of your game object.
 
 Code example of dyncols: [DynamicCollision.cpp](https://github.com/kellsnc/sadx-modding-guide/blob/master/Object%20Editing/DynamicCollision.cpp), [MovingDynamicCollision.cpp](https://github.com/kellsnc/sadx-modding-guide/blob/master/Object%20Editing/MovingDynamicCollision.cpp).
