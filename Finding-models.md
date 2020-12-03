@@ -15,6 +15,7 @@ Unlike many other games that store models in special archives or as separate fil
 | `CHRMODELS_orig.DLL`            | Playable characters                                |
 | `CHAOSTGGARDEN02MR_DAYTIME.DLL` | Mystic Ruins Garden \(Day\) level model            |
 | `CHAOSTGGARDEN02MR_EVENING.DLL` | Mystic Ruins Garden \(Evening\) level model        |
+| `CHAOSTGGARDEN02MR_NIGHT.DLL` | Mystic Ruins Garden \(Night\) level model        |
 
 Everything else is in `sonic.exe`.
 
