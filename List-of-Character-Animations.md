@@ -373,7 +373,9 @@ Table at `0x3C5FFA4`.
 |3|||
 
 ## Tikal
-For the unused character (and not tikal in events) there is 8 AnimData located at 0x38F38F8.
+Tikal is an actual character object just like Sonic or Tails, and as so it has basic abilities like moving or jumping. However, Tikal is not playable so the code for that ends up not used. See [[List of Character Event Animations]] for Tikal's event animations.
+
+There is 8 AnimData located at 0x38F38F8, with 4 different animation. SA Tools splits them under `NPCs\Tikal\Anims`.
 
 |Anim ID|SONIC.EXE|Description|Speed|Transition Speed|Parameters|Next Anim ID|
 |-|-|-|-|-|-|-|
@@ -383,9 +385,9 @@ For the unused character (and not tikal in events) there is 8 AnimData located a
 |3|0x8FC8DC|Walk|1.00|0.25|Loop (3)|3|
 |4|0x8FC8DC|Walk slowly|1.00|0.12|Once (4)|5|
 |5|0x8FC8DC|Walk|1.00|0.25|Loop (3)|5|
-|6|0x8F46BC|Shake head (cutscene?)|1.00|1.00|Once (4)|0|
-|7|0x8F46BC|Shake head slow (cutscene?)|1.00|0.25|Once (4)|0|
-|8|0x900814|Prayer (cutscene?)|0.90|1.00|Once (4)|0|
+|6|0x8F46BC|Shake head|1.00|1.00|Once (4)|0|
+|7|0x8F46BC|Shake head slow|1.00|0.25|Once (4)|0|
+|8|0x900814|Prayer|0.90|1.00|Once (4)|0|
 
 ## Amy
 There is 102 animation entry, for 80 different motions in CHRMODELS.
