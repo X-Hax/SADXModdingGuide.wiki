@@ -31,7 +31,7 @@ Characters are listed in their internal character index order:
 8. [Big](#big)
 
 ## Sonic
-There is 146 animation entries for the player, and 147 different animations in the DLL.
+There are 146 animation entries for the player, and 147 different animations in the DLL.
 
 CHRMODELS Slots 24, 25, 26 are empty.
 
@@ -225,7 +225,7 @@ Table at `0x3C5FF94`.
 ## Eggman
 Eggman is an actual character object just like Sonic or Tails, and as so it has basic abilities like moving or jumping. However, Eggman is not playable so the code (and an animation) for that ends up not used. See [[List of Character Event Animations]] for Eggman's event animations.
 
-There is 25 AnimData entries located at 0x38F3CE0, for 5 different animation.
+There are 25 AnimData entries located at 0x38F3CE0, for 5 different animation.
 
 |Anim ID|SONIC.EXE|Description|Speed|Transition Speed|Parameters|Next Anim ID|
 |-|-|-|-|-|-|-|
@@ -256,7 +256,7 @@ There is 25 AnimData entries located at 0x38F3CE0, for 5 different animation.
 |24||Empty animation data|0.00|0.00|0|0|
 
 ## Knuckles
-There is 115 animation entries for players, for 89 different animations in the DLL.
+There are 115 animation entries for players, for 89 different animations in the DLL.
 
 Slot 9 in CHRMODELS is empty.
 
@@ -406,7 +406,7 @@ Table at `0x3C5FFA4`.
 ## Tikal
 Tikal is an actual character object just like Sonic or Tails, and as so it has basic abilities like moving or jumping. However, Tikal is not playable so the code for that ends up not used. See [[List of Character Event Animations]] for Tikal's event animations.
 
-There is 8 AnimData entries located at 0x38F38F8, for 4 different animation. SA Tools splits them under `NPCs\Tikal\Anims`.
+There are 8 AnimData entries located at 0x38F38F8, for 4 different animation. SA Tools splits them under `NPCs\Tikal\Anims`.
 
 |Anim ID|SONIC.EXE|Description|Speed|Transition Speed|Parameters|Next Anim ID|
 |-|-|-|-|-|-|-|
@@ -421,7 +421,7 @@ There is 8 AnimData entries located at 0x38F38F8, for 4 different animation. SA 
 |8|0x900814|Prayer|0.90|1.00|Once (4)|0|
 
 ## Amy
-There is 102 animation entry, for 80 different motions in CHRMODELS.
+There are 102 animation entry, for 80 different motions in CHRMODELS.
 
 ### Gameplay animations
 |Anim ID|CHRMODELS|Description|Speed|Transition|Type|NextAnim|
