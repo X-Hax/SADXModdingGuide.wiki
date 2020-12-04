@@ -18,6 +18,8 @@ Characters are listed in their internal character index order:
 ## Sonic
 There is 146 animation entries for the player, and 147 different animations in the DLL.
 
+CHRMODELS SlotS 24, 25, 26 are empty;
+
 ### Player animations
 **Sonic & Metal Sonic (SADX)**
 | ID INGAME | ID CHRMODELS | Description |
@@ -97,8 +99,8 @@ There is 146 animation entries for the player, and 147 different animations in t
 |72|113|Jump panel flip|
 |73|114|Flight to next jump panel|
 |74|123|Standing on jump panel|
-|75|sonic.exe|Win level|
-|76|sonic.exe|Win -> Standing|
+|75|100|Win level|
+|76|101|Win -> Standing|
 |77|42|Standing -> holding tree/rocket|
 |78|43|holding tree/rocket|
 |79|99|Holding horizontal rocket|
@@ -174,10 +176,26 @@ There is 146 animation entries for the player, and 147 different animations in t
 |144|140|144|Victory->Standing|
 |145|141|142|Jumping
 
-### Cutscene animations
+### Sky chase animations
 | ID CHRMODELS | Description |
 |-|-|
-| | |
+|73|Turn left|
+|74|Turn right|
+|75|Damage 1|
+|76|Damage 2|
+|77|Full Left -> Leaned left|
+|78|Full Right -> Leaned right|
+|79|Leaned left|
+|80|Leaned left -> Normal|
+|81|Normal -> Up|
+|82|Up -> Normal|
+|83|Looping 1|
+|84|Looping 2|
+|85|Death 1|
+|86|Lean left before missile|
+|110|Death 2|
+|111|Death 3|
+|112|Unknown/unused|
 
 ## Knuckles
 There is 115 animation entries for players, for 89 different animations in the DLL.
