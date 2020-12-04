@@ -372,6 +372,21 @@ Table at `0x3C5FFA4`.
 |2|sonic.exe 0x3C5E874|Unknown|
 |3|||
 
+## Tikal
+For the unused character (and not tikal in events) there is 8 AnimData located at 0x38F38F8.
+
+|Anim ID|SONIC.EXE|Description|Speed|Transition Speed|Parameters|Next Anim ID|
+|-|-|-|-|-|-|-|
+|0|0x8F83F4|Standing|1.00|0.0625|Loop (3)|0|
+|1|0x8FC8DC|Walk very fast|3.40|0.25|10|1|
+|2|0x8FC8DC|Walk fast|1.40|0.25|10|2|
+|3|0x8FC8DC|Walk|1.00|0.25|Loop (3)|3|
+|4|0x8FC8DC|Walk slowly|1.00|0.12|Once (4)|5|
+|5|0x8FC8DC|Walk|1.00|0.25|Loop (3)|5|
+|6|0x8F46BC|Shake head (cutscene?)|1.00|1.00|Once (4)|0|
+|7|0x8F46BC|Shake head slow (cutscene?)|1.00|0.25|Once (4)|0|
+|8|0x900814|Prayer (cutscene?)|0.90|1.00|Once (4)|0|
+
 ## Amy
 There is 102 animation entry, for 80 different motions in CHRMODELS.
 
