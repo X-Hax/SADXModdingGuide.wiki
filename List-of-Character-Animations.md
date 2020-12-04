@@ -13,11 +13,18 @@ Characters are listed in their internal character index order:
 1. [Sonic (Metal/Super Sonic)](#sonic)
     1. Sonic's gameplay animations
     2. Sky Chase plane animations
+    3. Character Select
 2. [Eggman (unused)](#eggman)
 3. [Tails](#tails)
 4. [Knuckles](#knuckles)
+    1. Gameplay animations
+    2. Other animations
+    3. Character Select
 5. [Tikal (unused)](#tikal)
 6. [Amy](#amy)
+    1. Gameplay animations
+    2. Other animations
+    3. Character Select
 7. [Gamma](#gamma)
 8. [Big](#big)
 
@@ -203,12 +210,18 @@ CHRMODELS Slots 24, 25, 26 are empty.
 |111|Death 3|
 |112|Unknown/unused|
 
+### Character Select
+| ID | Location | Description |
+|-|-|-|
+|0|CHRMODELS 5|Walk 3|
+|1|CHRMODELS 100|Win|
+|2|sonic.exe 0x3C5E884|Unknown|
+|3|||
+
 ## Knuckles
 There is 115 animation entries for players, for 89 different animations in the DLL.
 
-Unused animations:
-* Slot 9 in CHRMODELS is empty
-* Slot 38 looks like an early climbing animation
+Slot 9 in CHRMODELS is empty.
 
 ### Gameplay animations
 | ID INGAME | ID CHRMODELS | Description |
@@ -252,8 +265,8 @@ Unused animations:
 |36|sonic.exe 0x3C5D528|Unknown|
 |37|43|Hurt|
 |38|9|Drowning|
-|39|sonic.exe|Victory|
-|40|sonic.exe|Victory -> Standing|
+|39|40|Victory|
+|40|41|Victory -> Standing|
 |41|0|Digging (begin)|
 |42|1|Digging (loop)|
 |43|2|Emerging from digging|
@@ -329,12 +342,12 @@ Unused animations:
 |113|88|Stop petting Chao|
 |114|89|Whistle|
 
-### Cutscene animations
+### Other animations
 | ID CHRMODELS | Description |
 |-|-|
 |29 - 34|Upgrade animations (looking at fists)|
 |36|Climbing over something|
-|41|Interjection|
+|38|Early climbing animation maybe|
 |66|Hitting fists together (start)|
 |67|Hitting fists together (loop)|
 |68|Hitting fists together (stop)|
@@ -342,6 +355,14 @@ Unused animations:
 |81|Threatening pose (loop)|
 |84|Walk|
 |85|Falling, balancing arms & legs|
+
+### Character Select
+| ID | Location | Description |
+|-|-|-|
+|0|CHRMODELS 81|Threatening pose (loop)|
+|1|CHRMODELS 40|Win|
+|2|sonic.exe 0x3C5E874|Unknown|
+|3|||
 
 ## Amy
 There is 102 animation entry, for 80 different motions in CHRMODELS.
@@ -464,3 +485,11 @@ There is 102 animation entry, for 80 different motions in CHRMODELS.
 |71|Amy falling, balancing arms & legs|
 |74|Empty animation 1|
 |75|Empty animation 2|
+
+### Character Select
+| ID | Location | Description |
+|-|-|-|
+|0|CHRMODELS 70|Walk|
+|1|CHRMODELS 29|Win|
+|2|sonic.exe 0x3C5E87C|Unknown|
+|3|||
