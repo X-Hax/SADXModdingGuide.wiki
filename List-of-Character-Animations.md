@@ -8,9 +8,7 @@ To edit the currently playing animation in game you need to get the [[CharObj2|L
 
 In code, you can simply do `CharObj2Ptrs[PlayerID]->AnimationThing->Index = AnimID`. And if you want to edit the next animation of an animation, you can do `SonicAnimData[AnimID].NextAnimation = NextAnimID`, put the same animation id and parameter "3" to loop.
 
-Some animations are not in the gameplay animation list (AnimData), they can be adventure field animations, special animations, or unused ones.
-
-On the _Character Select_ screen it uses different lists for every play (all found in CharSelDataList in the disassembly.) Each list is made of 4 [[NJS_ACTION|List-of-structures]] pointers. The first is the idle animation, the second is the selected animation, the third is unknown and the forth is unused. Addresses to the individual lists will be stated below.
+On the _Character Select_ screen it uses different lists for every playable character (all found in CharSelDataList in the disassembly.) Each list is made of 4 [[NJS_ACTION|List-of-structures]] pointers. The first is the idle animation, the second is the selected animation, the third is unknown and the forth is unused. Addresses to the individual lists will be stated below.
 
 Characters are listed in their internal character index order:
 
