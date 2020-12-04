@@ -1,12 +1,18 @@
-Animations are stored in the CHRMODELS DLL. If you want to edit an animation, you'd have to use SA Tools and change the appropriate animation in the `SADXPC/CHRMODELS` folder. They are named by their position in the DLL list, the lists bellow will tell you which ID is what. The DLL contains animations for both in-game characters and cutscenes. A little amount of animations are located in the executable, it will be stated in the table if so.
+Most character animations ("motions") are compiled in CHRMODELS.DLL. When the game is launched, it will take the animation data from the dll and put that into one [[AnimData|List-of-structures]] table per player. These tables contain the motion, the ID of the next animation, the speed, the transition speed and the play type (loop, play once, play reverse, etc.) The same motion can be used for several entries but with different parameters: for example Knuckles' gliding animation and Max Heat Attack animation are the same motion, but played faster for the latter.
 
-When the game is loaded, it fills out one animation table per player. These tables contain most animations taken from the DLL and additional parameters: _speed_, _transition speed_, _playing mode_ (normal, repeat, reverse)... This means several entries can contain the same animation data, but with a different speed.
+If you want to edit the actual motion data, you will have to modify them using [SA Tools](https://github.com/sonicretro/sa_tools) and the [Blender Add-on](https://github.com/Justin113D/BlenderSASupport). To edit Sonic's animations for example, head to `YourProject\CHRMODELS\___SONIC_ACTIONS`, take the animation you want to edit and follow the [[Animation Editing]] tutorial. Animations are named by their position inside CHRMODELS. In the tables below, you can find which is what by looking at the "ID CHRMODELS" columns.
 
-To edit the currently playing animation you need to get the CharObj2 ("motionwk" internally) of your player. There is an array of CharObj2 pointers at `0x03B3CDF0`, one pointer per player (8 players, but only the first two are used). The 0x124 offset is the current animation ID, you should put the InGame ID. In code, you can simply do `CharObj2Ptrs[PlayerID]->AnimationThing->Index = InGameID`.
+Note that a few character animations are stored in the executable directly, if so you will have to extract them manually using _Split_ or _DataExtractor_ from [SA Tools](https://github.com/sonicretro/sa_tools). Also, some CHRMODELS motions are not put in the AnimData list: for example knuckles' upgrade sequences are taken directly from the CHRMODELS DLL by the "event".
+
+To edit the currently playing animation in game you need to get the [[CharObj2|List-of-structures]] ("motionwk" internally) of your player. There is an array of CharObj2 pointers at `0x03B3CDF0`, one pointer per player (8 players, but only the first two are used). The 0x124 offset is the current animation ID, you should put the ID in the "ID INGAME" columns of the tables below. 
+
+In code, you can simply do `CharObj2Ptrs[PlayerID]->AnimationThing->Index = AnimID`. And if you want to edit the next animation of an animation, you can do `SonicAnimData[AnimID].NextAnimation = NextAnimID`, put the same animation id and parameter "3" to loop.
 
 Characters are listed in their internal character index order:
 
 1. [Sonic (Metal/Super Sonic)](#sonic)
+    a. Player animations
+    b. Sky Chase plane animations
 2. [Eggman (unused)](#eggman)
 3. [Tails](#tails)
 4. [Knuckles](#knuckles)
@@ -18,7 +24,7 @@ Characters are listed in their internal character index order:
 ## Sonic
 There is 146 animation entries for the player, and 147 different animations in the DLL.
 
-CHRMODELS SlotS 24, 25, 26 are empty;
+CHRMODELS Slots 24, 25, 26 are empty;
 
 ### Player animations
 **Sonic & Metal Sonic (SADX)**
