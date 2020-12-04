@@ -1,4 +1,4 @@
-Most character animations ("motions") are compiled in CHRMODELS.DLL. When the game is launched, it will take the animation data from the dll and put that into one [[AnimData|List-of-structures]] table per player. These tables contain the motion, the ID of the next animation, the speed, the transition speed and the play type (loop, play once, play reverse, etc.) The same motion can be used for several entries but with different parameters: for example Knuckles' gliding animation and Max Heat Attack animation are the same motion, but played faster for the latter.
+Most character animations ("motions") are compiled in CHRMODELS.DLL. When the game is launched, it will take most animation data from the dll and put that into one gameplay animation ([[AnimData|List-of-structures]]) table per player. These tables contain the motion, the ID of the next animation, the speed, the transition speed and the play type (loop, play once, play reverse, etc.) The same motion can be used for several entries but with different parameters: for example Knuckles' gliding animation and Max Heat Attack animation are the same motion, but played faster for the latter.
 
 If you want to edit the actual motion data, you will have to modify them using [SA Tools](https://github.com/sonicretro/sa_tools) and the [Blender Add-on](https://github.com/Justin113D/BlenderSASupport). To edit Sonic's animations for example, head to `YourProject\CHRMODELS\___SONIC_ACTIONS`, take the animation you want to edit and follow the [[Animation Editing]] tutorial. Animations are named by their position inside CHRMODELS. In the tables below, you can find which is what by looking at the "ID CHRMODELS" columns.
 
@@ -7,6 +7,10 @@ Note that a few character animations are stored in the executable directly, if s
 To edit the currently playing animation in game you need to get the [[CharObj2|List-of-structures]] ("motionwk" internally) of your player. There is an array of CharObj2 pointers at `0x03B3CDF0`, one pointer per player (8 players, but only the first two are used). The 0x124 offset is the current animation ID, you should put the ID in the "ID INGAME" columns of the tables below. 
 
 In code, you can simply do `CharObj2Ptrs[PlayerID]->AnimationThing->Index = AnimID`. And if you want to edit the next animation of an animation, you can do `SonicAnimData[AnimID].NextAnimation = NextAnimID`, put the same animation id and parameter "3" to loop.
+
+Some animations are not in the gameplay animation list (AnimData), they can be adventure field animations, special animations, or unused ones.
+
+On the _Character Select_ screen it uses different lists for every play (all found in CharSelDataList in the disassembly.) Each list is 4 entries long. The first is the idle animation, the second is the selected animation, the third is unknown and the forth is unused. Addresses to the individual lists will be stated below.
 
 Characters are listed in their internal character index order:
 
@@ -211,6 +215,8 @@ CHRMODELS Slots 24, 25, 26 are empty.
 |112|Unknown/unused|
 
 ### Character Select
+Table at `0x3C5FF94`.
+
 | ID | Location | Description |
 |-|-|-|
 |0|CHRMODELS 5|Walk 3|
@@ -357,6 +363,8 @@ Slot 9 in CHRMODELS is empty.
 |85|Falling, balancing arms & legs|
 
 ### Character Select
+Table at `0x3C5FFA4`.
+
 | ID | Location | Description |
 |-|-|-|
 |0|CHRMODELS 81|Threatening pose (loop)|
@@ -487,6 +495,8 @@ There is 102 animation entry, for 80 different motions in CHRMODELS.
 |75|Empty animation 2|
 
 ### Character Select
+Table at `0x3C5FFD8`.
+
 | ID | Location | Description |
 |-|-|-|
 |0|CHRMODELS 70|Walk|
