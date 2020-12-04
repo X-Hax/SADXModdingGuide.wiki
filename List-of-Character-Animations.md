@@ -222,6 +222,39 @@ Table at `0x3C5FF94`.
 |2|sonic.exe 0x3C5E884|Unknown|
 |3|||
 
+## Eggman
+Eggman is an actual character object just like Sonic or Tails, and as so it has basic abilities like moving or jumping. However, Eggman is not playable so the code (and an animation) for that ends up not used. See [[List of Character Event Animations]] for Eggman's event animations.
+
+There is 25 AnimData entries located at 0x38F3CE0, for 5 different animation.
+
+|Anim ID|SONIC.EXE|Description|Speed|Transition Speed|Parameters|Next Anim ID|
+|-|-|-|-|-|-|-|
+|0|0x89E254|Standing|1.00|1.00|Loop (3)|0|
+|1|0x89E254|Standing|1.00|1.00|Once (4)|2|
+|2|0x89E254|Standing|1.00|1.00|Loop (3)|2|
+|3|0x89E254|Standing|1.00|1.00|Once (4)|0|
+|4|0x8A094C|Walk|1.00|1.00|Loop (3)|4|
+|5|0x8A094C|Walk|1.00|1.00|Loop (3)|5|
+|6|0x8A3564|Run|1.00|1.00|Loop (3)|6|
+|7|0x8A3564|Run|1.00|1.00|Loop (3)|7|
+|8|0x8A3564|Run|1.00|1.00|Loop (3)|8|
+|9|0x89E254|Standing|1.00|1.00|10|9|
+|10|0x89E254|Standing|1.00|1.00|Loop (3)|10|
+|11|0x89E254|Standing|1.00|1.00|Loop (3)|11|
+|12|0x89E254|Standing|1.00|1.00|Once (4)|13|
+|13|0x89E254|Standing|1.00|1.00|Loop (3)|13|
+|14|0x89E254|Standing|1.00|1.00|Once (4)|0|
+|15|0x8A513C|Brake|1.00|1.00|Once (4)|0|
+|16|0x8A6BF4|Brake turn|1.00|1.00|Once (4)|0|
+|17|0x89E254|Standing|1.00|1.00|Once (4)|18|
+|18|0x89E254|Standing|1.00|1.00|Loop (3)|18|
+|19|0x89E254|Standing|1.00|1.00|Loop (3)|0|
+|20|0x89E254|Standing|1.00|1.00|Loop (3)|20|
+|21|0x89E254|Standing|1.00|1.00|Loop (3)|21|
+|22|0x89E254|Standing|1.00|1.00|Once (4)|23|
+|23|0x89E254|Standing|1.00|1.00|Once (4)|0|
+|24||Empty animation data|0.00|0.00|0|0|
+
 ## Knuckles
 There is 115 animation entries for players, for 89 different animations in the DLL.
 
@@ -373,7 +406,7 @@ Table at `0x3C5FFA4`.
 ## Tikal
 Tikal is an actual character object just like Sonic or Tails, and as so it has basic abilities like moving or jumping. However, Tikal is not playable so the code for that ends up not used. See [[List of Character Event Animations]] for Tikal's event animations.
 
-There is 8 AnimData located at 0x38F38F8, with 4 different animation. SA Tools splits them under `NPCs\Tikal\Anims`.
+There is 8 AnimData entries located at 0x38F38F8, for 4 different animation. SA Tools splits them under `NPCs\Tikal\Anims`.
 
 |Anim ID|SONIC.EXE|Description|Speed|Transition Speed|Parameters|Next Anim ID|
 |-|-|-|-|-|-|-|
