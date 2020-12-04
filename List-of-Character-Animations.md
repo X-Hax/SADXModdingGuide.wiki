@@ -11,8 +11,8 @@ In code, you can simply do `CharObj2Ptrs[PlayerID]->AnimationThing->Index = Anim
 Characters are listed in their internal character index order:
 
 1. [Sonic (Metal/Super Sonic)](#sonic)
-    a. Player animations
-    b. Sky Chase plane animations
+    1. Sonic's gameplay animations
+    2. Sky Chase plane animations
 2. [Eggman (unused)](#eggman)
 3. [Tails](#tails)
 4. [Knuckles](#knuckles)
@@ -24,9 +24,9 @@ Characters are listed in their internal character index order:
 ## Sonic
 There is 146 animation entries for the player, and 147 different animations in the DLL.
 
-CHRMODELS Slots 24, 25, 26 are empty;
+CHRMODELS Slots 24, 25, 26 are empty.
 
-### Player animations
+### Gameplay animations
 **Sonic & Metal Sonic (SADX)**
 | ID INGAME | ID CHRMODELS | Description |
 |-|-|-|
@@ -210,7 +210,7 @@ Unused animations:
 * Slot 9 in CHRMODELS is empty
 * Slot 38 looks like an early climbing animation
 
-### Player animations
+### Gameplay animations
 | ID INGAME | ID CHRMODELS | Description |
 |-|-|-|
 |0|82|Standing|
@@ -342,3 +342,125 @@ Unused animations:
 |81|Threatening pose (loop)|
 |84|Walk|
 |85|Falling, balancing arms & legs|
+
+## Amy
+There is 102 animation entry, for 80 different motions in CHRMODELS.
+
+### Gameplay animations
+|Anim ID|CHRMODELS|Description|Speed|Transition|Type|NextAnim|
+|-|-|-|-|-|-|-|
+|0|69|Main Stand|1.00|0.0625|Loop (3)|0|
+|1|69|Stand fast (after jump)|2.00|0.25|Once (4)|2|
+|2|69|Stand (?)|1.00|0.25|Loop (3)|2|
+|3|69|Stand (?)|1.00|0.25|Once (4)|0|
+|4|67|Bored comment (start)|0.25|0.25|Once (4)|5|
+|5|68|Bored comment|0.25|0.25|Once (4)|6|
+|6|67|Bored comment (stop)|0.25|0.25|Reverse (6)|0|
+|7|53|Stand uphill|1.00|0.25|Loop (3)|7|
+|8|54|Stand downhill|1.00|0.25|Loop (3)|8|
+|9|70|Walk|3.40|0.25|9|9|
+|10|44|Jog 1|1.40|0.25|9|10|
+|11|45|Jog 2|1.00|0.25|9|11|
+|12|46|Run|1.00|0.25|9|12|
+|13|46|Run|1.00|0.25|9|13|
+|14|4|Jump|0.20|0.25|10|14|
+|15|69|Stand (?)|0.70|0.25|9|15|
+|16|4|Spring flight (same as jump)|1.00|0.25|Loop (3)|16|
+|17|5|Spring flight -> fall|1.00|0.12|Once (4)|18|
+|18|6|Fall|1.00|0.25|Loop (3)|18|
+|19|69|Stand|1.00|1.00|Once (4)|0|
+|20|56|Brake|1.00|0.25|Once (4)|0|
+|21|57|Brake turn|1.00|1.00|Once (4)|0|
+|22|64|Hold|3.00|0.12|Once (4)|23|
+|23|37|Push|1.00|0.25|Loop (3)|23|
+|24|33|Hurt|1.00|0.25|Loop (3)|24|
+|25|34|Hurt recover|1.00|0.25|Once (4)|0|
+|26|35|Death (start)|1.00|0.25|Once (4)|27|
+|27|36|Death (loop)|1.00|0.25|Loop (3)|27|
+|28|56|Brake (again)|1.00|0.25|Loop (3)|28|
+|29|69|Stand (?)|1.00|0.0625|Loop (3)|29|
+|30|69|Stand (?)|1.00|0.25|Once (4)|31|
+|31|69|Stand (?)|1.00|0.0625|Once (4)|0|
+|32|66|Hang from balloon|0.20|0.0625|Loop (3)|32|
+|33|26|Hold reel|1.00|0.25|Once (4)|34|
+|34|27|Turn reel|1.00|0.25|12|34|
+|35|72|Start balancing|1.00|0.25|Once (4)|36|
+|36|73|Balancing|0.80|0.25|10|36|
+|37|7|Drowning|0.50|1.00|5|37|
+|38|8|Take barrel|1.00|1.00|Once (4)|39|
+|39|9|Put barrel (on)|1.00|1.00|Once (4)|0|
+|40|10|Walk in barrel|1.00|1.00|Loop (3)|40|
+|41|9|Put barrel (off)|1.00|1.00|12|41|
+|42|29|Winning pose|0.50|1.00|5|42|
+|43|22|Hold object (start)|1.00|0.50|Once (4)|47|
+|44|18|Walk with object|1.00|0.50|Loop (3)|44|
+|45|23|Brake with object|1.00|0.50|Once (4)|47|
+|46|24|Brake turn with object|1.00|0.50|Once (4)|47|
+|47|19|Hold object|0.00|0.50|Loop (3)|47|
+|48|20|Heavy walk with object|1.00|0.50|Loop (3)|48|
+|49|4|Spring flight (again)|1.00|0.25|Loop (3)|16|
+|50|5|Spring flight -> fall (again)|1.00|0.50|Once (4)|18|
+|51|4|Spring flight (again)|1.00|0.25|Loop (3)|16|
+|52|5|Spring flight -> fall (again)|1.00|0.50|Once (4)|18|
+|53|6|Fall (again)|1.00|0.25|Loop (3)|16|
+|54|4|Spring flight (again)|1.00|0.50|Once (4)|16|
+|55|66|Hang from hook|0.50|0.50|Loop (3)|55|
+|56|61|Pull|1.00|0.50|Loop (3)|56|
+|57|55|Hold tree|0.50|0.50|Loop (3)|57|
+|58|11|Shake object/chao (start)|0.50|0.50|Once (4)|59|
+|59|12|Shake object/chao|0.50|0.50|Loop (3)|59|
+|60|13|Shake object/chao (stop)|0.50|0.50|Once (4)|47|
+|61|64|Holding (start)|1.00|0.50|Once (4)|62|
+|62|65|Holding (loop)|1.00|0.50|Loop (3)|62|
+|63|14|Jump flight with object|1.00|0.50|Loop (3)|63|
+|64|15|Jump flight object transition|1.00|0.50|Once (4)|65|
+|65|16|Fall with object|1.00|0.50|Loop (3)|65|
+|66|17|Landing with object|1.00|0.50|Once (4)|47|
+|67|62|Throw object (ground)|1.00|0.50|Once (4)|0|
+|68|63|Put down object (ground)|1.00|0.50|Once (4)|0|
+|69|62|Throw object (air)|1.00|0.50|Once (4)|18|
+|70|63|Put down object (air)|1.00|0.50|Once (4)|18|
+|71|22|Take object|1.00|1.00|Reverse (6)|0|
+|72|21|Ladder (up & down in code)|0.50|1.00|12|72|
+|73|4|Spring flight (again)|1.00|0.25|Loop (3)|73|
+|74|69|Stand (?)|1.00|0.25|Loop (3)|74|
+|75|42|Dizziness|1.00|0.25|Loop (3)|75|
+|76|sonic.exe 0x3C5D538|Bumper Car|1.00|0.25|Loop (3)|76|
+|77|64|Grab rocket (start), same as holding start|1.00|0.12|Once (4)|78|
+|78|65|Grab rocket (loop), same as holding loop|1.00|0.12|Loop (3)|78|
+|79|39|Hold horizontal rocket|1.00|0.12|Loop (3)|79|
+|80|38|Hold vertical rocket|1.00|0.12|Loop (3)|80|
+|81|76|Begin petting chao|1.00|1.00|Once (4)|82|
+|82|77|Petting chao|0.50|1.00|Loop (3)|82|
+|83|78|Stop petting chao|1.00|1.00|Once (4)|0|
+|84|79|Whistle|1.00|1.00|Once (4)|0|
+|85|0|Hammer Attack (start)|1.00|0.25|Once (4)|86|
+|86|1|Hammer Attack|1.00|0.25|Once (4)|88|
+|87|2|Hammer Attack (stop)|1.00|0.25|Once (4)|0|
+|88|3|Hammer Spin Still|1.00|0.25|Once (4)|89|
+|89|40|Hammer Spin Turn|1.00|0.25|10|89|
+|90|41|Hammer Spin Attack|1.00|0.25|10|90|
+|91|42|Hammer Spin Dizziness|0.50|0.25|Loop (3)|91|
+|92|43|Walk with dizziness|3.00|0.25|9|92|
+|93|47|Hammer somersault start|1.00|0.25|Once (4)|94|
+|94|48|Hammer somersault attack|1.00|0.25|Once (4)|95|
+|95|50|Hammer somersault trick 1|1.00|0.25|Once (4)|96|
+|96|51|Hammer somersault trick 2|1.00|0.25|Once (4)|97|
+|97|52|Hammer somersault trick 3|1.00|0.25|Once (4)|95|
+|98|49|Landing|1.00|0.25|Once (4)|18|
+|99|25|Hammer Jump|1.00|0.25|Once (4)|100|
+|100|6|Fall (after Hammer Jump)|1.00|0.25|Loop (3)|100|
+|101|49|Landing (after Hammer Jump)|1.00|0.25|Once (4)|18|
+
+### Other animations
+| ID CHRMODELS | Description |
+|-|-|
+|28|Falling down on her knees|
+|30|Shaking her head -> hitting the ground with her shoe.|
+|31|Hitting ground with her shoe with anger|
+|32|Stops hitting the ground with her shoe|
+|59|Crawling amy|
+|60|Crawling amy -> standing|
+|71|Amy falling, balancing arms & legs|
+|74|Empty animation 1|
+|75|Empty animation 2|
