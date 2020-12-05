@@ -284,8 +284,8 @@ Slot 9 in CHRMODELS is empty.
 |15|61|Rolling (same anim as 14)|0.70|0.25|9|15|
 |16|62|Duplicate roll/jump anim|1.00|0.50|Loop (3)|16|
 |17|4|Spring flight|1.00|0.25|Loop (3)|17|
-|18|5|Spring flight -> spring fall transition|1.00|0.12|Once (4)|19|
-|19|6|Spring fall|1.00|0.25|Loop (3)|19|
+|18|5|Spring flight -> fall transition|1.00|0.12|Once (4)|19|
+|19|6|Fall|1.00|0.25|Loop (3)|19|
 |20|7|Landing|1.00|1.00|Once (4)|0|
 |21|64|Brake|1.00|0.25|Once (4)|0|
 |22|65|Brake and turnaround|1.00|1.00|Once (4)|0|
@@ -346,7 +346,7 @@ Slot 9 in CHRMODELS is empty.
 |77|5|Spring flight -> spring fall transition|1.00|0.50|Once (4)|19|
 |78|4|Spring flight|1.00|0.25|Loop (3)|17|
 |79|5|Spring flight -> spring fall transition|1.00|0.50|Once (4)|19|
-|80|6|Spring fall transition -> spring fall|1.00|0.25|Loop (3)|17|
+|80|6|Spring fall transition -> fall|1.00|0.25|Loop (3)|17|
 |81|4|Spring flight|1.00|0.50|Once (4)|17|
 |82|7|Spring fall -> landing on ground|1.00|0.50|Once (4)|17|
 |83|82|Standing (unused id?)|0.50|0.50|Once (4)|9|
