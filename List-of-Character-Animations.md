@@ -17,7 +17,7 @@ Characters are listed in their internal character index order:
 
 1. [Sonic (Metal/Super Sonic)](#sonic)
     1. Sonic's gameplay animations
-    2. Sky Chase plane animations
+    2. Unused Sky Chase plane animations
     3. Character Select
 2. [Eggman (unused)](#eggman)
 3. [Tails](#tails)
@@ -194,7 +194,9 @@ CHRMODELS Slots 24, 25, 26 are empty.
 |144|140|144|Victory->Standing|1.00|0.50|Once (4)|134|
 |145|141|142|Jumping|0.20|0.25|10|145|
 
-### Sky chase animations
+### Unused Sky chase animations
+These look like early sky chase animation, but I'm not sure.
+
 | CHRMODELS | Description |
 |-|-|
 |73|Turn left|
