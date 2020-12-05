@@ -168,8 +168,8 @@ Sonic and Metal Sonic share the same actions, Metal Sonic being a reskin. Super 
 |31|HLNC|Launched with object|
 |32|PULL|Pull|
 |33|THRU|Throw object in air|
-|34|SHAK|Shaken|
-|35|ESHK|Shaken by object|
+|34|SHAK|Shake Tree|
+|35|ESHK|Shaken|
 |36|HGWT|On monkey bars|
 |37|HGGO|Moving on monkey bars|
 |38|LDWT|On ladder|
@@ -246,8 +246,8 @@ Sonic and Metal Sonic share the same actions, Metal Sonic being a reskin. Super 
 |37|HLNC|Launched with object|
 |38|PULL|Pull|
 |39|THRU|Throw object in air|
-|40|SHAK|Shaken|
-|41|ESHK|Shaken by enemy|
+|40|SHAK|Shake Tree|
+|41|ESHK|Shaken|
 |42|HGWT|On monkey bars|
 |43|HGGO|Moving on monkey bars|
 |44|LDWT|On ladder|
@@ -320,8 +320,8 @@ Sonic and Metal Sonic share the same actions, Metal Sonic being a reskin. Super 
 |33|HLNC|Launched with object|
 |34|PULL|Pull|
 |35|THRU|Throw object in air|
-|36|SHAK|Shaken (by Egg Keeper)|
-|37|ESHK|Shaken end|
+|36|SHAK|Shake Tree|
+|37|ESHK|Shaken (by Egg Keeper)|
 |38|HGWT|On monkey bars|
 |39|HGGO|Moving on monkey bars|
 |40|LDWT|On ladder|
@@ -370,7 +370,7 @@ Sonic and Metal Sonic share the same actions, Metal Sonic being a reskin. Super 
 |25|HLNC|Launched with object|
 |26|PULL|Pull|
 |27|THRU|Throw object in air|
-|28|SHAK|Shaken|
+|28|SHAK|Shake Tree|
 |29|PJUMP|Unknown|
 |30|PHJMP|Unknown|
 |31|GRUN|Wheel mode|
@@ -435,7 +435,7 @@ Sonic and Metal Sonic share the same actions, Metal Sonic being a reskin. Super 
 |25|HLNC|Launched with object|
 |26|PULL|Pull|
 |27|THRU|Throw object in air|
-|28|SHAK|Shaken|
+|28|SHAK|Shake Tree|
 |29|LDWT|On ladder|
 |30|LDGO|Climbing ladder|
 |31|ATCK|Rod attack|
@@ -457,7 +457,7 @@ Sonic and Metal Sonic share the same actions, Metal Sonic being a reskin. Super 
 |47|W_WAIT|Floating on water|
 |48|W_SWIM|Swimming on water|
 |49|W_DIVE|Diving in water|
-|50|ESHK|Shaken by enemy|
+|50|ESHK|Shaken|
 |51|CNADE_START|Pet chao (start)|
 |52|CNADE_LOOP|Pet chao|
 |53|CNADE_END|Pet chao (release)|
