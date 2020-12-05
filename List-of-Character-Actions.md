@@ -84,7 +84,7 @@ Sonic and Metal Sonic share the same actions, Metal Sonic being a reskin. Super 
 |61|S8A2_FLY_|IC: Launch off icicle|
 |62|S8A3_SLID|Board slide|
 |63|S8A3_FSLD|Board slide faster|
-|64|S8A3_BRAK|Board break|
+|64|S8A3_BRAK|Board brake|
 |65|S8A3_FALL|Board fall|
 |66|S8A3_JUMP|Board jump|
 |67|S8A3_SPEC|Board trick launch|
