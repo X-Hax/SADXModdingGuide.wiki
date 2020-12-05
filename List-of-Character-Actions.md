@@ -23,11 +23,11 @@ Sonic and Metal Sonic share the same actions, Metal Sonic being a reskin. Super 
 |0|INIT|Initialize|
 |1|STND|Stand|
 |2|WALK|Walk|
-|3|1DWK|Path1|
+|3|1DWK|Path|
 |4|SPIN|Spindash|
 |5|SPDS|Roll|
 |6|LSDS|Light Speed Dash|
-|7|1DSP|Path2|
+|7|1DSP|DashPanel|
 |8|JUMP|Jump|
 |9|SPRG|Spring|
 |10|LNCH|Launched|
@@ -115,8 +115,8 @@ Sonic and Metal Sonic share the same actions, Metal Sonic being a reskin. Super 
 |0|INIT|Initialize|
 |1|STND|Stand|
 |2|WALK|Walk|
-|3|1DWK|Path1|
-|4|1DSP|Path2|
+|3|1DWK|Path|
+|4|1DSP|DashPanel|
 |5|JUMP|Jump|
 |6|SPRG|Spring|
 |7|LNCH|Launch|
@@ -137,9 +137,9 @@ Sonic and Metal Sonic share the same actions, Metal Sonic being a reskin. Super 
 |0|INIT|Initialize|
 |1|STND|Stand|
 |2|WALK|Walk|
-|3|1DWK|Path1|
+|3|1DWK|Path|
 |4|ROLL|Roll|
-|5|1DSP|Path2|
+|5|1DSP|DashPanel|
 |6|JUMP|Jump|
 |7|SPRG|Spring|
 |8|LNCH|Launched|
@@ -209,9 +209,9 @@ Sonic and Metal Sonic share the same actions, Metal Sonic being a reskin. Super 
 |0 |INIT|Initialize|
 |1 |STND|Stand|
 |2 |WALK|Walk|
-|3 |1DWK|Path1|
+|3 |1DWK|Path|
 |4 |ROLL|Roll|
-|5 |1DSP|Path2|
+|5 |1DSP|DashPanel|
 |6 |JUMP|Jump|
 |7 |SPRG|Spring|
 |8 |LNCH|Launched|
@@ -287,8 +287,8 @@ Sonic and Metal Sonic share the same actions, Metal Sonic being a reskin. Super 
 |0|INIT|Initialization|
 |1|STND|Stand|
 |2|WALK|Walk|
-|3|1DWK|Path1|
-|4|1DSP|Path2|
+|3|1DWK|Path|
+|4|1DSP|DashPanel|
 |5|JUMP|Jump|
 |6|SPRG|Spring|
 |7|LNCH|Launched|
@@ -410,7 +410,7 @@ Sonic and Metal Sonic share the same actions, Metal Sonic being a reskin. Super 
 |0|INIT|Initialize|
 |1|STND|Stand|
 |2|WALK|Walk|
-|3|1DWK|Path1|
+|3|1DWK|Path|
 |4|JUMP|Jump|
 |5|SPRG|Spring|
 |6|LNCH|Launched|
