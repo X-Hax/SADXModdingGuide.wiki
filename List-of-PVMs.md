@@ -4,8 +4,8 @@ Files listed as `(Dreamcast)` are not used in SADX. Files listed as `(DX)` are n
 
 | PVM file name              | Description                                                                      |
 |----------------------------|----------------------------------------------------------------------------------|
-| A\_HEAD                    | Unused / Amy's talking head                                                      |
-| A\_MASTER                  | Unused / Amy textures                                                            |
+| A\_HEAD                    | Unused / Amy's talking head (used textures are in AMY_EGGROBO)                   |
+| A\_MASTER                  | Unused / Amy body (used textures are in AMY_EGGROBO)                             |
 | ADV\_EC00                  | Egg Carrier Deck \(untransformed\)                                               |
 | ADV\_EC01                  | Egg Carrier Sky Deck entrance \(transformed\)                                    |
 | ADV\_EC02                  | Egg Carrier Rear deck \(transformed\)                                            |
@@ -304,14 +304,14 @@ Files listed as `(Dreamcast)` are not used in SADX. Files listed as `(DX)` are n
 | EV\_CHAOS0\_MANJU          | Chaos puddle in cutscenes                                                        |
 | EV\_CHAOS1                 | Chaos 1 in cutscenes                                                             |
 | EV\_E101\_BODY             | E\-101 in cutscenes                                                              |
-| EV\_E101\_FUN              | E\-101 gun in cutscenes                                                          |
+| EV\_E101\_FUN              | E\-101 Jet Booster in cutscenes                                                  |
 | EV\_E101KAI                | E\-101 MK 2 in cutscenes                                                         |
 | EV\_E103\_BODY             | E\-103 in cutscenes                                                              |
-| EV\_E103\_FUN              | E\-103 gun in cutscenes                                                          |
+| EV\_E103\_FUN              | E\-103 Jet Booster in cutscenes                                                  |
 | EV\_E104\_BODY             | E\-104 in cutscenes                                                              |
-| EV\_E104\_FUN              | E\-104 gun in cutscenes                                                          |
+| EV\_E104\_FUN              | E\-104 Jet Booster in cutscenes                                                  |
 | EV\_E105\_BODY             | E\-105 in cutscenes                                                              |
-| EV\_E105\_FUN              | E\-105 gun in cutscenes                                                          |
+| EV\_E105\_FUN              | E\-105 Jet Booster in cutscenes                                                  |
 | EV\_ECCLOUD                | Clouds used in various cutscenes                                                 |
 | EV\_EGGMAN\_BODY           | Eggman in cutscenes                                                              |
 | EV\_EGGMOBILE1             | Unused                                                                           |
