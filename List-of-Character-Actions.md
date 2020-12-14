@@ -14,6 +14,7 @@ Characters are listed in their internal character index order:
 6. [Amy](#amy)
 7. [Gamma](#gamma)
 8. [Big](#big)
+9. [Transition Actions](#transition-actions)
 
 ## Sonic
 Sonic and Metal Sonic share the same actions, Metal Sonic being a reskin. Super Sonic is technically the same character object as well, but it has its own set of actions.
@@ -467,3 +468,25 @@ Sonic and Metal Sonic share the same actions, Metal Sonic being a reskin. Super 
 |57|DOZA|Drowning|
 |58|KILL|Death|
 |59|EDIT|Debug|
+
+## Transition Actions
+There is a list of transition actions in the game to easily change the current action of a player (with proper animation & status swap). It is common to every character so that you can force an action without knowing the character type. For example if you do `ForcePlayerAction(0, 17)` it will make the player go into its falling action (12 for sonic, 10 for tails, etc.)
+
+| ID | Action | Characters
+|-|-|-|
+|16|Holding hook/pulley (Object Control)|Sonic, Tails, Knuckles|
+|17|Fall|All|
+|18|Bumper Car|All|
+|19|Updraft|Sonic, Tails, Knuckles|
+|20|Rocket start (Object Control)|Sonic, Tails|
+|21|Holding horizontal rocket (Object Control)|Sonic, Tails|
+|22|Holding vertical rocket (Object Control)|Sonic, Tails|
+|23|Sliding down water current (Object Control)|Sonic|
+|24|Hart reset to standing||
+|25|Roll|Sonic, Tails, Knuckles|
+|26|Path maybe||
+|29|Monkey Bars|Sonic, Tails, Knuckles|
+|30|Icicle|Sonic|
+|31|Ladder|All|
+|32|Sky Deck Cylinder|Sonic, Tails|
+|33|Captured (Egg Keeper)|Sonic, Tails, Amy, Gamma|
