@@ -472,6 +472,8 @@ Sonic and Metal Sonic share the same actions, Metal Sonic being a reskin. Super 
 ## Transition Actions
 There is a list of transition actions in the game to easily change the current action of a player (with proper animation & status swap). It is common to every character so that you can force an action without knowing the character type. For example if you do `ForcePlayerAction(0, 3)` it will make the player go into its springing action (9 for sonic, 7 for tails, etc.)
 
+Not all actions are concerned by this list however, only actions that external objects can trigger.
+
 Some characters have code to handle the Transition Action that is actually a failsafe. For example only Sonic and Tails have proper code for WindPaths, the other characters will simply go into their running action.
 
 | ID | Action | Characters
