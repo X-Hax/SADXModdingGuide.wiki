@@ -472,8 +472,25 @@ Sonic and Metal Sonic share the same actions, Metal Sonic being a reskin. Super 
 ## Transition Actions
 There is a list of transition actions in the game to easily change the current action of a player (with proper animation & status swap). It is common to every character so that you can force an action without knowing the character type. For example if you do `ForcePlayerAction(0, 17)` it will make the player go into its falling action (12 for sonic, 10 for tails, etc.)
 
+Some characters have code to handle the Transition Action that is actually a failsafe (it will use the running action instead for example.)
+
 | ID | Action | Characters
 |-|-|-|
+|1|WindPath|Sonic, Tails (otherwise, run)|
+|2|DashPanel (1DSP actions)|All|
+|3|Vertical Spring|All|
+|4|Spring|All|
+|5|Launched (cannons)|Sonic, Tails|
+|6|Trampoline 1|All|
+|7|Trampoline 2|All|
+|8|Trampoline 3|All|
+|9|Trampoline 4|All|
+|10|Trampoline 5|All|
+|11|Updraft|All|
+|12|Stand (Object Control)|Sonic, Tails, Knuckles, Amy|
+|13|Spin (Object Control)|Sonic, Tails, Knuckles|
+|14|Run (Object Control)|Sonic, Tails|
+|15|Push (Object Control)|Sonic, Tails, Knuckles, Amy|
 |16|Holding hook/pulley (Object Control)|Sonic, Tails, Knuckles|
 |17|Fall|All|
 |18|Bumper Car|All|
