@@ -104,7 +104,7 @@ Sonic and Metal Sonic share the same actions, Metal Sonic being a reskin. Super 
 |80|SPRG|Super Sonic Spring|
 |81|SPAT|Super Sonic Homing Attack|
 |82|JUMP|Super Sonic Jump|
-|83|POSE|Showering|
+|83|POSE|Showering/look around|
 |84|EVENT|Event|
 |85|DOZA|Drowning|
 |86|KILL|Death|
@@ -192,11 +192,11 @@ Sonic and Metal Sonic share the same actions, Metal Sonic being a reskin. Super 
 |54|S8A3_CRSH|Board hurt|
 |55|S9A1_PINB|Pinball mode|
 |56|S9A1_PINF|Pinball fall|
-|57|POSE|Shower (incomplete)|
+|57|POSE|Showering/look around|
 |58|EVENT|Event|
 |59|DOZA|Drowning|
 |60|KILL|Death|
-|61|PROP|Dash Hoop|
+|61|PROP|Dash Hoop/Character select|
 |62|KIME|Won/lost level|
 |63|CNADE_START|Pet chao (start)|
 |64|CNADE_LOOP|Pet chao|
@@ -476,7 +476,8 @@ Some characters have code to handle the Transition Action that is actually a fai
 
 | ID | Action | Characters
 |-|-|-|
-|1|WindPath|Sonic, Tails (otherwise, run)|
+|0|Unused||
+|1|WindPath (1DWK actions)|All|
 |2|DashPanel (1DSP actions)|All|
 |3|Vertical Spring|All|
 |4|Spring|All|
@@ -491,19 +492,38 @@ Some characters have code to handle the Transition Action that is actually a fai
 |13|Spin (Object Control)|Sonic, Tails, Knuckles|
 |14|Run (Object Control)|Sonic, Tails|
 |15|Push (Object Control)|Sonic, Tails, Knuckles, Amy|
-|16|Holding hook/pulley (Object Control)|Sonic, Tails, Knuckles|
-|17|Fall|All|
+|16|Holding hook/pulley/helicopter (Object Control)|Sonic, Tails, Knuckles|
+|17|Fall (Object Control)|All|
 |18|Bumper Car|All|
-|19|Updraft|Sonic, Tails, Knuckles|
+|19|Winning|All|
 |20|Rocket start (Object Control)|Sonic, Tails|
 |21|Holding horizontal rocket (Object Control)|Sonic, Tails|
 |22|Holding vertical rocket (Object Control)|Sonic, Tails|
-|23|Sliding down water current (Object Control)|Sonic|
-|24|Hart reset to standing||
-|25|Roll|Sonic, Tails, Knuckles|
-|26|Path maybe||
+|23|Waterslide (Object Control)|Sonic|
+|24|Reset actions|All|
+|25|Roll (Triple spring, bowling)|Sonic|
+|26|Loop, paths|All|
+|28|Exit Bumper Cars|Sonic|
+|27|Unused||
 |29|Monkey Bars|Sonic, Tails, Knuckles|
 |30|Icicle|Sonic|
 |31|Ladder|All|
 |32|Sky Deck Cylinder|Sonic, Tails|
-|33|Captured (Egg Keeper)|Sonic, Tails, Amy, Gamma|
+|33|Egg Keeper|Sonic, Tails, Amy, Gamma|
+|34|Look Around (POSE actions)|Sonic, Tails|
+|35|Hit something|Sonic, Tails, Knuckles|
+|36|Breathe bubble|Sonic, Tails|
+|37|Hold object|All|
+|38|Frozen|Sonic, Knuckles|
+|39|Drown|All but gamma|
+|40|Shower|Sonic; Tails (no anim)|
+|41|Shower end|Sonic, Tails|
+|42|Shake off (casinopolis sewers)|Sonic, Tails|
+|43|Run down building|Sonic|
+|44|Snowboard|Sonic, Tails|
+|45|Pinball mode|Sonic, Tails|
+|46|Super Sonic|Sonic|
+|47|Super Sonic stop|Sonic|
+|48|Fly|Tails|
+|49|Character Select|Tails (PROP action)|
+|50|Death|All|
