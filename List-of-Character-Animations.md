@@ -11,7 +11,7 @@ In code, you can simply do `CharObj2Ptrs[PlayerID]->AnimationThing->Index = Anim
 **Notes:**
 * The same motion can be used several times in GamePlay tables but with different parameters (ie. Knuckles' gliding and Max Heat Attack animation are the same motion, but played faster for the latter.) 
 * A few character animations are stored in the executable, you will need _Split_ or _DataExtractor_ from [SA Tools](https://github.com/sonicretro/sa_tools) to get them.
-* The Character Select as an array of 4 [[NJS_ACTION|List-of-structures]] pointers for each character. First is the idle animation, second is the selected animation, third is the stance animation and last is unused. You will find the array addresses below.
+* For the character select array the game uses a null-terminated array of [[NJS_ACTION|List-of-structures]] pointers for each character. The first animation is the idle animation, other animations are played one by one until it reaches the end of the array. You will find the array addresses below.
 
 Characters are listed in their internal character index order.
 
@@ -226,7 +226,6 @@ Table at `0x3C5FF94`.
 |0|CHRMODELS 5|Walk 3|
 |1|CHRMODELS 100|Win|
 |2|sonic.exe 0x3C5E884|Win stance|
-|3|||
 
 ## Eggman
 Eggman is an actual character object just like Sonic or Tails, and as so it has basic abilities like moving or jumping. However, Eggman is not playable so the code (and an animation) for that ends up not used. See [[List of Character Event Animations]] for Eggman's event animations.
@@ -422,7 +421,6 @@ Table at `0x3C5FF84`.
 |0|CHRMODELS 17|Fly|
 |1|CHRMODELS 39|Win|
 |2|sonic.exe 0x3C5E89C|Win stance|
-|3|||
 
 ## Knuckles
 There are 115 animation entries for players, for 89 different animations in the DLL.
@@ -570,7 +568,6 @@ Table at `0x3C5FFA4`.
 |0|CHRMODELS 81|Threatening pose (loop)|
 |1|CHRMODELS 40|Win|
 |2|sonic.exe 0x3C5E874|Win stance|
-|3|||
 
 ## Tikal
 Tikal is an actual character object just like Sonic or Tails, and as so it has basic abilities like moving or jumping. However, Tikal is not playable so the code for that ends up not used. See [[List of Character Event Animations]] for Tikal's event animations.
@@ -719,13 +716,14 @@ Table at `0x3C5FFD8`.
 |0|CHRMODELS 70|Walk|
 |1|CHRMODELS 29|Win|
 |2|sonic.exe 0x3C5E87C|Win stance|
-|3|||
 
 ## Big
 
-### Gameplay animations
+There are 104 animation entries for Big, with a total of 77 animations in CHRMODELS.DLL.
 
-There are 104 animation entries for Big, with a total of 77 animations in CHRMODELS.DLL. 
+CHRMODELS.DLL entries 3, 26, 47, 49, 50, 51, 52, 53, 54, 71, 83, 84 and 85 are empty.
+
+### Gameplay animations
 
 Big has a lot of unused entries inbetween some hold object animation, probably scrapped object animations like jump or spring since it uses the holding rock animations for that.
 
@@ -836,6 +834,24 @@ Big has a lot of unused entries inbetween some hold object animation, probably s
 |102|87|Pet chao (loop)|0.50|1.00|Loop (3)|102|
 |103|88|Pet chao (stop)|1.00|1.00|Once (4)|0|
 |104|89|Whistle|1.00|1.00|Once (4)|0|
+
+### Other animations
+
+| CHRMODELS | Description |
+|-|-|
+|78|Bumping stomach (start)|
+|79|Bumping stomach (loop)|
+|80|Bumping stomach (stop)|
+
+### Character Select
+Table at `0x3C5FFC4`.
+
+| ID | Location | Description |
+|-|-|-|
+|0|CHRMODELS 16|Walk|
+|1|CHRMODELS 29|Launch line (start)|
+|2|CHRMODELS 30|Launch line (end)|
+|3|sonic.exe 0x3C5E87C|Fishing stance|
 
 ## Properties
 Here is the list of animation properties with more details than in the tables above. <br>Exceeding 12 will crash the game when the animation is called.
