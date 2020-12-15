@@ -11,7 +11,7 @@ In code, you can simply do `CharObj2Ptrs[PlayerID]->AnimationThing->Index = Anim
 **Notes:**
 * The same motion can be used several times in GamePlay tables but with different parameters (ie. Knuckles' gliding and Max Heat Attack animation are the same motion, but played faster for the latter.) 
 * A few character animations are stored in the executable, you will need _Split_ or _DataExtractor_ from [SA Tools](https://github.com/sonicretro/sa_tools) to get them.
-* For the character select array the game uses a null-terminated array of [[NJS_ACTION|List-of-structures]] pointers for each character. The first animation is the idle animation, other animations are played one by one until it reaches the end of the array. You will find the array addresses below.
+* For the character select the game uses a null-terminated array of [[NJS_ACTION|List-of-structures]] pointers for each character. The first animation is the idle animation, other animations are played one by one until it reaches the end of the array. You will find the array addresses below.
 
 Characters are listed in their internal character index order.
 
