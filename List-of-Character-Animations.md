@@ -13,7 +13,7 @@ In code, you can simply do `CharObj2Ptrs[PlayerID]->AnimationThing->Index = Anim
 * A few character animations are stored in the executable, you will need _Split_ or _DataExtractor_ from [SA Tools](https://github.com/sonicretro/sa_tools) to get them.
 * The Character Select as an array of 4 [[NJS_ACTION|List-of-structures]] pointers for each character. First is the idle animation, second is the selected animation, third is unknown and last is unused. You will find the array addresses below.
 
-Characters are listed in their internal character index order:
+Characters are listed in their internal character index order.
 
 1. [Sonic (Metal/Super Sonic)](#sonic)
     1. Sonic's gameplay animations
@@ -32,6 +32,7 @@ Characters are listed in their internal character index order:
     3. Character Select
 7. [Gamma](#gamma)
 8. [Big](#big)
+9. [Properties](#properties)
 
 ## Sonic
 There are 146 animation entries for the player, and 147 different animations in the DLL.
@@ -51,13 +52,13 @@ CHRMODELS Slots 24, 25, 26 are empty.
 |6|120|Bored Comment 2 -> Standing|0.25|0.25|Reverse (6)|0|
 |7|96|Standing on upward slope|1.00|0.25|Loop (3)|7|
 |8|97|Standing on downward slope|1.00|0.25|Loop (3)|8|
-|9|3|Walk 1|3.40|0.25|10|9|
-|10|4|Walk 2|1.40|0.25|10|10|
-|11|5|Walk 3|0.80|0.25|10|11|
-|12|6|Run 1|0.50|0.25|10|12|
-|13|18|Run 2|0.50|0.50|9|13|
-|14|14|Jump (in air)/Spindash (on ground)|0.20|0.25|10|14|
-|15|14|Roll|0.70|0.25|9|15|
+|9|3|Walk 1|3.40|0.25|Use input (10)|9|
+|10|4|Walk 2|1.40|0.25|Use input (10)|10|
+|11|5|Walk 3|0.80|0.25|Use input (10)|11|
+|12|6|Run 1|0.50|0.25|Use input (10)|12|
+|13|18|Run 2|0.50|0.50|Use input, slow (9)|13|
+|14|14|Jump (in air)/Spindash (on ground)|0.20|0.25|Use input (10)|14|
+|15|14|Roll|0.70|0.25|Use input, slow (9)|15|
 |16|8|Spring flight|1.00|0.25|Loop (3)|16|
 |17|9|Spring flight -> Falling|1.00|0.12|Once (4)|18|
 |18|10|Falling|1.00|0.25|Loop (3)|18|
@@ -65,7 +66,7 @@ CHRMODELS Slots 24, 25, 26 are empty.
 |20|7|Braking|1.00|0.25|Once (4)|0|
 |21|12|Push (start)|3.00|0.12|Once (4)|22|
 |22|13|Push (loop)|1.00|0.25|Loop (3)|22|
-|23|116|Take damage|1.00|1.00|5|23|
+|23|116|Take damage|1.00|1.00|Once -> stop (5)|23|
 |24|117|Hurt landing|1.00|1.00|Once (4)|0|
 |25|7|Braking|1.00|0.25|Loop (3)|25|
 |26|15|Caught in updraft|1.00|0.0625|Loop (3)|26|
@@ -107,50 +108,50 @@ CHRMODELS Slots 24, 25, 26 are empty.
 |62|41|Air toss|1.00|0.50|Once (4)|18|
 |63|23|Put object down|1.00|1.00|Reverse (6)|0|
 |64|119|Light dash flight|1.00|1.00|Loop (3)|31|
-|65|48|Ready to pull and riding in bumper car/rollercoaster|0.30|1.00|5|65|
-|66|51|Climbing monkey bars|1.00|1.00|12|66|
+|65|48|Ready to pull and riding in bumper car/rollercoaster|0.30|1.00|Once -> stop (5)|65|
+|66|51|Climbing monkey bars|1.00|1.00|Manual (12)|66|
 |67|53|Hold onto monkey bars (left arm forward)|0.25|0.25|Loop (3)|67|
 |68|52|Hold onto monkey bars (right arm forward)|0.25|0.25|Loop (3)|68|
-|69|93|Climbing ladder|1.00|1.00|12|69|
+|69|93|Climbing ladder|1.00|1.00|Manual (12)|69|
 |70|94|Shot from cannon|0.50|1.00|Loop (3)|70|
-|71|95|Slipping on ice|2.00|0.50|9|71|
+|71|95|Slipping on ice|2.00|0.50|Use input, slow (9)|71|
 |72|113|Jump panel flip|1.00|1.00|Once (4)|74|
-|73|114|Flight to next jump panel|2.00|1.00|5|73|
+|73|114|Flight to next jump panel|2.00|1.00|Once -> stop (5)|73|
 |74|123|Standing on jump panel|1.00|0.25|Loop (3)|74|
-|75|100|Win level|1.00|0.50|5|75|
+|75|100|Win level|1.00|0.50|Once -> stop (5)|75|
 |76|101|Win -> Standing|1.00|0.50|Once (4)|0|
 |77|42|Standing -> holding tree/rocket|1.00|0.12|Once (4)|78|
 |78|43|holding tree/rocket|1.00|0.12|Loop (3)|78|
 |79|99|Holding horizontal rocket|1.00|0.12|Loop (3)|79|
 |80|98|Holding vertical rocket|1.00|0.12|Loop (3)|80|
 |81|103|Captured by Egg Keeper|1.00|0.12|Loop (3)|81|
-|82|116|Frozen by enemy (same as last frame of damage animation)|15.00|1.00|5|82|
-|83|14|Spin|0.20|1.00|10|83|
+|82|116|Frozen by enemy (same as last frame of damage animation)|15.00|1.00|Once -> stop (5)|82|
+|83|14|Spin|0.20|1.00|Use input (10)|83|
 |84|115|Breathe bubble|0.25|1.00|Once (4)|18|
-|85|127|Drowning|0.50|1.00|5|85|
-|86|116|Begin death animation (midair, same as taking damage)|1.00|1.00|5|86|
-|87|118|Death animation|1.00|0.25|5|87|
+|85|127|Drowning|0.50|1.00|Once -> stop (5)|85|
+|86|116|Begin death animation (midair, same as taking damage)|1.00|1.00|Once -> stop (5)|86|
+|87|118|Death animation|1.00|0.25|Once -> stop (5)|87|
 |88|102|Sliding down water current|1.00|0.12|Loop (3)|88|
 |89|106|Sky Deck grasping cylinder|0.50|0.25|Loop (3)|89|
 |90|105|Sky Deck cylinder shimmy (Left)|2.00|0.25|Loop (3)|90|
 |91|104|Sky Deck cylinder shimmy (Right)|2.00|0.25|Loop (3)|91|
-|92|128|Slide down Sky Deck cylinder|0.50|0.25|5|92|
+|92|128|Slide down Sky Deck cylinder|0.50|0.25|Once -> stop (5)|92|
 |93|129|Slide down Sky Deck cylinder -> Sky Deck grasping cylinder|0.50|0.25|Once (4)|89|
 |94|91|Holding onto icicle|0.50|0.25|Loop (3)|94|
 |95|92|Slipping on icicle|1.00|0.25|Once (4)|94|
 |96|87|Jumping from icicle|1.00|1.00|Once (4)|97|
-|97|88|Flight from icicle|1.00|1.00|12|97|
+|97|88|Flight from icicle|1.00|1.00|Manual (12)|97|
 |98|88|Latching onto icicle|1.00|1.00|Once (4)|94|
 |99|89|Moving left on icicle|1.00|0.25|Loop (3)|99|
 |100|90|Moving right on icicle|1.00|0.25|Loop (3)|100|
 |101|90|Climbing icicle|1.00|0.25|Loop (3)|101|
 |102|62|Neutral on board|1.00|0.0625|Loop (3)|102|
-|103|58|Braking right on board|1.00|0.12|5|103|
-|104|59|Braking left on board|1.00|0.12|5|104|
+|103|58|Braking right on board|1.00|0.12|Once -> stop (5)|103|
+|104|59|Braking left on board|1.00|0.12|Once -> stop (5)|104|
 |105|61|Falling with board from jump|1.00|0.0625|Once (4)|111|
 |106|60|Jumping with Board|1.00|0.25|Once (4)|105|
-|107|54|Lean right on board|1.00|1.00|12|107|
-|108|55|Lean left on board|1.00|1.00|12|108|
+|107|54|Lean right on board|1.00|1.00|Manual (12)|107|
+|108|55|Lean left on board|1.00|1.00|Manual (12)|108|
 |109|56|Hit on board (moving left to right)|1.00|1.00|Once (4)|114|
 |110|57|hit on board (moving right to left)|1.00|1.00|Once (4)|114|
 |111|64|Falling with board from uneven terrain|1.00|0.50|Once (4)|112|
@@ -167,7 +168,7 @@ CHRMODELS Slots 24, 25, 26 are empty.
 |122|108|Spin jump trick -> Falling on Board|1.00|0.25|Once (4)|112|
 |123|72|Ramp jump (grabbing board on the left)|1.50|0.25|Once (4)|112|
 |124|63|Crouch on board|1.50|0.25|Loop (3)|124|
-|125|14|Spin (Pinball tables)|0.20|0.25|10|125|
+|125|14|Spin (Pinball tables)|0.20|0.25|Use input (10)|125|
 |126|135|Shower 1|0.25|0.25|Once (4)|127|
 |127|136|Shower 2|0.25|0.25|Loop (3)|127|
 |128|137|Shower 3|0.25|0.25|Once (4)|0|
@@ -190,9 +191,9 @@ CHRMODELS Slots 24, 25, 26 are empty.
 |140|136|139|Spring Flight->Falling|1.00|0.12|Once (4)|141|
 |141|137|140|Falling|1.00|0.25|Loop (3)|141|
 |142|138|141|Landing|1.00|1.00|Once (4)|134|
-|143|139|143|Victory|1.00|0.50|5|143|
+|143|139|143|Victory|1.00|0.50|Once -> stop (5)|143|
 |144|140|144|Victory->Standing|1.00|0.50|Once (4)|134|
-|145|141|142|Jumping|0.20|0.25|10|145|
+|145|141|142|Jumping|0.20|0.25|Use input (10)|145|
 
 ### Unused Sky chase animations
 These look like early sky chase animation, but I'm not sure.
@@ -243,7 +244,7 @@ There are 25 AnimData entries located at 0x38F3CE0, for 5 different animation.
 |6|0x8A3564|Run|1.00|1.00|Loop (3)|6|
 |7|0x8A3564|Run|1.00|1.00|Loop (3)|7|
 |8|0x8A3564|Run|1.00|1.00|Loop (3)|8|
-|9|0x89E254|Standing|1.00|1.00|10|9|
+|9|0x89E254|Standing|1.00|1.00|Use input (10)|9|
 |10|0x89E254|Standing|1.00|1.00|Loop (3)|10|
 |11|0x89E254|Standing|1.00|1.00|Loop (3)|11|
 |12|0x89E254|Standing|1.00|1.00|Once (4)|13|
@@ -277,13 +278,13 @@ Slot 9 in CHRMODELS is empty.
 |6|78|Idle/bored comment (end), start one but reversed|0.25|0.25|Reverse (6)|0|
 |7|58|Standing uphill|1.00|0.25|Loop (3)|7|
 |8|59|Standing downhill|1.00|0.25|Loop (3)|8|
-|9|83|Walking|3.40|0.25|9|9|
-|10|56|Jog|1.40|0.25|9|10|
-|11|56|Fast jog|1.00|0.25|9|11|
-|12|57|Run|1.00|0.25|9|12|
-|13|57|Run faster|1.00|0.25|9|13|
-|14|61|Jumping|0.20|0.25|10|14|
-|15|61|Rolling (same anim as 14)|0.70|0.25|9|15|
+|9|83|Walking|3.40|0.25|Use input, slow (9)|9|
+|10|56|Jog|1.40|0.25|Use input, slow (9)|10|
+|11|56|Fast jog|1.00|0.25|Use input, slow (9)|11|
+|12|57|Run|1.00|0.25|Use input, slow (9)|12|
+|13|57|Run faster|1.00|0.25|Use input, slow (9)|13|
+|14|61|Jumping|0.20|0.25|Use input (10)|14|
+|15|61|Rolling (same anim as 14)|0.70|0.25|Use input, slow (9)|15|
 |16|62|Duplicate roll/jump anim|1.00|0.50|Loop (3)|16|
 |17|4|Spring flight|1.00|0.25|Loop (3)|17|
 |18|5|Spring flight -> fall transition|1.00|0.12|Once (4)|19|
@@ -305,18 +306,18 @@ Slot 9 in CHRMODELS is empty.
 |34|61|Rolling after glide cancel|0.15|0.25|Once (4)|14|
 |35|15|Gliding (ID for Max Heat Attack)|1.50|0.50|Loop (3)|35|
 |36|sonic.exe 0x3C5D528|Unknown|0.15|0.25|Loop (3)|36|
-|37|43|Hurt|15.00|1.00|5|37|
-|38|9|Drowning|0.50|1.00|5|38|
-|39|40|Victory|1.00|0.50|5|39|
+|37|43|Hurt|15.00|1.00|Once -> stop (5)|37|
+|38|9|Drowning|0.50|1.00|Once -> stop (5)|38|
+|39|40|Victory|1.00|0.50|Once -> stop (5)|39|
 |40|41|Victory -> Standing|1.00|0.50|Once (4)|0|
 |41|0|Digging (begin)|0.70|0.25|Once (4)|42|
 |42|1|Digging (loop)|2.00|0.25|Loop (3)|42|
 |43|2|Emerging from digging|1.00|0.25|Loop (3)|43|
 |44|3|Jump from digging|1.00|0.12|Once (4)|19|
-|45|0|Failed digging (begin digging looped once)|0.70|0.25|12|0|
-|46|35|Climbing up/down|1.60|0.25|9|46|
-|47|42|Climb left|1.60|0.25|10|47|
-|48|52|Climb right|1.60|0.25|10|48|
+|45|0|Failed digging (begin digging looped once)|0.70|0.25|Manual (12)|0|
+|46|35|Climbing up/down|1.60|0.25|Use input, slow (9)|46|
+|47|42|Climb left|1.60|0.25|Use input (10)|47|
+|48|52|Climb right|1.60|0.25|Use input (10)|48|
 |49|39|Climb (stationary)|1.00|0.25|Loop (3)|49|
 |50|37|Reached top while climbing|1.00|0.12|Once (4)|0|
 |51|15|Gliding|1.00|0.25|Loop (3)|51|
@@ -369,10 +370,10 @@ Slot 9 in CHRMODELS is empty.
 |98|70|Throwing object in midair (identical copy)|1.00|0.50|Once (4)|19|
 |99|71|Throwing object (identical copy)|1.00|0.50|Once (4)|19|
 |100|28|Putting down object|1.00|1.00|Reverse (6)|0|
-|101|77|Climbing monkey bars|0.30|1.00|12|101|
+|101|77|Climbing monkey bars|0.30|1.00|Manual (12)|101|
 |102|76|Hanging from bars (Left arm in front)|0.25|0.25|Loop (3)|102|
 |103|75|Hanging from bars (Right arm in front)|0.25|0.25|Loop (3)|103|
-|104|27|Climbing ladder|0.50|1.00|12|104|
+|104|27|Climbing ladder|0.50|1.00|Manual (12)|104|
 |105|4|Spring flight|1.00|0.25|Loop (3)|105|
 |106|82|Standing (unused id?)|1.00|0.25|Loop (3)|106|
 |107|72|Grab rocket (start), same anim as holding start|1.00|0.12|Once (4)|108|
@@ -416,11 +417,11 @@ There are 8 AnimData entries located at 0x38F38F8, for 4 different animation. SA
 |Anim ID|SONIC.EXE|Description|Speed|Transition Speed|Parameters|Next Anim ID|
 |-|-|-|-|-|-|-|
 |0|0x8F83F4|Standing|1.00|0.0625|Loop (3)|0|
-|1|0x8FC8DC|Walk very fast|3.40|0.25|10|1|
-|2|0x8FC8DC|Walk fast|1.40|0.25|10|2|
-|3|0x8FC8DC|Walk|1.00|0.25|Loop (3)|3|
-|4|0x8FC8DC|Walk slowly|1.00|0.12|Once (4)|5|
-|5|0x8FC8DC|Walk|1.00|0.25|Loop (3)|5|
+|1|0x8FC8DC|Walk 1 (very fast)|3.40|0.25|Use input (10)|1|
+|2|0x8FC8DC|Walk 2 (fast)|1.40|0.25|Use input (10)|2|
+|3|0x8FC8DC|Walk (?)|1.00|0.25|Loop (3)|3|
+|4|0x8FC8DC|Walk (?)|1.00|0.12|Once (4)|5|
+|5|0x8FC8DC|Walk (?)|1.00|0.25|Loop (3)|5|
 |6|0x8F46BC|Shake head|1.00|1.00|Once (4)|0|
 |7|0x8F46BC|Shake head slow|1.00|0.25|Once (4)|0|
 |8|0x900814|Prayer|0.90|1.00|Once (4)|0|
@@ -440,13 +441,13 @@ There are 102 animation entry, for 80 different motions in CHRMODELS.
 |6|67|Bored comment (stop)|0.25|0.25|Reverse (6)|0|
 |7|53|Stand uphill|1.00|0.25|Loop (3)|7|
 |8|54|Stand downhill|1.00|0.25|Loop (3)|8|
-|9|70|Walk|3.40|0.25|9|9|
-|10|44|Jog 1|1.40|0.25|9|10|
-|11|45|Jog 2|1.00|0.25|9|11|
-|12|46|Run|1.00|0.25|9|12|
-|13|46|Run|1.00|0.25|9|13|
-|14|4|Jump|0.20|0.25|10|14|
-|15|69|Stand (?)|0.70|0.25|9|15|
+|9|70|Walk|3.40|0.25|Use input, slow (9)|9|
+|10|44|Jog 1|1.40|0.25|Use input, slow (9)|10|
+|11|45|Jog 2|1.00|0.25|Use input, slow (9)|11|
+|12|46|Run|1.00|0.25|Use input, slow (9)|12|
+|13|46|Run|1.00|0.25|Use input, slow (9)|13|
+|14|4|Jump|0.20|0.25|Use input (10)|14|
+|15|69|Stand (?)|0.70|0.25|Use input, slow (9)|15|
 |16|4|Spring flight (same as jump)|1.00|0.25|Loop (3)|16|
 |17|5|Spring flight -> fall|1.00|0.12|Once (4)|18|
 |18|6|Fall|1.00|0.25|Loop (3)|18|
@@ -465,15 +466,15 @@ There are 102 animation entry, for 80 different motions in CHRMODELS.
 |31|69|Stand (?)|1.00|0.0625|Once (4)|0|
 |32|66|Hang from balloon|0.20|0.0625|Loop (3)|32|
 |33|26|Hold reel|1.00|0.25|Once (4)|34|
-|34|27|Turn reel|1.00|0.25|12|34|
+|34|27|Turn reel|1.00|0.25|Manual (12)|34|
 |35|72|Start balancing|1.00|0.25|Once (4)|36|
-|36|73|Balancing|0.80|0.25|10|36|
-|37|7|Drowning|0.50|1.00|5|37|
+|36|73|Balancing|0.80|0.25|Use input (10)|36|
+|37|7|Drowning|0.50|1.00|Once -> stop (5)|37|
 |38|8|Take barrel|1.00|1.00|Once (4)|39|
 |39|9|Put barrel (on)|1.00|1.00|Once (4)|0|
 |40|10|Walk in barrel|1.00|1.00|Loop (3)|40|
-|41|9|Put barrel (off)|1.00|1.00|12|41|
-|42|29|Winning pose|0.50|1.00|5|42|
+|41|9|Put barrel (off)|1.00|1.00|Manual (12)|41|
+|42|29|Winning pose|0.50|1.00|Once -> stop (5)|42|
 |43|22|Hold object (start)|1.00|0.50|Once (4)|47|
 |44|18|Walk with object|1.00|0.50|Loop (3)|44|
 |45|23|Brake with object|1.00|0.50|Once (4)|47|
@@ -503,7 +504,7 @@ There are 102 animation entry, for 80 different motions in CHRMODELS.
 |69|62|Throw object (air)|1.00|0.50|Once (4)|18|
 |70|63|Put down object (air)|1.00|0.50|Once (4)|18|
 |71|22|Take object|1.00|1.00|Reverse (6)|0|
-|72|21|Ladder (up & down in code)|0.50|1.00|12|72|
+|72|21|Ladder (up & down in code)|0.50|1.00|Manual (12)|72|
 |73|4|Spring flight (again)|1.00|0.25|Loop (3)|73|
 |74|69|Stand (?)|1.00|0.25|Loop (3)|74|
 |75|42|Dizziness|1.00|0.25|Loop (3)|75|
@@ -520,10 +521,10 @@ There are 102 animation entry, for 80 different motions in CHRMODELS.
 |86|1|Hammer Attack|1.00|0.25|Once (4)|88|
 |87|2|Hammer Attack (stop)|1.00|0.25|Once (4)|0|
 |88|3|Hammer Spin Still|1.00|0.25|Once (4)|89|
-|89|40|Hammer Spin Turn|1.00|0.25|10|89|
-|90|41|Hammer Spin Attack|1.00|0.25|10|90|
+|89|40|Hammer Spin Turn|1.00|0.25|Use input (10)|89|
+|90|41|Hammer Spin Attack|1.00|0.25|Use input (10)|90|
 |91|42|Hammer Spin Dizziness|0.50|0.25|Loop (3)|91|
-|92|43|Walk with dizziness|3.00|0.25|9|92|
+|92|43|Walk with dizziness|3.00|0.25|Use input, slow (9)|92|
 |93|47|Hammer somersault start|1.00|0.25|Once (4)|94|
 |94|48|Hammer somersault attack|1.00|0.25|Once (4)|95|
 |95|50|Hammer somersault trick 1|1.00|0.25|Once (4)|96|
@@ -556,3 +557,22 @@ Table at `0x3C5FFD8`.
 |1|CHRMODELS 29|Win|
 |2|sonic.exe 0x3C5E87C|Unknown|
 |3|||
+
+## Properties
+Here is the list of animation properties with more details than in the tables above. <br>Exceeding 12 will crash the game when the animation is called.
+
+| ID | Description |
+|-|-|
+|0|Always the first frame|
+|1|Always the first frame|
+|2|Skip animation, puts the player in its default pose|
+|3|Loop animation|
+|4|Play once, smooth transition|
+|5|Play once, then stop at last frame|
+|6|Play reverse from last frame|
+|7|Play reverse from last frame then stop at first frame|
+|8|Play once, hard transition|
+|9|Directional input (slow)|
+|10|Directional input (normal)|
+|11|Directional input (fast)|
+|12|Manually controlled in code (first frame otherwise)|
