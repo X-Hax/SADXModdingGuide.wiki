@@ -41,7 +41,7 @@ CHRMODELS Slots 24, 25, 26 are empty.
 
 ### Gameplay animations
 **Sonic & Metal Sonic (SADX)**
-|Anim ID|CHRMODELS|Description|Speed|Transition Speed|Parameters|Next Anim ID|
+|Anim ID|DLL ID|Description|Speed|Transition Speed|Parameters|Next Anim ID|
 |-|-|-|-|-|-|-|
 |0|1|Standing|0.50|0.0625|Loop (3)|0|
 |1|122|Standing -> Surf Stance|0.25|0.25|Once (4)|2|
@@ -261,13 +261,159 @@ There are 25 AnimData entries located at 0x38F3CE0, for 5 different animation.
 |23|0x89E254|Standing|1.00|1.00|Once (4)|0|
 |24||Empty animation data|0.00|0.00|0|0|
 
+## Tails
+There are 135 animations for a total of 109 animations in CHRMODELS.DLL.
+
+### Gameplay animations
+|Anim ID|DLL ID|Description|Speed|Transition Speed|Parameters|Next Anim ID|
+|-|-|-|-|-|-|-|
+|0|79|Stand|0.50|0.0625|Loop (3)|0|
+|1|79|Stand (landing)|2.00|0.25|Once (4)|2|
+|2|79|Stand (after landing)|1.00|0.25|Loop (3)|2|
+|3|79|Stand (?)|1.00|0.25|Once (4)|0|
+|4|96|Look Around (start)|0.25|0.25|Once (4)|5|
+|5|97|Look Around|0.25|0.25|Once (4)|6|
+|6|96|Look Around (stop)|0.25|0.25|Reverse (6)|0|
+|7|82|Standing uphill|1.00|0.25|Loop (3)|7|
+|8|83|Standing downhill|1.00|0.25|Loop (3)|8|
+|9|80|Walk 1|3.40|0.25|Use input, slow (9)|9|
+|10|47|Walk 2|1.40|0.25|Use input, slow (9)|10|
+|11|47|Walk 3 (tail effect)|1.00|0.25|Use input, slow (9)|11|
+|12|48|Run 1|1.00|0.25|Use input, slow (9)|12|
+|13|48|Run 2|1.00|0.25|Use input, slow (9)|13|
+|14|64|Jump/Spin (spin is unused)|0.40|0.25|Use input (10)|14|
+|15|64|Roll|0.70|0.25|Use input, slow (9)|15|
+|16|65|Spinball|1.00|0.50|Loop (3)|16|
+|17|11|Spring flight|1.00|0.25|Loop (3)|17|
+|18|12|Spring flight -> fall|1.00|0.12|Once (4)|19|
+|19|13|Fall|1.00|0.25|Loop (3)|19|
+|20|14|Land|1.00|1.00|Once (4)|0|
+|21|67|Brake|1.00|0.25|Once (4)|0|
+|22|68|Brake turn|1.00|1.00|Once (4)|0|
+|23|80|Walk (?)|1.00|0.0625|Loop (3)|23|
+|24|74|Push (start)|3.00|0.12|Once (4)|25|
+|25|43|Push|1.00|0.25|Loop (3)|25|
+|26|35|Hurt|1.00|1.00|Once -> stop (5)|26|
+|27|36|Hurt recover|1.00|0.12|Once (4)|1|
+|28|37|Dying|1.00|0.12|Once -> stop (5)|28|
+|29|38|Dying (head shaking)|1.00|0.12|Loop (3)|29|
+|30|85|Drowning (start)|0.25|1.00|Once (4)|19|
+|31|85|Drowning (end)|0.50|1.00|Once -> stop (5)|31|
+|32|67|Brake again|1.00|0.25|Loop (3)|32|
+|33|46|Tumbling|1.00|0.0625|Loop (3)|33|
+|34|15|Tumbling -> sit|1.00|0.25|Once (4)|35|
+|35|16|Sit -> get up|1.00|0.0625|Once (4)|0|
+|36|66|Lying -> get up|1.00|0.0625|Once (4)|0|
+|37|17|Fly|0.30|0.0625|Loop (3)|37|
+|38|18|Fly max height|0.40|1.00|Once (4)|39|
+|39|19|Fly descend|0.50|0.0625|Loop (3)|39|
+|40|20|Another fly|0.30|0.0625|Loop (3)|40|
+|41|20|Another fly|0.30|0.0625|Loop (3)|41|
+|42|19|Fly exhausted|0.50|0.0625|Loop (3)|42|
+|43|0|Tail attack|1.00|0.12|Once (4)|0|
+|44|3|SpinAttack 1|1.00|0.12|Once (4)|0|
+|45|4|SpinAttack 2|1.00|0.12|Once (4)|0|
+|46|5|SpinAttack 3|1.00|0.12|Once (4)|0|
+|47|6|SpinAttack 4|1.00|0.12|Once (4)|0|
+|48|7|SpinAttack 5|1.00|0.12|Once (4)|0|
+|49|8|SpinAttack 6|1.00|0.12|Once (4)|0|
+|50|9|SpinAttack 7|1.00|0.12|Once (4)|0|
+|51|10|SpinAttack 8|1.00|0.12|Once (4)|0|
+|52|1|SpinAttack 9|1.00|0.12|Once (4)|0|
+|53|2|SpinAttack 10|1.00|0.12|Once (4)|0|
+|54|39|Victory|1.00|0.50|Once -> stop (5)|54|
+|55|40|Victory -> stand|1.00|0.50|Once (4)|0|
+|56|41|Loosing (start)|1.00|0.50|Once (4)|57|
+|57|42|Loosing (loop)|1.00|0.50|Loop (3)|57|
+|58|25|Pick up object|1.00|0.50|Once (4)|62|
+|59|26|Walk with object|1.00|0.50|Loop (3)|59|
+|60|27|Brake with object|1.00|0.50|Once (4)|62|
+|61|28|Brake turn with object|1.00|0.50|Once (4)|62|
+|62|29|Hold object|0.00|0.50|Loop (3)|62|
+|63|30|Walk with object 2|1.00|0.50|Loop (3)|63|
+|64|11|Spring flight (?)|1.00|0.25|Loop (3)|17|
+|65|12|Flight -> fall (?)|1.00|0.50|Once (4)|19|
+|66|11|Spring flight (?)|1.00|0.25|Loop (3)|17|
+|67|12|Flight -> fall (?)|1.00|0.50|Once (4)|19|
+|68|13|Fall|1.00|0.25|Loop (3)|17|
+|69|11|Spring flight (?)|1.00|0.50|Once (4)|17|
+|70|14|Landing (?)|1.00|0.50|Once (4)|17|
+|71|79|Stand (?)|0.50|0.50|Once (4)|9|
+|72|79|Stand (?)|0.50|0.50|Loop (3)|72|
+|73|71|Pull object|1.00|0.50|Loop (3)|73|
+|74|63|Shake tree|0.50|0.50|Loop (3)|74|
+|75|86|Shake (start)|0.50|0.50|Once (4)|76|
+|76|87|Shake (loop)|0.50|0.50|Loop (3)|76|
+|77|88|Shake (stop)|0.50|0.50|Once (4)|62|
+|78|74|Grab|1.00|0.50|Once (4)|79|
+|79|75|Grab (stationary)|1.00|0.50|Loop (3)|79|
+|80|25|Take object (?)|1.00|0.50|Loop (3)|80|
+|81|25|Take object (?)|1.00|0.50|Once (4)|82|
+|82|25|Take object (?)|1.00|0.50|Loop (3)|82|
+|83|25|Take object|1.00|0.50|Once (4)|62|
+|84|72|Throw object far|1.00|0.50|Once (4)|0|
+|85|73|Throw object|1.00|0.50|Once (4)|0|
+|86|72|Throw object far (air)|1.00|0.50|Once (4)|19|
+|87|73|Throw object (air)|1.00|0.50|Once (4)|19|
+|88|25|Put down object|1.00|1.00|Reverse (6)|0|
+|89|?||0.30|1.00|Once -> stop (5)|89|
+|90|78|Monkey bars|0.30|1.00|Manual (12)|90|
+|91|77|Monkey bars (stationary left)|0.25|0.25|Loop (3)|91|
+|92|76|Monkey bars (stationary right)|0.25|0.25|Loop (3)|92|
+|93|31|Ladder up|0.50|1.00|Manual (12)|93|
+|94|81|Ladder|0.50|1.00|Loop (3)|94|
+|95|11|Launch from cannon|1.00|0.25|Loop (3)|95|
+|96|79|Stand again (?)|1.00|0.25|Loop (3)|96|
+|97|74|Look Around again (?)|1.00|0.12|Once (4)|98|
+|98|75|Grab stationary again (?)|1.00|0.12|Loop (3)|98|
+|99|45|Vertical rocket|1.00|0.12|Loop (3)|99|
+|100|44|Horizontal rocket|1.00|0.12|Loop (3)|100|
+|101|35|Hurt again (?)|15.00|1.00|Once -> stop (5)|101|
+|102|34|Hold SkyDeck cylinder|0.50|0.25|Loop (3)|102|
+|103|33|Go left on SD cylinder|2.00|0.25|Loop (3)|103|
+|104|32|Go right on SD cylinder|2.00|0.25|Loop (3)|104|
+|105|91|Slip from SD cylinder|0.50|0.25|Once -> stop (5)|105|
+|106|92|Slip -> hold SD cylinder|0.50|0.25|Once (4)|102|
+|107|51|Board|1.00|0.0625|Loop (3)|107|
+|108|51|Board (?)|1.00|0.12|Once -> stop (5)|108|
+|109|51|Board (?)|1.00|0.12|Once -> stop (5)|109|
+|110|54|Board jump|1.00|0.0625|Once (4)|116|
+|111|53|Board flying|1.00|0.25|Once (4)|110|
+|112|58|Lean right on board|1.00|1.00|Manual (12)|112|
+|113|56|Lean left on board|1.00|1.00|Manual (12)|113|
+|114|57|Board shaken|1.00|1.00|Once (4)|119|
+|115|55|Board shaken|1.00|1.00|Once (4)|119|
+|116|49|Board fall|0.30|0.50|Loop (3)|117|
+|117|49|Board fall|0.30|0.50|Loop (3)|117|
+|118|50|Board hurt|1.00|0.50|Once (4)|107|
+|119|51|Board slow|1.00|0.0625|Loop (3)|119|
+|120|51|Board slow|1.00|0.0625|Once (4)|107|
+|121|61|Board trick 1|0.80|0.0625|Once (4)|117|
+|122|62|Board trick 2|1.10|0.0625|Once (4)|117|
+|123|59|Board trick 3|1.50|1.00|Once (4)|124|
+|124|59|Board trick 3, 2nd time|1.50|1.00|Once (4)|125|
+|125|59|Board trick 3, 3rd time|1.50|0.25|Once (4)|117|
+|126|60|Board crouch|1.50|0.25|Once (4)|117|
+|127|52|Board (?)|1.50|0.25|Loop (3)|127|
+|128|64|Spin for something else (?)|0.20|0.25|Use input (10)|128|
+|129|79|Stand (?)|0.25|0.25|Once (4)|130|
+|130|79|Stand (?)|0.25|0.25|Loop (3)|130|
+|131|79|Stand (?)|0.25|0.25|Once (4)|0|
+|132|110|Pet chao (start)|1.00|1.00|Once (4)|133|
+|133|111|Pet chao (loop)|0.50|1.00|Loop (3)|133|
+|134|112|Pet chao (end)|1.00|1.00|Once (4)|0|
+|135|113|Whistle|1.00|1.00|Once (4)|0|
+
+### Other animations
+### Character Select animations
+
 ## Knuckles
 There are 115 animation entries for players, for 89 different animations in the DLL.
 
 Slot 9 in CHRMODELS is empty.
 
 ### Gameplay animations
-|Anim ID|CHRMODELS|Description|Speed|Transition Speed|Parameters|Next Anim ID|
+|Anim ID|DLL ID|Description|Speed|Transition Speed|Parameters|Next Anim ID|
 |-|-|-|-|-|-|-|
 |0|82|Standing|1.00|0.0625|Loop (3)|0|
 |1|82|Fast standing (after Max Heat Attack)|2.00|0.25|Once (4)|2|
@@ -430,7 +576,7 @@ There are 8 AnimData entries located at 0x38F38F8, for 4 different animation. SA
 There are 102 animation entry, for 80 different motions in CHRMODELS.
 
 ### Gameplay animations
-|Anim ID|CHRMODELS|Description|Speed|Transition|Type|NextAnim|
+|Anim ID|DLL ID|Description|Speed|Transition|Type|NextAnim|
 |-|-|-|-|-|-|-|
 |0|69|Main Stand|1.00|0.0625|Loop (3)|0|
 |1|69|Stand fast (after jump)|2.00|0.25|Once (4)|2|
