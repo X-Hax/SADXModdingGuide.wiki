@@ -721,6 +721,122 @@ Table at `0x3C5FFD8`.
 |2|sonic.exe 0x3C5E87C|Win stance|
 |3|||
 
+## Big
+
+### Gameplay animations
+
+There are 104 animation entries for Big, with a total of 77 animations in CHRMODELS.DLL. 
+
+Big has a lot of unused entries inbetween some hold object animation, probably scrapped object animations like jump or spring since it uses the holding rock animations for that.
+
+|Anim ID|DLL ID|Description|Speed|Transition Speed|Parameters|Next Anim ID|
+|-|-|-|-|-|-|-|
+|0|23|Stand|0.20|0.0625|Loop (3)|0|
+|1|72|Look around (start)|0.20|0.0625|Once (4)|2|
+|2|73|Look around|0.20|0.12|Once (4)|3|
+|3|72|Look around (end)|0.20|0.12|Reverse (6)|0|
+|4|81|Stand uphill|0.20|0.0625|Loop (3)|4|
+|5|82|Stand downhill|0.20|0.0625|Loop (3)|5|
+|6|14|Land|1.00|1.00|Once (4)|0|
+|7|24|Walk 1|2.00|0.25|Use input, slow (9)|7|
+|8|16|Walk 2|1.40|0.25|Use input, slow (9)|8|
+|9|16|Walk 2 again|0.80|0.25|Use input, slow (9)|9|
+|10|16|Walk 2 again|0.50|0.25|Use input, slow (9)|10|
+|11|16|Walk 2 again|0.50|0.50|Use input, slow (9)|11|
+|12|1|Spring flight|1.00|0.25|Loop (3)|12|
+|13|2|Spring fall|1.00|0.12|Once (4)|14|
+|14|13|Fall|1.00|0.25|Loop (3)|14|
+|15|1|Spring flight again|1.00|0.25|Loop (3)|15|
+|16|24|Walk 1 again|1.00|0.25|Once (4)|0|
+|17|21|Grab|1.00|0.12|Once (4)|18|
+|18|15|Push|0.30|0.25|Loop (3)|18|
+|19|60|Hurt|1.00|1.00|Once -> stop (5)|19|
+|20|61|Hurt recover|1.00|1.00|Once (4)|0|
+|21|24|Walk 1 again (unused?)|1.00|0.0625|Loop (3)|21|
+|22|24|Walk 1 again (unused?)|1.00|0.50|Once (4)|23|
+|23|24|Walk 1 again (unused?)|1.00|0.0625|Once (4)|0|
+|24|24|Walk 1 again (unused?)|0.90|1.00|Once (4)|0|
+|25|24|Walk 1 again (unused?)|1.00|0.0625|Loop (3)|25|
+|26|12|Grab rock|0.25|0.12|Once (4)|30|
+|27|9|Walking with rock|0.60|0.12|Use input, slow (9)|27|
+|28|10|Holding rock (start)|1.00|0.50|Once (4)|30|
+|29|10|Holding rock (start)|1.00|0.50|Once (4)|30|
+|30|10|Holding rock (loop)|0.25|0.0625|Loop (3)|30|
+|31|11|Walking with rock 2|1.00|0.12|Use input, slow (9)|31|
+|32|10|Holding rock again|1.00|0.50|Loop (3)|32|
+|33|18|Pull|0.30|0.12|Loop (3)|33|
+|34|17|Shake tree|0.50|0.12|Loop (3)|34|
+|35|21|Grab (start)|1.00|0.25|Once (4)|36|
+|36|22|Grab|0.25|0.50|Loop (3)|36|
+|37|5|Hang|1.00|0.25|Loop (3)|37|
+|38|6|Flight with rock|1.00|0.25|Once (4)|39|
+|39|7|Fall with rock|1.00|0.25|Loop (3)|39|
+|40|8|Land with rock|1.00|0.25|Once (4)|30|
+|41|19|Throw rock|1.00|0.50|Once (4)|0|
+|42|20|Put rock|1.00|0.50|Once (4)|0|
+|43|19|Throw rock (air)|1.00|0.50|Once (4)|14|
+|44|20|Put rock (air)|1.00|0.50|Once (4)|14|
+|45|12|Hold rock (start)|0.25|1.00|Reverse (6)|0|
+|46|25|Ladder|0.50|1.00|Manual (12)|46|
+|47|28|Launched? Swimming?|0.30|1.00|Loop (3)|47|
+|48|27|Win|0.50|0.50|Loop (3)|48|
+|49|0|Rod attack|1.00|1.00|Once (4)|0|
+|50|4|Fish start|1.00|1.00|Once -> stop (5)|0|
+|51|4|Fishing|1.00|1.00|Manual (12)|0|
+|52|29|Launch line (start)|1.00|1.00|Once -> stop (5)|53|
+|53|30|Launch line > start fishing|1.00|1.00|Once (4)|50|
+|54|30|Launch line > can't fish|1.00|1.00|Once (4)|0|
+|55|31|Fishing, shake up|0.50|1.00|Once (4)|51|
+|56|32|Fishing, shake left|0.50|1.00|Once (4)|51|
+|57|33|Fishing, shake right|0.50|1.00|Once (4)|51|
+|58|34|Fishing, go left|0.50|1.00|Once (4)|51|
+|59|35|Fishing, go right|0.50|1.00|Once (4)|51|
+|60|36|Caught fish|0.50|1.00|Loop (3)|60|
+|61|37|Caught big fish|0.50|1.00|Loop (3)|61|
+|62|38|Win|0.50|1.00|Loop (3)|62|
+|63|57|Lost start|0.50|1.00|Once (4)|64|
+|64|58|Lost|0.50|1.00|Loop (3)|0|
+|65|59|Lost recover (unused?)|1.00|1.00|Loop (3)|0|
+|66|55|Launch line while floating (start)|0.50|1.00|Once -> stop (5)|67|
+|67|56|Launch line while floating  (end)|0.50|1.00|Once -> stop (5)|92|
+|68|56|Fishing on water|0.50|1.00|Manual (12)|92|
+|69|39|Fishing on water, shake up|0.50|0.12|Once (4)|68|
+|70|40|Fishing on water, shake left|0.50|0.12|Once (4)|68|
+|71|41|Fishing on water, shake right|0.50|0.12|Once (4)|68|
+|72|42|Fishing on water, go left|0.50|0.12|Once (4)|68|
+|73|43|Fishing on water, go right|0.50|0.12|Once (4)|68|
+|74|44|Hold object|0.30|0.0625|Loop (3)|74|
+|75|45|Walk with object|1.00|0.12|Use input, slow (9)|75|
+|76|46|Walk with object 2|0.60|0.12|Use input, slow (9)|76|
+|77|None|Unused|1.00|1.00|Loop (3)|0|
+|78|48|Pick up object|0.25|0.12|Once (4)|74|
+|79|None|Unused|1.00|1.00|Loop (3)|0|
+|80|48|Put down object|0.25|1.00|Reverse (6)|0|
+|81|None|Unused|1.00|1.00|Loop (3)|0|
+|82|None|Unused|1.00|1.00|Loop (3)|0|
+|83|None|Unused|1.00|1.00|Loop (3)|0|
+|84|None|Unused|1.00|1.00|Loop (3)|0|
+|85|None|Unused|1.00|1.00|Loop (3)|0|
+|86|64|Start swimming|0.50|0.12|Once (4)|87|
+|87|67|Swimming on water|0.50|1.00|Loop (3)|87|
+|88|65|Float -> Dive|1.00|0.12|Once (4)|89|
+|89|66|Diving|0.30|1.00|Loop (3)|89|
+|90|68|Diving -> swim up|1.00|0.12|Once (4)|91|
+|91|69|Swim up|0.30|1.00|Loop (3)|91|
+|92|70|Float on water|0.30|0.0625|Loop (3)|92|
+|93|74|Shake object (start)|0.50|0.50|Once (4)|94|
+|94|75|Shake object (loop)|0.50|0.50|Loop (3)|94|
+|95|76|Shake object (stop)|0.50|0.50|Once (4)|74|
+|96|sonic.exe 0x3C5D520|Bumper Car|0.30|0.25|Once -> stop (5)|96|
+|97|63|Dive -> Touched seabed|1.00|1.00|Once (4)|0|
+|98|77|Drown|0.50|1.00|Once -> stop (5)|98|
+|99|60|Hurt again?|1.00|1.00|Once -> stop (5)|99|
+|100|62|Death|1.00|1.00|Once -> stop (5)|100|
+|101|86|Pet chao (start)|1.00|1.00|Once (4)|102|
+|102|87|Pet chao (loop)|0.50|1.00|Loop (3)|102|
+|103|88|Pet chao (stop)|1.00|1.00|Once (4)|0|
+|104|89|Whistle|1.00|1.00|Once (4)|0|
+
 ## Properties
 Here is the list of animation properties with more details than in the tables above. <br>Exceeding 12 will crash the game when the animation is called.
 
