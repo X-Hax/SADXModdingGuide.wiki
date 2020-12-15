@@ -11,7 +11,7 @@ In code, you can simply do `CharObj2Ptrs[PlayerID]->AnimationThing->Index = Anim
 **Notes:**
 * The same motion can be used several times in GamePlay tables but with different parameters (ie. Knuckles' gliding and Max Heat Attack animation are the same motion, but played faster for the latter.) 
 * A few character animations are stored in the executable, you will need _Split_ or _DataExtractor_ from [SA Tools](https://github.com/sonicretro/sa_tools) to get them.
-* The Character Select as an array of 4 [[NJS_ACTION|List-of-structures]] pointers for each character. First is the idle animation, second is the selected animation, third is unknown and last is unused. You will find the array addresses below.
+* The Character Select as an array of 4 [[NJS_ACTION|List-of-structures]] pointers for each character. First is the idle animation, second is the selected animation, third is the stance animation and last is unused. You will find the array addresses below.
 
 Characters are listed in their internal character index order.
 
@@ -225,7 +225,7 @@ Table at `0x3C5FF94`.
 |-|-|-|
 |0|CHRMODELS 5|Walk 3|
 |1|CHRMODELS 100|Win|
-|2|sonic.exe 0x3C5E884|Unknown|
+|2|sonic.exe 0x3C5E884|Win stance|
 |3|||
 
 ## Eggman
@@ -421,7 +421,7 @@ Table at `0x3C5FF84`.
 |-|-|-|
 |0|CHRMODELS 17|Fly|
 |1|CHRMODELS 39|Win|
-|2|sonic.exe 0x3C5E89C|Unknown|
+|2|sonic.exe 0x3C5E89C|Win stance|
 |3|||
 
 ## Knuckles
@@ -569,7 +569,7 @@ Table at `0x3C5FFA4`.
 |-|-|-|
 |0|CHRMODELS 81|Threatening pose (loop)|
 |1|CHRMODELS 40|Win|
-|2|sonic.exe 0x3C5E874|Unknown|
+|2|sonic.exe 0x3C5E874|Win stance|
 |3|||
 
 ## Tikal
@@ -718,7 +718,7 @@ Table at `0x3C5FFD8`.
 |-|-|-|
 |0|CHRMODELS 70|Walk|
 |1|CHRMODELS 29|Win|
-|2|sonic.exe 0x3C5E87C|Unknown|
+|2|sonic.exe 0x3C5E87C|Win stance|
 |3|||
 
 ## Properties
