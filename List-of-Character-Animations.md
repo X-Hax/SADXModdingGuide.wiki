@@ -16,20 +16,11 @@ In code, you can simply do `CharObj2Ptrs[PlayerID]->AnimationThing->Index = Anim
 Characters are listed in their internal character index order.
 
 1. [Sonic (Metal/Super Sonic)](#sonic)
-    1. Sonic's gameplay animations
-    2. Unused Sky Chase plane animations
-    3. Character Select
 2. [Eggman (unused)](#eggman)
 3. [Tails](#tails)
 4. [Knuckles](#knuckles)
-    1. Gameplay animations
-    2. Other animations
-    3. Character Select
 5. [Tikal (unused)](#tikal)
 6. [Amy](#amy)
-    1. Gameplay animations
-    2. Other animations
-    3. Character Select
 7. [Gamma](#gamma)
 8. [Big](#big)
 9. [Properties](#properties)
@@ -716,6 +707,115 @@ Table at `0x3C5FFD8`.
 |0|CHRMODELS 70|Walk|
 |1|CHRMODELS 29|Win|
 |2|sonic.exe 0x3C5E87C|Win stance|
+
+## Gamma
+
+There are 91 animation entries for Gamma, with 78 different animations in CHRMODELS.DLL.
+
+### Gameplay animations
+
+|Anim ID|Motion ID|Description|Speed|Transition Speed|Parameters|Next Anim ID|
+|-|-|-|-|-|-|-|
+|0|0|Stand|0.30|0.0625|Loop (3)|0|
+|1|3|Walk 1|0.30|0.25|Use input, slow (9)|1|
+|2|4|Walk 2|0.30|0.25|Use input, slow (9)|2|
+|3|5|Stand -> wheel|0.30|0.25|Once (4)|5|
+|4|6|Wheel mode|0.30|0.25|Use input, slow (9)|4|
+|5|6|Wheel mode|0.30|0.12|Use input, slow (9)|5|
+|6|14|Jumping|0.30|0.25|Loop (3)|6|
+|7|15|Jump -> fall|0.30|0.12|Once (4)|8|
+|8|16|Fall|0.30|0.25|Loop (3)|8|
+|9|17|Land|0.30|0.25|Once (4)|0|
+|10|0|Stand (?)|8.00|0.25|Once (4)|0|
+|11|27|Push 1|3.00|0.12|Once (4)|12|
+|12|28|Push 2|1.00|0.25|Loop (3)|12|
+|13|57|Hurt|1.00|0.25|Once -> stop (5)|14|
+|14|58|Stagger|1.00|0.25|Once (4)|0|
+|15|0|Stand (?)|1.00|0.25|Loop (3)|15|
+|16|0|Stand (?)|1.00|0.0625|Loop (3)|16|
+|17|23|unused wheel spin|1.00|0.50|Once (4)|18|
+|18|0|Stand (?)|1.00|0.0625|Once (4)|0|
+|19|20|Turnaround|0.90|1.00|Once (4)|0|
+|20|0|Stand (?)|1.00|0.0625|Loop (3)|20|
+|21|38|Pick up object|1.00|0.50|Once (4)|25|
+|22|40|Walk with object 1|1.00|0.50|Loop (3)|22|
+|23|45|Hold object|1.00|1.00|Once (4)|25|
+|24|44|Drive with object turnaround|1.00|0.50|Once (4)|55|
+|25|45|Hold object (?)|0.10|0.0625|Loop (3)|25|
+|26|39|Walk with object 2|1.00|0.50|Loop (3)|26|
+|27|29|Pull|1.00|0.50|Loop (3)|27|
+|28|26|Shake tree|0.50|0.50|Loop (3)|28|
+|29|25|Grab (start)|1.00|0.50|Once (4)|30|
+|30|26|Grabbed|0.00|0.50|Loop (3)|30|
+|31|31|Jump with object|1.00|0.50|Loop (3)|31|
+|32|32|Fall transition with object|1.00|0.50|Once (4)|33|
+|33|33|Fall with object|1.00|0.50|Loop (3)|33|
+|34|34|Land with object|1.00|0.50|Once (4)|25|
+|35|46||1.00|0.50|Once (4)|0|
+|36|47||1.00|0.50|Once (4)|0|
+|37|46||1.00|0.50|Once (4)|8|
+|38|47||1.00|0.50|Once (4)|8|
+|39|38||1.00|0.50|Reverse (6)|0|
+|40|13||1.00|0.25|Once (4)|6|
+|41|30||1.00|0.25|Once (4)|31|
+|42|1||0.50|0.17|Once (4)|43|
+|43|2||0.50|0.17|Once (4)|43|
+|44|21||1.50|0.25|Once (4)|46|
+|45|22||1.50|0.25|Once (4)|46|
+|46|24||1.00|1.00|Loop (3)|46|
+|47|18||1.00|0.25|Once (4)|5|
+|48|48||1.00|0.25|Once (4)|49|
+|49|49||1.00|0.25|Loop (3)|49|
+|50|35||1.50|0.25|Once (4)|52|
+|51|36||1.00|0.25|Once (4)|52|
+|52|37||1.00|0.25|Loop (3)|52|
+|53|40||0.50|0.25|Use input, slow (9)|53|
+|54|41||0.80|0.25|Once (4)|55|
+|55|42||0.50|0.25|Use input, slow (9)|55|
+|56|0|Stand (?)|1.00|0.0625|Reverse (6)|10|
+|57|41||1.00|1.00|Reverse (6)|25|
+|58|22||1.50|0.25|Reverse (6)|5|
+|59|35||1.50|0.25|Reverse (6)|55|
+|60|19||0.90|1.00|Once (4)|5|
+|61|44||1.00|1.00|Once (4)|57|
+|62|51||1.00|0.25|Reverse (6)|63|
+|63|51||1.00|0.25|Once (4)|62|
+|64|52||1.00|0.17|Reverse (6)|65|
+|65|52||1.00|0.25|Once (4)|64|
+|66|53||1.00|0.12|Manual (12)|66|
+|67|77||0.35|1.00|Once -> stop (5)|67|
+|68|55||0.35|1.00|Once (4)|0|
+|69|56||1.00|0.25|Once -> stop (5)|69|
+|70|0|Stand (?)|1.00|0.25|Once (4)|69|
+|71|0|Stand (?)|1.00|0.25|Once (4)|69|
+|72|sonic.exe 0x3C5D530|Bumper Car|1.00|0.25|Once -> stop (5)|72|
+|73|59||0.25|0.17|Once (4)|74|
+|74|60||0.25|0.17|Once (4)|75|
+|75|59||0.25|0.17|Reverse (6)|0|
+|76|66||0.50|0.17|Once (4)|77|
+|77|67||0.50|0.17|Once (4)|77|
+|78|68||0.50|0.17|Once (4)|0|
+|79|69||0.50|0.17|Once (4)|80|
+|80|70||0.50|0.17|Once (4)|80|
+|81|71||0.50|0.17|Once (4)|0|
+|82|72||0.50|0.17|Once (4)|83|
+|83|73||0.50|0.17|Loop (3)|83|
+|84|74||0.50|0.17|Once (4)|25|
+|85|75||1.00|0.17|Loop (3)|85|
+|86|76||1.00|0.17|Loop (3)|86|
+|87|62||1.00|1.00|Once (4)|88|
+|88|63||0.50|1.00|Loop (3)|88|
+|89|64||1.00|1.00|Once (4)|0|
+|90|65||1.00|1.00|Once (4)|0|
+
+### Character Select
+Table at `0x3C5FFB4`.
+
+| ID | Location | Description |
+|-|-|-|
+|0|CHRMODELS 2|Holding weapon stance|
+|1|sonic.exe 0x3C5E894|Fire up|
+|2|sonic.exe 0x3C5E86C|Stance|
 
 ## Big
 
