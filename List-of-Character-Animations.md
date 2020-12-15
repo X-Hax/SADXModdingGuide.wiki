@@ -264,6 +264,8 @@ There are 25 AnimData entries located at 0x38F3CE0, for 5 different animation.
 ## Tails
 There are 135 animations for a total of 109 animations in CHRMODELS.DLL.
 
+ID 84, 89, 90, 98 and 99 in CHRMODELS are unused.
+
 ### Gameplay animations
 |Anim ID|DLL ID|Description|Speed|Transition Speed|Parameters|Next Anim ID|
 |-|-|-|-|-|-|-|
@@ -356,7 +358,7 @@ There are 135 animations for a total of 109 animations in CHRMODELS.DLL.
 |86|72|Throw object far (air)|1.00|0.50|Once (4)|19|
 |87|73|Throw object (air)|1.00|0.50|Once (4)|19|
 |88|25|Put down object|1.00|1.00|Reverse (6)|0|
-|89|?||0.30|1.00|Once -> stop (5)|89|
+|89|sonic.exe 0x3C5D540|Bumper Car|0.30|1.00|Once -> stop (5)|89|
 |90|78|Monkey bars|0.30|1.00|Manual (12)|90|
 |91|77|Monkey bars (stationary left)|0.25|0.25|Loop (3)|91|
 |92|76|Monkey bars (stationary right)|0.25|0.25|Loop (3)|92|
@@ -405,7 +407,22 @@ There are 135 animations for a total of 109 animations in CHRMODELS.DLL.
 |135|113|Whistle|1.00|1.00|Once (4)|0|
 
 ### Other animations
-### Character Select animations
+
+| CHRMODELS | Description |
+|-|-|
+|69|Lying on stomach|
+|70|Lying on stomach -> sit|
+|100-109|Old Sky Chase anims?|
+
+### Character Select
+Table at `0x3C5FF84`.
+
+| ID | Location | Description |
+|-|-|-|
+|0|CHRMODELS 17|Fly|
+|1|CHRMODELS 39|Win|
+|2|sonic.exe 0x3C5E89C|Unknown|
+|3|||
 
 ## Knuckles
 There are 115 animation entries for players, for 89 different animations in the DLL.
