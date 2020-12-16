@@ -1,17 +1,8 @@
-Most character animations ("motions") are in CHRMODELS.DLL.
+This page contains the list of character animations set up for gameplay, not events.<br>A gameplay animation (AnimData) is composed of a motion pointer and different parameters (like speed, transition speed, play mode...)
 
-If you want to edit the motion data, you will have to modify them by following the [[Animation Editing]] tutorial with the animation file you want to edit. In SA Tools, character animations are split in `YourProject\CHRMODELS\___XXX_ACTIONS` where XXX is the character's internal name. Animations are named by their position inside CHRMODELS. In the tables below, you can find which is what by looking at the `DLL ID` columns.
+Most of the gameplay motions are in [[CHRMODELS.DLL|content-of-chrmodels_dll]], the gameplay animation tables basically tell the game which motion from the DLL to use for the current animation and how to play it. Only "Bumper Car" animations are not stored in the DLL, as stated in the tables below. See [[Animation Editing]] if you want to edit motions. Not all animations from the DLL are necessarily in these tables.
 
-Most character animations are put into the **GamePlay Animation Tables** of the characters. These are tables of [[AnimData|List-of-structures]] entries: an entry contains a pointer to the [[NJS_ACTION|List-of-structures]] (motion data) and additional parameters such as _speed_, _play mode_ or _next animation_. The list below show the content of these tables, with the CHRMODEL ID of the motion if you want to edit it with the tutorial aforementioned.
-
-To edit the currently playing animation in game you need to get the [[CharObj2|List-of-structures]] of your player. There is an array of CharObj2 pointers at `0x03B3CDF0`, one pointer per player (8 players, but only the first two are used). The 0x124 offset is the current animation ID, you should put the ID of the `Anim ID` columns in the tables below. 
-
-In code, you can simply do `CharObj2Ptrs[PlayerID]->AnimationThing->Index = AnimID`. And if you want to edit the next animation of an animation, you can do `SonicAnimData[AnimID].NextAnimation = NextAnimID`, put property "3" to loop (see [properties](#properties).)
-
-**Notes:**
-* The same motion can be used several times in GamePlay tables but with different parameters (ie. Knuckles' gliding and Max Heat Attack animation are the same motion, but played faster for the latter.) 
-* A few character animations are stored in the executable, you will need _Split_ or _DataExtractor_ from [SA Tools](https://github.com/sonicretro/sa_tools) to get them.
-* For the character select the game uses a null-terminated array of [[NJS_ACTION|List-of-structures]] pointers for each character. The first animation is the idle animation, other animations are played one by one until it reaches the end of the array. You will find the array addresses below.
+To edit the currently playing animation in game you need to get the [[CharObj2/playerwk|List-of-structures]] of your player. There is an array of CharObj2 pointers at `0x03B3CDF0`, one pointer per player. The 0x124 offset is the current animation ID. In code, you can simply do `CharObj2Ptrs[PlayerID]->AnimationThing->Index = AnimID`. See [Properties](#properties) to change how they are played.
 
 Characters are listed in their internal character index order.
 
@@ -26,15 +17,10 @@ Characters are listed in their internal character index order.
 9. [Properties](#properties)
 
 ## Sonic
-There are 146 animation entries for the player, and 147 different animations in the DLL.
+There are 146 animation entries at `0x3C56210`, for 147 different animations in the DLL.<br>
+The motions 73 to 86 and 110, 111 and 112 in CHRMODELS are the snowboard object animations and hence not in this list.
 
-CHRMODELS Slots 24, 25, 26 are empty.
-
-### Gameplay animations
-
-Located at `0x3C56210`, in code you can use `SonicAnimData`
-
-**Sonic & Metal Sonic (SADX)**
+### Sonic & Metal Sonic (SADX)
 |Anim ID|DLL ID|Description|Speed|Transition Speed|Parameters|Next Anim ID|
 |-|-|-|-|-|-|-|
 |0|1|Standing|0.50|0.0625|Loop (3)|0|
@@ -173,7 +159,7 @@ Located at `0x3C56210`, in code you can use `SonicAnimData`
 |133|148|Whistle (SADX Only)|1.00|1.00|Once (4)|0|
 |146|0|Metal Sonic Hover (SADX Only)|0.50|0.25|Loop (3)|146|
 
-**Super Sonic**
+### Super Sonic
 |Anim ID|DC ID|CHRMODELS|Description|Speed|Transition Speed|Parameters|Next Anim ID|
 |-|-|-|-|-|-|-|-|
 |134|130|130|Standing|0.25|0.0625|Loop (3)|134|
@@ -189,23 +175,8 @@ Located at `0x3C56210`, in code you can use `SonicAnimData`
 |144|140|144|Victory->Standing|1.00|0.50|Once (4)|134|
 |145|141|142|Jumping|0.20|0.25|Use input (10)|145|
 
-### Other animations
-
-| CHRMODELS | Description |
-|-|-|
-|73-112|Old Sky Chase animations?|
-
-### Character Select
-Table at `0x3C5FF94`.
-
-| ID | Location | Description |
-|-|-|-|
-|0|CHRMODELS 5|Walk 3|
-|1|CHRMODELS 100|Win|
-|2|sonic.exe 0x3C5E884|Win stance|
-
 ## Eggman
-Eggman is an actual character object just like Sonic or Tails, and as so it has basic abilities like moving or jumping. However, Eggman is not playable so the code (and an animation) for that ends up not used. See [[List of Character Event Animations]] for Eggman's event animations.
+Eggman is an actual character object just like Sonic or Tails, and as so it has basic abilities like moving or jumping. However, Eggman is not playable so the code  for that ends up not used. See [[List of Character Event Animations]] for Eggman's event animations.
 
 There are 25 AnimData entries located at 0x38F3CE0, for 5 different animation.
 
@@ -238,13 +209,8 @@ There are 25 AnimData entries located at 0x38F3CE0, for 5 different animation.
 |24||Empty animation data|0.00|0.00|0|0|
 
 ## Tails
-There are 135 animations for a total of 109 animations in CHRMODELS.DLL.
-
-ID 84, 89, 90, 98 and 99 in CHRMODELS are unused.
-
-### Gameplay animations
-
-Located at `0x3C49D90`, in code you can use `TailsAnimData`.
+There are 135 entries at `0x3C49D90` for a total of 109 animations in CHRMODELS.DLL. In code you can use `TailsAnimData`.<br>
+Not in this list: ID 84, 89, 90, 98 and 99 in CHRMODELS are empty motions; ID 69 and 70 are unused; ID 100-109 are snowboard object animations.
 
 |Anim ID|DLL ID|Description|Speed|Transition Speed|Parameters|Next Anim ID|
 |-|-|-|-|-|-|-|
@@ -385,31 +351,9 @@ Located at `0x3C49D90`, in code you can use `TailsAnimData`.
 |134|112|Pet chao (end)|1.00|1.00|Once (4)|0|
 |135|113|Whistle|1.00|1.00|Once (4)|0|
 
-### Other animations
-
-| CHRMODELS | Description |
-|-|-|
-|69|Lying on stomach|
-|70|Lying on stomach -> sit|
-|100-109|Old Sky Chase anims?|
-
-### Character Select
-Table at `0x3C5FF84`.
-
-| ID | Location | Description |
-|-|-|-|
-|0|CHRMODELS 17|Fly|
-|1|CHRMODELS 39|Win|
-|2|sonic.exe 0x3C5E89C|Win stance|
-
 ## Knuckles
-There are 115 animation entries for players, for 89 different animations in the DLL.
-
-Slot 9 in CHRMODELS is empty.
-
-### Gameplay animations
-
-Located at `0x3C532A0`.
+There are 115 animation entries at `0x3C532A0` for players, for 89 different animations in the DLL.<br>
+Slot 9 in CHRMODELS is an empty animation; several other animations are not in this list.
 
 |Anim ID|DLL ID|Description|Speed|Transition Speed|Parameters|Next Anim ID|
 |-|-|-|-|-|-|-|
@@ -529,29 +473,6 @@ Located at `0x3C532A0`.
 |113|88|Stop petting Chao|1.00|1.00|Once (4)|0|
 |114|89|Whistle|1.00|1.00|Once (4)|0|
 
-### Other animations
-| CHRMODELS | Description |
-|-|-|
-|29 - 34|Upgrade animations (looking at fists)|
-|36|Climbing over something|
-|38|Early climbing animation maybe|
-|66|Hitting fists together (start)|
-|67|Hitting fists together (loop)|
-|68|Hitting fists together (stop)|
-|80|Threatening pose (start)|
-|81|Threatening pose (loop)|
-|84|Walk|
-|85|Falling, balancing arms & legs|
-
-### Character Select
-Table at `0x3C5FFA4`.
-
-| ID | Location | Description |
-|-|-|-|
-|0|CHRMODELS 81|Threatening pose (loop)|
-|1|CHRMODELS 40|Win|
-|2|sonic.exe 0x3C5E874|Win stance|
-
 ## Tikal
 Tikal is an actual character object just like Sonic or Tails, and as so it has basic abilities like moving or jumping. However, Tikal is not playable so the code for that ends up not used. See [[List of Character Event Animations]] for Tikal's event animations.
 
@@ -570,11 +491,8 @@ There are 8 AnimData entries located at 0x38F38F8, for 4 different animation. SA
 |8|0x900814|Death|0.90|1.00|Once (4)|0|
 
 ## Amy
-There are 102 animation entry, for 80 different motions in CHRMODELS.
-
-### Gameplay animations
-
-Located at `0x3C54880`.
+There are 102 animation entries at `0x3C54880`, for 80 different motions in CHRMODELS.<br>
+Several animations in CHRMODELS.DLL are not this list.
 
 |Anim ID|DLL ID|Description|Speed|Transition|Type|NextAnim|
 |-|-|-|-|-|-|-|
@@ -681,35 +599,8 @@ Located at `0x3C54880`.
 |100|6|Fall (after Hammer Jump)|1.00|0.25|Loop (3)|100|
 |101|49|Landing (after Hammer Jump)|1.00|0.25|Once (4)|18|
 
-### Other animations
-| CHRMODELS | Description |
-|-|-|
-|28|Falling down on her knees|
-|30|Shaking her head -> hitting the ground with her shoe.|
-|31|Hitting ground with her shoe with anger|
-|32|Stops hitting the ground with her shoe|
-|59|Crawling amy|
-|60|Crawling amy -> standing|
-|71|Amy falling, balancing arms & legs|
-|74|Empty animation 1|
-|75|Empty animation 2|
-
-### Character Select
-Table at `0x3C5FFD8`.
-
-| ID | Location | Description |
-|-|-|-|
-|0|CHRMODELS 70|Walk|
-|1|CHRMODELS 29|Win|
-|2|sonic.exe 0x3C5E87C|Win stance|
-
 ## Gamma
-
-There are 91 animation entries for Gamma, with 78 different animations in CHRMODELS.DLL.
-
-### Gameplay animations
-
-Table located at `0x3C53FA8`.
+There are 91 animation entries at `0x3C53FA8` for Gamma, with 78 different animations in CHRMODELS.DLL.
 
 |Anim ID|Motion ID|Description|Speed|Transition Speed|Parameters|Next Anim ID|
 |-|-|-|-|-|-|-|
@@ -805,24 +696,12 @@ Table located at `0x3C53FA8`.
 |89|64|Pet chao (stop)|1.00|1.00|Once (4)|0|
 |90|65|Whistle|1.00|1.00|Once (4)|0|
 
-### Character Select
-Table at `0x3C5FFB4`.
-
-| ID | Location | Description |
-|-|-|-|
-|0|CHRMODELS 2|Holding weapon stance|
-|1|sonic.exe 0x3C5E894|Fire up|
-|2|sonic.exe 0x3C5E86C|Stance|
-
 ## Big
 
-There are 105 animation entries for Big, with a total of 77 animations in CHRMODELS.DLL.
+There are 105 animation entries at `0x3C556A0` for Big (`BigAnimData` in code), with a total of 77 animations in CHRMODELS.DLL.<br>
+CHRMODELS.DLL entries 3, 26, 47, 49, 50, 51, 52, 53, 54, 71, 83, 84 and 85 are empty; 78, 79 and 80 are bumping stomach animations seemingly unused.
 
-CHRMODELS.DLL entries 3, 26, 47, 49, 50, 51, 52, 53, 54, 71, 83, 84 and 85 are empty.
-
-### Gameplay animations
-
-Located at `0x3C556A0`, in code you can use `BigAnimData`. Big has a lot of unused entries inbetween some hold object animation, probably scrapped object animations like jump or spring since it uses the holding rock animations for that.
+Big has a lot of unused entries in-between some hold object animations, probably scrapped object animations like jump or spring since it uses the holding rock animations for that.
 
 |Anim ID|DLL ID|Description|Speed|Transition Speed|Parameters|Next Anim ID|
 |-|-|-|-|-|-|-|
@@ -931,24 +810,6 @@ Located at `0x3C556A0`, in code you can use `BigAnimData`. Big has a lot of unus
 |102|87|Pet chao (loop)|0.50|1.00|Loop (3)|102|
 |103|88|Pet chao (stop)|1.00|1.00|Once (4)|0|
 |104|89|Whistle|1.00|1.00|Once (4)|0|
-
-### Other animations
-
-| CHRMODELS | Description |
-|-|-|
-|78|Bumping stomach (start)|
-|79|Bumping stomach (loop)|
-|80|Bumping stomach (stop)|
-
-### Character Select
-Table at `0x3C5FFC4`.
-
-| ID | Location | Description |
-|-|-|-|
-|0|CHRMODELS 16|Walk|
-|1|CHRMODELS 29|Launch line (start)|
-|2|CHRMODELS 30|Launch line (end)|
-|3|sonic.exe 0x3C5E87C|Fishing stance|
 
 ## Properties
 Here is the list of animation properties with more details than in the tables above. <br>Exceeding 12 will crash the game when the animation is called.
