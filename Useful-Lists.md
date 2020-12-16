@@ -5,7 +5,9 @@ Please find below lists that might assist you in modding the game.
 * **[[List of PVM Files|List-of-PVMs]]**
 * **[[List of Character Actions]]**
 * **[[List of Character Animations]]**
+* **[[List of CharSel Animations]]**
 * **[[List of Cutscenes|]]**
+* **[[Content of CHRMODELS DLL]]**
 
 **External pages:**
 * **[List of Musics](http://info.sonicretro.org/SCHG:Sonic_Adventure/Sound_Editing#Music)**
