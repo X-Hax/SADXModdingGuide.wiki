@@ -50,15 +50,6 @@ Table at `0x3C5FFD8`.
 |1|CHRMODELS 29|Win|
 |2|sonic.exe 0x3C5E87C|Win stance|
 
-## Gamma
-Table at `0x3C5FFB4`.
-
-| ID | Location | Description |
-|-|-|-|
-|0|CHRMODELS 2|Holding weapon stance|
-|1|sonic.exe 0x3C5E894|Fire up|
-|2|sonic.exe 0x3C5E86C|Stance|
-
 ## Big
 Table at `0x3C5FFC4`.
 
@@ -68,6 +59,15 @@ Table at `0x3C5FFC4`.
 |1|CHRMODELS 29|Launch line (start)|
 |2|CHRMODELS 30|Launch line (end)|
 |3|sonic.exe 0x3C5E87C|Fishing stance|
+
+## Gamma
+Table at `0x3C5FFB4`.
+
+| ID | Location | Description |
+|-|-|-|
+|0|CHRMODELS 2|Holding weapon stance|
+|1|sonic.exe 0x3C5E894|Fire up|
+|2|sonic.exe 0x3C5E86C|Stance|
 
 ## Question Mark
 
