@@ -237,21 +237,21 @@ There are 25 AnimData entries located at 0x38F3CE0, for 5 different animation.
 |6|0x8A3564|Run|1.00|1.00|Loop (3)|6|
 |7|0x8A3564|Run|1.00|1.00|Loop (3)|7|
 |8|0x8A3564|Run|1.00|1.00|Loop (3)|8|
-|9|0x89E254|Standing|1.00|1.00|Use input (10)|9|
-|10|0x89E254|Standing|1.00|1.00|Loop (3)|10|
-|11|0x89E254|Standing|1.00|1.00|Loop (3)|11|
-|12|0x89E254|Standing|1.00|1.00|Once (4)|13|
-|13|0x89E254|Standing|1.00|1.00|Loop (3)|13|
-|14|0x89E254|Standing|1.00|1.00|Once (4)|0|
+|9|0x89E254|Standing (placeholder)|1.00|1.00|Use input (10)|9|
+|10|0x89E254|Standing (placeholder)|1.00|1.00|Loop (3)|10|
+|11|0x89E254|Standing (placeholder)|1.00|1.00|Loop (3)|11|
+|12|0x89E254|Standing (placeholder)|1.00|1.00|Once (4)|13|
+|13|0x89E254|Standing (placeholder)|1.00|1.00|Loop (3)|13|
+|14|0x89E254|Standing (placeholder)|1.00|1.00|Once (4)|0|
 |15|0x8A513C|Brake|1.00|1.00|Once (4)|0|
 |16|0x8A6BF4|Brake turn|1.00|1.00|Once (4)|0|
-|17|0x89E254|Standing|1.00|1.00|Once (4)|18|
-|18|0x89E254|Standing|1.00|1.00|Loop (3)|18|
-|19|0x89E254|Standing|1.00|1.00|Loop (3)|0|
-|20|0x89E254|Standing|1.00|1.00|Loop (3)|20|
-|21|0x89E254|Standing|1.00|1.00|Loop (3)|21|
-|22|0x89E254|Standing|1.00|1.00|Once (4)|23|
-|23|0x89E254|Standing|1.00|1.00|Once (4)|0|
+|17|0x89E254|Standing (placeholder)|1.00|1.00|Once (4)|18|
+|18|0x89E254|Standing (placeholder)|1.00|1.00|Loop (3)|18|
+|19|0x89E254|Standing (placeholder)|1.00|1.00|Loop (3)|0|
+|20|0x89E254|Standing (placeholder)|1.00|1.00|Loop (3)|20|
+|21|0x89E254|Standing (placeholder)|1.00|1.00|Loop (3)|21|
+|22|0x89E254|Standing (placeholder)|1.00|1.00|Once (4)|23|
+|23|0x89E254|Standing (placeholder)|1.00|1.00|Once (4)|0|
 |24||Empty animation data|0.00|0.00|0|0|
 
 ## Tails
@@ -577,14 +577,14 @@ There are 8 AnimData entries located at 0x38F38F8, for 4 different animation. SA
 |Anim ID|SONIC.EXE|Description|Speed|Transition Speed|Parameters|Next Anim ID|
 |-|-|-|-|-|-|-|
 |0|0x8F83F4|Standing|1.00|0.0625|Loop (3)|0|
-|1|0x8FC8DC|Walk 1 (very fast)|3.40|0.25|Use input (10)|1|
-|2|0x8FC8DC|Walk 2 (fast)|1.40|0.25|Use input (10)|2|
-|3|0x8FC8DC|Walk (?)|1.00|0.25|Loop (3)|3|
-|4|0x8FC8DC|Walk (?)|1.00|0.12|Once (4)|5|
-|5|0x8FC8DC|Walk (?)|1.00|0.25|Loop (3)|5|
+|1|0x8FC8DC|Walk|3.40|0.25|Use input (10)|1|
+|2|0x8FC8DC|Walk|1.40|0.25|Use input (10)|2|
+|3|0x8FC8DC|Walk|1.00|0.25|Loop (3)|3|
+|4|0x8FC8DC|Walk|1.00|0.12|Once (4)|5|
+|5|0x8FC8DC|Walk|1.00|0.25|Loop (3)|5|
 |6|0x8F46BC|Shake head|1.00|1.00|Once (4)|0|
 |7|0x8F46BC|Shake head slow|1.00|0.25|Once (4)|0|
-|8|0x900814|Prayer|0.90|1.00|Once (4)|0|
+|8|0x900814|Death|0.90|1.00|Once (4)|0|
 
 ## Amy
 There are 102 animation entry, for 80 different motions in CHRMODELS.
