@@ -69,8 +69,8 @@ The motions 73 to 86 and 110, 111 and 112 in CHRMODELS are the snowboard object 
 |41|8|Trampoline Flight 2|1.00|0.25|Loop (3)|16|
 |42|46|Trampoline Flip 2|1.00|0.50|Once (4)|18|
 |43|8|Trampoline Flight 3|1.00|0.25|Loop (3)|16|
-|44|44|Slip|1.00|0.50|Once (4)|16|
-|45|47|Landing on trampoline|1.00|0.50|Once (4)|16|
+|44|44|Landing on trampoline 1|1.00|0.50|Once (4)|16|
+|45|47|Landing on trampoline 2|1.00|0.50|Once (4)|16|
 |46|49|Slam into pillar/sign in Speed Highway 2|0.50|0.50|Once (4)|9|
 |47|50|Hanging from helicopter/pulley|0.50|0.50|Loop (3)|47|
 |48|37|Pull|1.00|0.50|Loop (3)|48|
