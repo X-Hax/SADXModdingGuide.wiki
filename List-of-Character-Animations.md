@@ -4,7 +4,7 @@ Most of the gameplay motions are in [[CHRMODELS.DLL|content-of-chrmodels_dll]], 
 
 To edit the currently playing animation in game you need to get the [[CharObj2/playerwk|List-of-structures]] of your player. There is an array of CharObj2 pointers at `0x03B3CDF0`, one pointer per player. The 0x124 offset is the current animation ID. In code, you can simply do `CharObj2Ptrs[PlayerID]->AnimationThing->Index = AnimID`. See [Properties](#properties) to change how they are played.
 
-Character select animations mostly use some CHRMODELS animations and a few in the executable, see [[List of CharSel Animations]].
+For information on character select animations, see [[List of CharSel Animations]].
 
 Characters are listed in their internal character index order.
 
