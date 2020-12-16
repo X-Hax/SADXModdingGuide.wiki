@@ -1,6 +1,6 @@
 This page contains the list of character animations set up for gameplay, not events. A gameplay animation (AnimData) is composed of a motion pointer and different parameters (like speed, transition speed, play mode...)
 
-Most of the gameplay motions are in [[CHRMODELS.DLL|content-of-chrmodels_dll]], the gameplay animation tables basically tell the game which motion from the DLL to use for the current animation and how to play it. Only "Bumper Car" animations are not stored in the DLL, as stated in the tables below. See [[Animation Editing]] if you want to edit motions. Not all animations from the DLL are necessarily in these tables.
+Most of the gameplay motions are in [[CHRMODELS.DLL|content-of-chrmodels-dll]], the gameplay animation tables basically tell the game which motion from the DLL to use for the current animation and how to play it. Only "Bumper Car" animations are not stored in the DLL, as stated in the tables below. See [[Animation Editing]] if you want to edit motions. Not all animations from the DLL are necessarily in these tables.
 
 To edit the currently playing animation in game you need to get the [[CharObj2/playerwk|List-of-structures]] of your player. There is an array of CharObj2 pointers at `0x03B3CDF0`, one pointer per player. The 0x124 offset is the current animation ID. In code, you can simply do `CharObj2Ptrs[PlayerID]->AnimationThing->Index = AnimID`. See [Properties](#properties) to change how they are played.
 
