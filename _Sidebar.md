@@ -23,4 +23,5 @@
 * **[[List of PVM Files|List-of-PVMs]]**
 * **[[List of Character Actions]]**
 * **[[List of Character Animations]]**
+* **[[List of CharSel Animations]]**
 * **[[List of Cutscenes|]]**
