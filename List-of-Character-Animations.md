@@ -1,12 +1,12 @@
 Most character animations ("motions") are in CHRMODELS.DLL.
 
-If you want to edit the motion data, you will have to modify them by following the [[Animation Editing]] tutorial with the animation file you want to edit. In SA Tools, character animations are split in `YourProject\CHRMODELS\___XXX_ACTIONS` where XXX is the character's internal name. Animations are named by their position inside CHRMODELS. In the tables below, you can find which is what by looking at the `CHRMODELS` columns.
+If you want to edit the motion data, you will have to modify them by following the [[Animation Editing]] tutorial with the animation file you want to edit. In SA Tools, character animations are split in `YourProject\CHRMODELS\___XXX_ACTIONS` where XXX is the character's internal name. Animations are named by their position inside CHRMODELS. In the tables below, you can find which is what by looking at the `DLL ID` columns.
 
 Most character animations are put into the **GamePlay Animation Tables** of the characters. These are tables of [[AnimData|List-of-structures]] entries: an entry contains a pointer to the [[NJS_ACTION|List-of-structures]] (motion data) and additional parameters such as _speed_, _play mode_ or _next animation_. The list below show the content of these tables, with the CHRMODEL ID of the motion if you want to edit it with the tutorial aforementioned.
 
-To edit the currently playing animation in game you need to get the [[CharObj2|List-of-structures]] of your player. There is an array of CharObj2 pointers at `0x03B3CDF0`, one pointer per player (8 players, but only the first two are used). The 0x124 offset is the current animation ID, you should put the ID in the `Anim ID` columns of the tables below. 
+To edit the currently playing animation in game you need to get the [[CharObj2|List-of-structures]] of your player. There is an array of CharObj2 pointers at `0x03B3CDF0`, one pointer per player (8 players, but only the first two are used). The 0x124 offset is the current animation ID, you should put the ID of the `Anim ID` columns in the tables below. 
 
-In code, you can simply do `CharObj2Ptrs[PlayerID]->AnimationThing->Index = AnimID`. And if you want to edit the next animation of an animation, you can do `SonicAnimData[AnimID].NextAnimation = NextAnimID`, put the same animation ID and parameter "3" to loop.
+In code, you can simply do `CharObj2Ptrs[PlayerID]->AnimationThing->Index = AnimID`. And if you want to edit the next animation of an animation, you can do `SonicAnimData[AnimID].NextAnimation = NextAnimID`, put property "3" to loop (see [properties](#properties).)
 
 **Notes:**
 * The same motion can be used several times in GamePlay tables but with different parameters (ie. Knuckles' gliding and Max Heat Attack animation are the same motion, but played faster for the latter.) 
@@ -31,6 +31,9 @@ There are 146 animation entries for the player, and 147 different animations in 
 CHRMODELS Slots 24, 25, 26 are empty.
 
 ### Gameplay animations
+
+Located at `0x3C56210`, in code you can use `SonicAnimData`
+
 **Sonic & Metal Sonic (SADX)**
 |Anim ID|DLL ID|Description|Speed|Transition Speed|Parameters|Next Anim ID|
 |-|-|-|-|-|-|-|
@@ -257,6 +260,9 @@ There are 135 animations for a total of 109 animations in CHRMODELS.DLL.
 ID 84, 89, 90, 98 and 99 in CHRMODELS are unused.
 
 ### Gameplay animations
+
+Located at `0x3C49D90`, in code you can use `TailsAnimData`.
+
 |Anim ID|DLL ID|Description|Speed|Transition Speed|Parameters|Next Anim ID|
 |-|-|-|-|-|-|-|
 |0|79|Stand|0.50|0.0625|Loop (3)|0|
@@ -419,6 +425,9 @@ There are 115 animation entries for players, for 89 different animations in the 
 Slot 9 in CHRMODELS is empty.
 
 ### Gameplay animations
+
+Located at `0x3C532A0`.
+
 |Anim ID|DLL ID|Description|Speed|Transition Speed|Parameters|Next Anim ID|
 |-|-|-|-|-|-|-|
 |0|82|Standing|1.00|0.0625|Loop (3)|0|
@@ -581,6 +590,9 @@ There are 8 AnimData entries located at 0x38F38F8, for 4 different animation. SA
 There are 102 animation entry, for 80 different motions in CHRMODELS.
 
 ### Gameplay animations
+
+Located at `0x3C54880`.
+
 |Anim ID|DLL ID|Description|Speed|Transition|Type|NextAnim|
 |-|-|-|-|-|-|-|
 |0|69|Main Stand|1.00|0.0625|Loop (3)|0|
@@ -819,13 +831,13 @@ Table at `0x3C5FFB4`.
 
 ## Big
 
-There are 104 animation entries for Big, with a total of 77 animations in CHRMODELS.DLL.
+There are 105 animation entries for Big, with a total of 77 animations in CHRMODELS.DLL.
 
 CHRMODELS.DLL entries 3, 26, 47, 49, 50, 51, 52, 53, 54, 71, 83, 84 and 85 are empty.
 
 ### Gameplay animations
 
-Big has a lot of unused entries inbetween some hold object animation, probably scrapped object animations like jump or spring since it uses the holding rock animations for that.
+Located at `0x3C556A0`, in code you can use `BigAnimData`. Big has a lot of unused entries inbetween some hold object animation, probably scrapped object animations like jump or spring since it uses the holding rock animations for that.
 
 |Anim ID|DLL ID|Description|Speed|Transition Speed|Parameters|Next Anim ID|
 |-|-|-|-|-|-|-|
