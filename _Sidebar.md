@@ -24,4 +24,5 @@
 * **[[List of Character Actions]]**
 * **[[List of Character Animations]]**
 * **[[List of CharSel Animations]]**
-* **[[List of Cutscenes|]]**
+* **[[List of Cutscenes]]**
+* **[[Content of CHRMODELS DLL]]**
