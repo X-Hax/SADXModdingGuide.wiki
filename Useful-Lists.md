@@ -31,10 +31,10 @@ The game uses a different order than the Adventure Mode order. Every file with t
 |8|Ice Cap|STG08|08|
 |9|Casinopolis|STG09|09|
 |10|Final Egg|STG10|10|
-|11|Unused|||
+|11|Unused ("Mushroom")|||
 |12|Hot Shelter|STG12|12|
-|13|Unused|||
-|14|Unused|||
+|13|Unused ("Jungle")|||
+|14|Unused ("Desert")|||
 |15|Chaos 0|B_CHAOS0|15|
 |16|Chaos 2|B_CHAOS2|16|
 |17|Chaos 4|B_CHAOS4|17|
