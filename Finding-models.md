@@ -41,12 +41,12 @@ The split data will be in the `output` folder. Each DLL has its individual subfo
 SA Tools and split data are works in progress. Folder structure of split data may change over time, and not all models from `sonic.exe` are included in it. If the model you're looking for isn't included in split data, you can use other ways to find it. Some of such ways are described below.
 
 
-## Finding models in sonic.exe - Alternative way using the X360 prototype
-The X360 prototype of SADX was leaked with debug symbols for the main executable, which allows us to reconstruct its models in split data with matching filenames from the game's source assets. If you're only interested in ripping the models rather than modifying or replacing them in the PC version, the X360 version's split is an easy alternative. To extract models from the X360 prototype, copy the file `SonicApp.exe` to `SATools\SADXX360\data` and run `SATools\SADXX360\splitx360.bat`. The models will be in the `output` folder.
+## Finding models in sonic.exe - New split
+There is a split configuration available for the PC version that extracts all models with folder structure matching the game's source assets. To use it, put `sonic.exe` in `SATools\SADXPC\data` and run `splitnew.bat`. The models will be extracted to the `output` folder.
 
-![image](https://user-images.githubusercontent.com/23312549/100868430-f1db5780-34de-11eb-9c7e-1d4f26784c45.png)
+![image](https://user-images.githubusercontent.com/23312549/102715239-60aa1480-4317-11eb-8c22-8fca4739329e.png)
 
-* Note that the X360 split only has levels, models and animations included in `SonicApp.exe`, which is the X360 equivalent of `sonic.exe`.
+* Note that this split configuration only has levels, models and animations included in `sonic.exe`. Things compiled into DLLs are not included.
 * The original folder structure is not always coherent and there are Japanese or Engrish words used in folder and file names.
 
 ## Finding models in sonic.exe - Using the disassembly
