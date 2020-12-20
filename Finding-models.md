@@ -42,7 +42,8 @@ SA Tools and split data are works in progress. Folder structure of split data ma
 
 
 ## Finding models in sonic.exe - New split
-There is a split configuration available for the PC version that extracts all models with folder structure matching the game's source assets. To use it, put `sonic.exe` in `SATools\SADXPC\data` and run `splitnew.bat`. The models will be extracted to the `output` folder.
+There is a split configuration available for the PC version that extracts models from `sonic.exe` with a folder structure based on the game's source filenames (recreated using debug symbols in the leaked the X360 prototype). This configuration has more models and animations than the "regular" split data, but you cannot use it with the project system. 
+To use this split configuration, put `sonic.exe` in `SATools\SADXPC\data` and run `splitnew.bat`. The models and animations will be extracted to the `output` folder.
 
 ![image](https://user-images.githubusercontent.com/23312549/102715239-60aa1480-4317-11eb-8c22-8fca4739329e.png)
 
