@@ -28,7 +28,22 @@ Notes:
 
 Once you've defined your cheat code, you can go to the next line and start writing it. You will need some programming knowledge to use this at the best of its capacity, but I will try to be understandable.
 
+### Format
+
+The basic code format is the following:
+
+```
+[opcode] [address] [value]
+```
+
+Notes: 
+* To get a list of opcodes, see [the documentation](https://github.com/sonicretro/sadx-mod-loader/blob/master/doc/codes.md).
+* If you don't know where to start with addresses, see [the RAM editing page on sonicretro](http://info.sonicretro.org/SCHG:Sonic_Adventure_DX:_PC/RAM_Editing).
+* Put the address to the value you want to edit in `[address]` (far left column), find the opcode of what you want to do in the documentation for the type of your value (1 byte = 8; 2 bytes = 16; 4 bytes = 32 or float) and put it in `[opcode]`, then put the value for the opcode in `[value]`. See examples below!
+
 ### Starting with examples
+**Example 1: Simple**
+
 If you write this `write16 03B0F0E4 999`, save your lst file and launch the game with your mod (and the code) enabled, the ring count will be forced to 999 every frame (if it's a code, not a patch.)
 
 Let's see what this line means:
@@ -36,11 +51,15 @@ Let's see what this line means:
 * `03B0F0E4` is the hexadecimal address of the Rings variable
 * `999` is the 2-byte values that is going to be written at the provided address.
 
+**Example 2: Simple (float)**
+
 If you write `writefloat 03B0F0FC 1.0` the gravity will be reversed.
 
 * `writefloat` means that the edited value is a (single precision) floating point value (with a comma)
 * `03B0F0FC` is the hexadecimal address of the up gravity direction.
 * `1.0` is a float value that we will be writing, 1.0 for up gravity means upward.
+
+**Example 3: Condition 1**
 
 More complex, if we write the lines below, the player will only get 999 rings if it has 0 rings.
 
@@ -56,14 +75,16 @@ endif
 * `write16 03B0F0E4 999` is if the result of the condition is true (set 999 rings)
 * So in english: "If the ring count is 0, set it to 999"
 
-### Format
+**Example 4: Condition 2**
 
-The basic code format is the following:
+This increments the score until it reaches 999.
 
 ```
-[opcode] [address] [value]
+ifeq32 03B0F14C 9999
+add32 03B0F14C 1
+endif
 ```
 
-Notes: 
-* To get a list of opcodes, see [the documentation](https://github.com/sonicretro/sadx-mod-loader/blob/master/doc/codes.md).
-* If you don't know where to start with addresses, see [the RAM editing page on sonicretro](http://info.sonicretro.org/SCHG:Sonic_Adventure_DX:_PC/RAM_Editing).
+Notes:
+* `ifeq32` means "if value is inferior to (9999 here)"
+* `03B0F14C` is the level score.
