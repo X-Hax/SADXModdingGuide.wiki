@@ -45,7 +45,7 @@ GameBananaItemType=type
 GameBananaItemId=ID
 ```
 
-The Mod Loader will prompt an update anytime a new update is made. To make an update, press the "Add Update" button below screenshots and above the description.
+The Mod Loader will prompt an update anytime a new update is made to your GB page. To make an update, first edit your page to change the mod's file, then save. Finally, on the mod's main page, press the "Add Update" button below screenshots and above the description.
 
 ## Generate the manifest
 
