@@ -2,7 +2,7 @@ Cheat Codes is an easy way to make simple hacks, with either CheatEngine, IDA Pr
 
 Cheat Codes are not only restricted to simple hacks, they can become much more complex but it makes them more complicated to work with than [[DLL mods|Create-a-DLL-Mod]]. The _Chao World Extended_ mod for SA2 is almost entirely made of cheat codes for example.
 
-To use Cheat Codes, first create an empty text file with the `.lst` extension in your mod folder. Then open your `mod.ini` to add the following line:
+To use Cheat Codes, you need to [[set up your mod]] if haven't already. In your mod folder, create an empty text file with the `.lst` extension in your mod folder. Then open your `mod.ini` to add the following line:
 
 ```
 Codes=Codes.lst (or whatever you named it)
@@ -23,6 +23,7 @@ Notes:
 * A patch means that your cheat code will only run once at start up.
 * The name is what shows up in the Mod Manager "codes" tab.
 * `Required` means that the code will be enabled as soon as your mod is enabled in the list. It will not be shown in the "Codes" tab of the Mod Loader.
+* If you don't set "Required", your cheat code will be checkable in the "Codes" tab of the Mod Loader.
 
 ## Writing the cheat code
 
