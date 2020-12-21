@@ -88,3 +88,7 @@ endif
 Notes:
 * `ifeq32` means "if value is inferior to (9999 here)"
 * `03B0F14C` is the level score.
+
+**More Examples**
+
+See the Mod Loader's [Cheat Code file](https://github.com/sonicretro/sadx-mod-loader/blob/master/data/Codes.lst) for more examples.
