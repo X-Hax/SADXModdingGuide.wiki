@@ -12,12 +12,14 @@ Depending on where your mod's package is stored, the configuration changes. Note
 
 ### FTP Updates
 
-If you can host the mod yourself, then you can use FTP updates directly. Just put your mod's files on your website after [generating the manifest](#generate-the-manifest), then use the link to the root of your mod in your `mod.ini`.
+If you can host the mod yourself, then you can use FTP updates directly. First update your `mod.ini` using the link to where the root of your mod will be. Then, [generate the manifest](#generate-the-manifest) and upload your **unpacked** mod to your server.
 
 ```
 UpdateUrl=http://mywebsite.someweirdfreewebhosturl.net/my-cool-mod
 ChangelogUrl=(optional, will display a text document to explain the changes)
 ```
+
+The Mod Loader will prompt an update anytime the manifest file changes.
 
 ### GitHub Updates
 
@@ -27,6 +29,8 @@ If you're publishing your mod's code on github, you may as well want to use GitH
 GitHubRepo=CoolGuy/MyCoolMod
 GitHubAsset=MyMod.7z
 ```
+
+The Mod Loader will prompt an update anytime a new release is made.
 
 ### GameBanana updates
 
@@ -40,6 +44,8 @@ _Note: if you don't have a mod page, you can make a private one by uploading a d
 GameBananaItemType=type
 GameBananaItemId=ID
 ```
+
+The Mod Loader will prompt an update anytime a new update is made. To make an update, press the "Add Update" button below screenshots and above the description.
 
 ## Generate the manifest
 
