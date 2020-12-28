@@ -44,7 +44,7 @@ The motions 73 to 86 and 110, 111 and 112 in CHRMODELS are the snowboard object 
 |16|8|Spring flight|1.00|0.25|Loop (3)|16|
 |17|9|Spring flight -> Falling|1.00|0.12|Once (4)|18|
 |18|10|Falling|1.00|0.25|Loop (3)|18|
-|19|11|Landing|1.00|1.00|Once (4)|0|
+|19|11|Landing (unused)|1.00|1.00|Once (4)|0|
 |20|7|Braking|1.00|0.25|Once (4)|0|
 |21|12|Push (start)|3.00|0.12|Once (4)|22|
 |22|13|Push (loop)|1.00|0.25|Loop (3)|22|
@@ -83,7 +83,7 @@ The motions 73 to 86 and 110, 111 and 112 in CHRMODELS are the snowboard object 
 |55|27|object jump|1.00|0.50|Loop (3)|55|
 |56|28|object jump -> object fall|1.00|0.50|Once (4)|57|
 |57|29|Object fall|1.00|0.50|Loop (3)|57|
-|58|30|Object landing|1.00|0.50|Once (4)|37|
+|58|30|Object landing (unused)|1.00|0.50|Once (4)|37|
 |59|38|Throw object|1.00|0.50|Once (4)|0|
 |60|39|Toss object|1.00|0.50|Once (4)|0|
 |61|40|Air throw|1.00|0.50|Once (4)|18|
@@ -172,7 +172,7 @@ The motions 73 to 86 and 110, 111 and 112 in CHRMODELS are the snowboard object 
 |139|135|138|Spring Flight|1.00|0.25|Loop (3)|139|
 |140|136|139|Spring Flight->Falling|1.00|0.12|Once (4)|141|
 |141|137|140|Falling|1.00|0.25|Loop (3)|141|
-|142|138|141|Landing|1.00|1.00|Once (4)|134|
+|142|138|141|Landing (unused)|1.00|1.00|Once (4)|134|
 |143|139|143|Victory|1.00|0.50|Once -> stop (5)|143|
 |144|140|144|Victory->Standing|1.00|0.50|Once (4)|134|
 |145|141|142|Jumping|0.20|0.25|Use input (10)|145|
@@ -236,7 +236,7 @@ Not in this list: ID 84, 89, 90, 98 and 99 in CHRMODELS are empty motions; ID 69
 |17|11|Spring flight|1.00|0.25|Loop (3)|17|
 |18|12|Spring flight -> fall|1.00|0.12|Once (4)|19|
 |19|13|Fall|1.00|0.25|Loop (3)|19|
-|20|14|Land|1.00|1.00|Once (4)|0|
+|20|14|Landing (unused)|1.00|1.00|Once (4)|0|
 |21|67|Brake|1.00|0.25|Once (4)|0|
 |22|68|Brake turn|1.00|1.00|Once (4)|0|
 |23|80|Walk (?)|1.00|0.0625|Loop (3)|23|
@@ -286,9 +286,9 @@ Not in this list: ID 84, 89, 90, 98 and 99 in CHRMODELS are empty motions; ID 69
 |67|12|Flight -> fall (?)|1.00|0.50|Once (4)|19|
 |68|13|Fall|1.00|0.25|Loop (3)|17|
 |69|11|Spring flight (?)|1.00|0.50|Once (4)|17|
-|70|14|Landing (?)|1.00|0.50|Once (4)|17|
-|71|79|Stand (?)|0.50|0.50|Once (4)|9|
-|72|79|Stand (?)|0.50|0.50|Loop (3)|72|
+|70|14|Landing again (?)|1.00|0.50|Once (4)|17|
+|71|79|Stand again (?)|0.50|0.50|Once (4)|9|
+|72|79|Stand again (?)|0.50|0.50|Loop (3)|72|
 |73|71|Pull object|1.00|0.50|Loop (3)|73|
 |74|63|Shake tree|0.50|0.50|Loop (3)|74|
 |75|86|Shake (start)|0.50|0.50|Once (4)|76|
@@ -379,7 +379,7 @@ Slot 9 in CHRMODELS is an empty animation; several other animations are not in t
 |17|4|Spring flight|1.00|0.25|Loop (3)|17|
 |18|5|Spring flight -> fall transition|1.00|0.12|Once (4)|19|
 |19|6|Fall|1.00|0.25|Loop (3)|19|
-|20|7|Landing|1.00|1.00|Once (4)|0|
+|20|7|Landing (unused)|1.00|1.00|Once (4)|0|
 |21|64|Brake|1.00|0.25|Once (4)|0|
 |22|65|Brake and turnaround|1.00|1.00|Once (4)|0|
 |23|72|Push (start)|3.00|0.12|Once (4)|24|
@@ -454,7 +454,7 @@ Slot 9 in CHRMODELS is an empty animation; several other animations are not in t
 |92|18|Jumping with object|1.00|0.50|Loop (3)|92|
 |93|19|Jumping with object -> falling|1.00|0.50|Once (4)|94|
 |94|20|Falling with object|1.00|0.50|Loop (3)|94|
-|95|21|Landing with object|1.00|0.50|Once (4)|74|
+|95|21|Landing with object (unused)|1.00|0.50|Once (4)|74|
 |96|70|Throwing object in midair|1.00|0.50|Once (4)|0|
 |97|71|Throwing object|1.00|0.50|Once (4)|0|
 |98|70|Throwing object in midair (identical copy)|1.00|0.50|Once (4)|19|
@@ -564,7 +564,7 @@ Several animations in CHRMODELS.DLL are not this list.
 |63|14|Jump flight with object|1.00|0.50|Loop (3)|63|
 |64|15|Jump flight object transition|1.00|0.50|Once (4)|65|
 |65|16|Fall with object|1.00|0.50|Loop (3)|65|
-|66|17|Landing with object|1.00|0.50|Once (4)|47|
+|66|17|Landing with object (unused)|1.00|0.50|Once (4)|47|
 |67|62|Throw object (ground)|1.00|0.50|Once (4)|0|
 |68|63|Put down object (ground)|1.00|0.50|Once (4)|0|
 |69|62|Throw object (air)|1.00|0.50|Once (4)|18|
@@ -596,10 +596,10 @@ Several animations in CHRMODELS.DLL are not this list.
 |95|50|Hammer somersault trick 1|1.00|0.25|Once (4)|96|
 |96|51|Hammer somersault trick 2|1.00|0.25|Once (4)|97|
 |97|52|Hammer somersault trick 3|1.00|0.25|Once (4)|95|
-|98|49|Landing|1.00|0.25|Once (4)|18|
+|98|49|Landing (unused)|1.00|0.25|Once (4)|18|
 |99|25|Hammer Jump|1.00|0.25|Once (4)|100|
 |100|6|Fall (after Hammer Jump)|1.00|0.25|Loop (3)|100|
-|101|49|Landing (after Hammer Jump)|1.00|0.25|Once (4)|18|
+|101|49|Landing (after Hammer Jump, unused)|1.00|0.25|Once (4)|18|
 
 ## Gamma
 There are 91 animation entries at `0x3C53FA8` for Gamma, with 78 different animations in CHRMODELS.DLL.
@@ -615,7 +615,7 @@ There are 91 animation entries at `0x3C53FA8` for Gamma, with 78 different anima
 |6|14|Jumping|0.30|0.25|Loop (3)|6|
 |7|15|Jump -> fall|0.30|0.12|Once (4)|8|
 |8|16|Fall|0.30|0.25|Loop (3)|8|
-|9|17|Land|0.30|0.25|Once (4)|0|
+|9|17|Landing|0.30|0.25|Once (4)|0|
 |10|0|Stand (?)|8.00|0.25|Once (4)|0|
 |11|27|Push 1|3.00|0.12|Once (4)|12|
 |12|28|Push 2|1.00|0.25|Loop (3)|12|
@@ -640,7 +640,7 @@ There are 91 animation entries at `0x3C53FA8` for Gamma, with 78 different anima
 |31|31|Jump with object|1.00|0.50|Loop (3)|31|
 |32|32|Fall transition with object|1.00|0.50|Once (4)|33|
 |33|33|Fall with object|1.00|0.50|Loop (3)|33|
-|34|34|Land with object|1.00|0.50|Once (4)|25|
+|34|34|Landing with object|1.00|0.50|Once (4)|25|
 |35|46|Throw object far|1.00|0.50|Once (4)|0|
 |36|47|Throw object|1.00|0.50|Once (4)|0|
 |37|46|Throw object far (air)|1.00|0.50|Once (4)|8|
@@ -713,7 +713,7 @@ Big has a lot of unused entries in-between some hold object animations, probably
 |3|72|Look around (end)|0.20|0.12|Reverse (6)|0|
 |4|81|Stand uphill|0.20|0.0625|Loop (3)|4|
 |5|82|Stand downhill|0.20|0.0625|Loop (3)|5|
-|6|14|Land|1.00|1.00|Once (4)|0|
+|6|14|Landing (unused)|1.00|1.00|Once (4)|0|
 |7|24|Walk 1|2.00|0.25|Use input, slow (9)|7|
 |8|16|Walk 2|1.40|0.25|Use input, slow (9)|8|
 |9|16|Walk 2 again|0.80|0.25|Use input, slow (9)|9|
@@ -747,7 +747,7 @@ Big has a lot of unused entries in-between some hold object animations, probably
 |37|5|Hang|1.00|0.25|Loop (3)|37|
 |38|6|Flight with rock|1.00|0.25|Once (4)|39|
 |39|7|Fall with rock|1.00|0.25|Loop (3)|39|
-|40|8|Land with rock|1.00|0.25|Once (4)|30|
+|40|8|Landing with rock (unused)|1.00|0.25|Once (4)|30|
 |41|19|Throw rock|1.00|0.50|Once (4)|0|
 |42|20|Put rock|1.00|0.50|Once (4)|0|
 |43|19|Throw rock (air)|1.00|0.50|Once (4)|14|
