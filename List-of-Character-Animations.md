@@ -178,7 +178,7 @@ The motions 73 to 86 and 110, 111 and 112 in CHRMODELS are the snowboard object 
 |145|141|142|Jumping|0.20|0.25|Use input (10)|145|
 
 ## Eggman
-Eggman is an actual character object just like Sonic or Tails, and as so it has basic abilities like moving or jumping. However, Eggman is not playable so the code  for that ends up not used. See [[List of Character Event Animations]] for Eggman's event animations.
+Eggman is an actual character object just like Sonic or Tails, and as so it has basic abilities like moving or jumping. However, Eggman is not playable so the code  for that ends up not used. See [[List of Character Motions]] for Eggman's event animations.
 
 There are 25 AnimData entries located at 0x38F3CE0, for 5 different animation.
 
@@ -476,7 +476,7 @@ Slot 9 in CHRMODELS is an empty animation; several other animations are not in t
 |114|89|Whistle|1.00|1.00|Once (4)|0|
 
 ## Tikal
-Tikal is an actual character object just like Sonic or Tails, and as so it has basic abilities like moving or jumping. However, Tikal is not playable so the code for that ends up not used. See [[List of Character Event Animations]] for Tikal's event animations.
+Tikal is an actual character object just like Sonic or Tails, and as so it has basic abilities like moving or jumping. However, Tikal is not playable so the code for that ends up not used. See [[List of Character Motions]] for Tikal's event animations.
 
 There are 8 AnimData entries located at 0x38F38F8, for 4 different animation. SA Tools splits them under `NPCs\Tikal\Anims`.
 
