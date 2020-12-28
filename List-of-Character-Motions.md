@@ -1,4 +1,4 @@
-This is the list of motion data for all characters. Once you've found your motion, you can convert it with _AnimJSONConverter_ and use the [Blender add-on](https://github.com/Justin113D/BlenderSASupport/wiki/Ripping-models#importing-animations-for-models) to edit it.
+This is the list of motion data for all characters. Once you've found your motion, you can convert it with _AnimJSONConverter_ and use the [Blender add-on](https://github.com/Justin113D/BlenderSASupport/wiki/Ripping-models#importing-animations-for-models) to edit it. See the [[Animation Editing]] tutorial for more information.
 
 **Notes:**
 * Almost all motions that the player can trigger in GamePlay are stored in `CHRMODELS.DLL`, split by [SA TOOLS](https://github.com/sonicretro/sa_tools) under `YourProject\CHRMODELS`
