@@ -41,7 +41,7 @@ The split data will be in the `output` folder. Each DLL has its individual subfo
 SA Tools and split data are works in progress. Folder structure of split data may change over time, and not all models from `sonic.exe` are included in it. If the model you're looking for isn't included in split data, you can use other ways to find it. Some of such ways are described below.
 
 
-## Finding models in sonic.exe - New split
+## Finding models - New split
 There is a split configuration available for the PC version that extracts models with a folder structure based on the game's source filenames (recreated using debug symbols in the leaked the X360 prototype). This configuration extracts all models and animations in the EXE/DLLs and it's relatively easy to identify them in the extracted data, but you cannot use this data with the project system. 
 To use this split configuration, put `sonic.exe` in `SATools\SADXPC\data` and run the file `splitnew.bat` in the `SADXPC` folder. The models and animations will be extracted to the `output` folder.
 
