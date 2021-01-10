@@ -176,7 +176,7 @@ Using the tables above find the binary file you need to scan. Open the command l
 
 The scanner will create a subfolder with the same name as the binary file. Inside there will be a `levels` folder with level models, and a `basicmodels` folder with all other models.
 * If you want to rip level models as separate `.sa1mdl` files, add the `-keepland` switch to the command line, or use `basicmodel` instead of `all`.
-* As these models are ripped directly from binaries with no metadata, they aren't labelled. Not counting level pieces, each binary has about 100-200 models. There are about 2720-2740 non-level models in the whole game.
+* As these models are ripped directly from binaries with no metadata, they aren't labelled. Not counting level pieces, each binary has about 100-200 models. There are about 3460 non-level models in the whole game.
 * The object scanner can sometimes generate false positives. Those are usually small (under 200 bytes) files that don't have any visible model data.
 
 ## Extracting models and animations from NB files
