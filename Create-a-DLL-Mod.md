@@ -1,25 +1,17 @@
-# Introduction
+If you want to have more control over the game, you can compile a c++ DLL to modify or call the game's own code easily. This tutorial will go through the most basic method to get a DLL running.
 
-If you want to have more control over the game, you can compile a DLL to modify the game's own code easily: the Mod Loader will inject it for you. Basically, you can change every function of the game, create new ones, run your own code, etc. For example you could create custom object definitions like ItsEasyActually and SuperCoolSonic do in Autodemo WindyValley, or like I do in Heroes Conversion.
-
-You should use DLL mods if you plan on doing more than replacing assets. If you just want to replace an existing level or character for example, use SA Tools and let it build the mod for you. If you want to make new set files, just put your new set file in your mod's system folder. If your mod doesn't need a dll, it's best not to use one.
-
-I will go through the most basic way to set up an empty dll mod, to show you how easy it can be. There are other ways to achieve this, that allow for better project management, but it's a bit more tedious for a beginner. Know that you can also [download source codes of existing mods](#download-a-dll-mod-source) to train yourself.
-
-# Set up a DLL Mod Project
+Note that if you just want to replace assets or change level geometry for example, you do not need a DLL.
 
 ## 1. Prerequisite
-You will need Visual Studio, any version will work but I will use Visual Studio 2019 for the screenshots.<br>
-Download Visual Studio Community here [https://visualstudio.microsoft.com/fr/downloads/](here).<br>
-In the installation configuration, click "Desktop Development with c++" and hit Install.<br>
-_Note: if you don't want everything it gives you, you only need the toolkit (the latest is v142), the SDK and the debugger._
+You will need Visual Studio Community, you can get it [here](https://visualstudio.microsoft.com/fr/downloads/). In the install configuration, choose "Desktop Development with c++" and continue the installation.
+
+_Note: You only need the toolkit (the latest is v142), the SDK and the debugger._
 
 ![GIF showing how to download c++ components into VS](https://user-images.githubusercontent.com/32032763/85238731-4490ed80-b430-11ea-9a9e-d51ab161ccb7.gif)
 
 ## 2. Set up the DLL Project
 
-Now we need to create the base of our dll mod, it will create the an empty dll.
-If you're experienced with Visual Studio, just create an empty dll project, otherwise follow the tutorial:
+Now we need to create an empty dll.
 
 1. Click on "Create a new project" on the starting page. If there's no starting page, click on "File" then "New project".
 
@@ -29,25 +21,32 @@ If you're experienced with Visual Studio, just create an empty dll project, othe
 
 ![Example of step 2](https://user-images.githubusercontent.com/32032763/85239534-6db37d00-b434-11ea-83bb-60e075896fc7.jpg)
 
-3. Choose a name and a location for your project. The location doesn't really matter, it can be moved.
+3. Choose a name and a location for your project.
 
 ![Example of step 3](https://user-images.githubusercontent.com/32032763/85239537-7015d700-b434-11ea-9e0c-6c5817cb415b.jpg)
 
-Navigate to the location you've chose for the project. The folder where the `.sln` file is is called the `Project folder`, the subfolder containing the `.vcxproj` file is called the `Solution folder`.
+Navigate to the location you've chose for the project.
+* The folder where the `.sln` file is is called the **Project folder**.
+* The subfolder containing the `.vcxproj` files is called the **Solution folder**.
 
 ## 3. Set up the mod loader includes
 
-The Mod Loader includes contain the location of a lot of SADX functions and variables. Since this is a beginner guide, we will put the includes directly in the project, it will be enough for you. If you want to go further, I will do a tutorial on Git and project dependencies later on.
+The Mod Loader includes contain the location of a lot of SADX functions and variables.
 
-1. Open the `programming` folder that is in your game's folder (it is included with the [Mod Loader](https://github.com/sonicretro/sadx-mod-loader))
-2. Copy the files into your Solution folder (where `my-mod.vcxproj` is) <br> _Note that only the files in the screenshots are necessary, the rest is optional._
+1. Open the `programming` folder that is shipped with the [Mod Loader](http://mm.reimuhakurei.net/sadxmods/SADXModLoader.7z).
+2. Copy the files into your *Solution folder* <br> _Note that only the files in the screenshots are necessary, the rest is optional._
 
-![Screenshot of the result of step 2](https://user-images.githubusercontent.com/32032763/85241482-43fe5400-b43c-11ea-8493-9d2d2ad5583a.jpg)
+![Screenshot of the necessary include files](https://user-images.githubusercontent.com/32032763/85241482-43fe5400-b43c-11ea-8493-9d2d2ad5583a.jpg)
 
-3. In Visual Studio, open `pch.h` or `stdafx.h` depending on your environment, and add `#include "SADXModLoader.h"` bellow the existing include.
+3. In Visual Studio, open `pch.h` or `stdafx.h` depending on your environment, and add `#include "SADXModLoader.h"` below the existing include.
 4. Build the solution ("Build" in the top panel -> "Build Solution") to check if it works.
 
-If compilation fails be sure that you are compiling in **x86 mode** (top panel), that `#include "SADXModLoader.h"` is bellow everything and that in the properties of your project ("Project" in the top panel -> "Properties") you are using an existing SDK and toolset. If it tells you none exist, you need to modify your Visual Studio Installation. If it doesn't work, please tell us on Discord.
+If compilation fails be sure that:
+* You are compiling in **x86 mode** (top panel)
+* That `#include "SADXModLoader.h"` is under the windows include in `pch.h` or `stdafx.h`.
+* That in the properties of your project ("Project" -> "Properties") you are using an existing SDK and toolset.
+
+If it still doesn't work, please tell us on [Discord](https://discord.com/invite/gqJCF47).
 
 ## 4. Create the Entry Points
 
@@ -56,8 +55,7 @@ In Visual Studio, add a new cpp file in the "Source Files" filter.
 
 ![Screenshot of how to add a cpp file to the Source Files filter](https://user-images.githubusercontent.com/32032763/85241568-82940e80-b43c-11ea-828a-80b1906a3854.jpg)
 
-Name it whatever you want, and then insert the code bellow. 
-Note that you can remove the entry points that you don't need.
+Name it whatever you want, and then put the code below. 
 
 ```
 #include "pch.h"
@@ -115,14 +113,17 @@ extern "C"
 }
 ```
 
-And it is done, you can now built the solution just like we did previously, and it will output a valid DLL. To test if it works, you can add `Rings = 999;` in the OnFrames function and it will, every frame, set the number of Rings to `999`. [Screenshot of the result](https://user-images.githubusercontent.com/32032763/85241746-2b426e00-b43d-11ea-8d40-0d0b13eb40fc.jpg).
+And it is done, you can now build the solution again and it will output a valid DLL.
+
+To test if it works, you can add `Rings = 999;` in the "OnFrame" function and it will, every frame, set the number of Rings to `999`.
+
+[Screenshot of the result](https://user-images.githubusercontent.com/32032763/85241746-2b426e00-b43d-11ea-8d40-0d0b13eb40fc.jpg).
 
 ## 5. Add our DLL to the mod folder
 
-Now the last thing you need to do is add `DLLFile=DLLNAME.dll` to your mod.ini, and move the DLL into your mod folder. <br> 
-The DLL will be located in the Debug/Release folder at the root of your project folder. Don't forget to enable the mod in the Mod Manager!
+Now the last thing you need to do is add `DLLFile=DLLNAME.dll` to your mod.ini, and move the DLL into your mod folder. The DLL will be located in the Debug/Release folder at the root of your **project folder**. Don't forget to enable the mod in the Mod Manager!
 
-**Important:** If you want to release your mod online, be sure to set the build mode (top panel) to `Release`, otherwise only people with the debugger will be able to run your mod.
+**Important:** If you want to release your mod online, be sure to set the **build mode** (top panel) to `Release`!
 
 ![](https://user-images.githubusercontent.com/32032763/85241610-ac4d3580-b43c-11ea-8989-36e3477fbd04.jpg)
 ![](https://user-images.githubusercontent.com/32032763/85241611-ad7e6280-b43c-11ea-92e1-7563b0dea766.jpg)
