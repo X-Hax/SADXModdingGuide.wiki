@@ -85,8 +85,8 @@ Files listed as `(Dreamcast)` are not used in SADX. Files listed as `(DX)` are n
 | AVA\_FSDLG\_S              | Spanish File deletion prompts                                                    |
 | AVA\_GTITLE0               | Japanese logo and "Press Enter" text                                             |
 | AVA\_GTITLE0\_E            | English logo and "Press Enter" text                                              |
-| AVA\_GTITLE0\_SHOW         | Japanese Demo logo and "Press Enter" text                                        |
-| AVA\_GTITLE0\_SHOW\_E      | English Demo logo and "Press Enter" text                                         |
+| AVA\_GTITLE0\_SHOW         | Japanese Demo logo and "Press Enter" text (DX)                                   |
+| AVA\_GTITLE0\_SHOW\_E      | English Demo logo and "Press Enter" text (DX)                                    |
 | AVA\_METAL\_SONIC          | Metal Sonic's name \(DX\)                                                        |
 | AVA\_NEW16NO               | Digits for the Sound Test screen and other menus                                 |
 | AVA\_OPTION                | Japanese Options screen                                                          |
@@ -101,8 +101,8 @@ Files listed as `(Dreamcast)` are not used in SADX. Files listed as `(DX)` are n
 | AVA\_TITLE                 | Japanese text for the main menu                                                  |
 | AVA\_TITLE\_BACK           | Main Menu background \(used only in the Japanese version\)                       |
 | AVA\_TITLE\_BACK\_E        | Main Menu background                                                             |
-| AVA\_TITLE\_CMN            | Title screen for resolutions over 640x480                                        |
-| AVA\_TITLE\_CMN\_SMALL     | Title screen for 640x480                                                         |
+| AVA\_TITLE\_CMN            | Title screen for resolutions over 640x480 (DX)                                   |
+| AVA\_TITLE\_CMN\_SMALL     | Title screen for 640x480 (DX)                                                    |
 | AVA\_TITLE\_E              | English text for the main menu                                                   |
 | AVA\_TRIALACTSEL           | Japanese Trial menu textures                                                     |
 | AVA\_TRIALACTSEL\_E        | English Trial menu textures                                                      |
@@ -130,7 +130,7 @@ Files listed as `(Dreamcast)` are not used in SADX. Files listed as `(DX)` are n
 | BG\_SHAREOBJ               | Twinkle Park and Twinkle Circuit skybox textures                                 |
 | BIG                        | Big                                                                              |
 | BIG\_KAERU                 | Froggy                                                                           |
-| BO1\_MODEL                 | Unused / People                                                                  |
+| BO1\_MODEL                 | Unused / Station Square People (see SS_PEOPLE)                                   |
 | BOARD\_SCORE               | Sand Hill HUD                                                                    |
 | BULLET                     | Falling bullets in Chaos 0 cutscene                                              |
 | C\_SELECT1                 | Character select in TGS mode                                                     |
