@@ -145,7 +145,7 @@ struct EntityData1
 You can edit all the variables as you want, except the reserved ones.
 
 ## The Main Function
-The Main function should contain the code that affects the object state. For example if you make your object move up every frame, this code should be put in the main function. This is done because there is no need to update the object state if the game is paused.
+The Main function should contain the code that affects the object state. For example if you make your object move up every frame, this code should be put in the main function. Since the main function isn't called on paused frames, the object will automatically stop moving.
 
 ```
 void __cdecl CustomObject_Main(ObjectMaster* obj) {
@@ -157,7 +157,7 @@ void __cdecl CustomObject_Main(ObjectMaster* obj) {
 }
 ```
 
-If your object was loaded from the set file, it won't handle the removal itself. If the object is far away, it should be deleted. SADX provides a function for that: `ClipSetObject`, it the object is far away, it will call `DeleteObject_(obj);` and return true.
+If your object was loaded from the set file, it won't handle the removal itself. SADX provides a function to delete objects that are too far : `ClipSetObject`. If the object comes from a set file it will delete itself when beyond the limit set in the ObjectList.
 
 Here is a standard Main function for a set object:
 
@@ -173,7 +173,7 @@ void __cdecl CustomObject_Main(ObjectMaster* obj) {
 
 List of useful functions:
 * `IsPlayerInsideSphere(vector, radius);` // Returns `player id + 1` if it's within the sphere boundaries
-* `ClipSetObject(obj)` // Deletes the object if it's too far away (only set objects!)
+* `ClipSetObject(obj)` // Deletes the object if it's beyond its draw distance (default draw distance if not a set object)
 
 ## The Display Function
 ### Drawing an object
@@ -188,54 +188,39 @@ void __cdecl CustomObject_Display(ObjectMaster* obj) {
 		EntityData1* data = obj->Data1;
 
 		njSetTexture(texlist);
-		njPushMatrix(0); // Pushes a camera matrix (0 is a matrix at the camera position)
-		njTranslateV(0, &data->Position); // Translates (move) the object to the object position (on the current matrix)
-		njRotateXYZ(0, data->Rotation.x, data->Rotation.y, data->Rotation.z); // Rotates (on the current matrix)
-		DrawObject(model);
-		njPopMatrix(1); // Pop (remove) one matrix (because we only pushed one)
+		njPushMatrixEx(); // Pushes a normal matrix on the stack
+		njTranslateV(0, &data->Position); // Translate (move) to the object position
+		njRotateXYZ(0, data->Rotation.x, data->Rotation.y, data->Rotation.z); // Rotate to the object rotation
+		DrawModel(model); // Draw there
+		njPopMatrixEx(); // Pop the matrix from the stack
 	}
 }
 ```
 
-Matrices are used to display things in 3D space easily. The advantage of those is that if you translate, then rotate, the next translation will be in the local direction. So if you translate up after `njRotateXYZ` and that your rotation is facing down, then the object will go down, not up.
+A 3D matrix is some kind of table that contains positions, rotation and scale in some very clever way to make 3D space easier to work with. Matrices are on a "stack" which means you can push (add a matrix to the stack) and pop (remove that matrix from the stack). New matrices retain information from the previous matrices on the stack, so be sure to pop any matrix you push.
+
+Note that translation, rotation and scale are relative to the current matrix state, so if you rotate an objet down, translating forward will make the object move down.
 
 List of useful functions:
 * `njSetTexture(texlist);` // Set the list of texture it is going to use
-* `njPushMatrixEx();` // Pushes a camera matrix
-* `njPushMatrix(type);` // 0 is a camera matrix, `_nj_unit_matrix_` is a unit matrix (we will cover that much later)
-* `njTranslateEx(vector)` // Translates a vector to the current matrix
-* `njTranslateV(matrix, vector)` // Translates a vector to a matrix (0 is current matrix)
-* `njTranslate(matrix, x, y, z);` // Translates individual floats to a matrix (0 is current matrix)
-* `njRotateXYZ(matrix, x, y, z)` // Rotates Z, then X, then Y to a matrix (0 is current matrix)
-* `njRotateZYX(matrix, x, y, z)` // Rotates X, then Y, then Z to a matrix (0 is current matrix)
-* `njScale(matrix, x, y, z)` // Scales individual floats to a matrix (0 is current matrix)
-* `njScaleV(matrix, vector)` // Scales a vector to a matrix (0 is current matrix)
-* `DrawObject` // Draws a basic object
+* `njPushMatrixEx();` // Pushes *one* matrix
+* `njPushMatrix(type);` // `0` for normal matrix, `_nj_unit_matrix_` for a unit matrix (not relative to the camera)
+* `njTranslateEx(vector)` // Translates a vector on the current matrix
+* `njTranslateV(matrix, vector)` // Translates a vector on a matrix (`0` is current matrix)
+* `njTranslate(matrix, x, y, z);` // Translates individual floats on a matrix (`0` is current matrix)
+* `njRotateXYZ(matrix, x, y, z)` // Rotates Z, then X, then Y to a matrix (`0` is current matrix)
+* `njRotateZYX(matrix, x, y, z)` // Rotates X, then Y, then Z to a matrix (`0` is current matrix)
+* `njScale(matrix, x, y, z)` // Scales individual floats to a matrix (`0` is current matrix)
+* `njScaleV(matrix, vector)` // Scales a vector to a matrix (`0` is current matrix)
+* `DrawObject` // Draws a basic object with hierarchy
+* `DrawModel` // Draws one model
+* `DrawModel_Queue` // Queue the model to be drawn later (use the depth bias variable to control their priority)
 * `njPopMatrix(count)` // Pops a number of matrices
 * `njPopMatrixEx()` // Pops one matrix
 
-Matrices are stacked, so if you don't pop the matrix after pushing it, the next matrix will be based on the previous one and it will break the rendering of everything the draws after the object. If you push a new matrix inside a matrix, any changes made to it before popping it will not affect the first matrix. This for example will draw the same object twice, one 5 units up, one 5 units down:
-
-```
-njPushMatrixEx();
-njTranslateEx(&data->Position);
-njRotateXYZ(0, data->Rotation.x, data->Rotation.y, data->Rotation.z);
-
-njPushMatrixEx();
-njTranslate(0, 0, 5.0f, 0);
-DrawObject(model);
-njPopMatrixEx();
-
-njPushMatrixEx();
-njTranslate(0, 0, -5.0f, 0);
-DrawObject(model);
-
-njPopMatrix(2);
-```
-
 ### Textures
 
-The texlist is the texture information that the object is going to use. If your object uses the object textures of Emerald Coast, use `OBJ_BEACH_TEXLIST`. The textures the model will use are set in the model's data, you have to set them in SAMDL.
+The texlist is the texture information that the object is going to use. If your object uses the object textures of Emerald Coast, use `OBJ_BEACH_TEXLIST`. The texture IDs that the model use are set in the model's data, you have to set them in SAMDL.
 
 If you are using a custom texture (a pvm/pvmx/prs file in your mod's system folder) you should create your own texture list. If you don't know how to import custom textures, follow this [[guide|Texture-Pack-Replacement]].
 
@@ -257,6 +242,10 @@ This is the object that is going to be drawn. You can generate an NJS_OBJECT wit
 If you don't have an object right now, you can draw an object from the game like `DrawObject(&Sphere_Model);`
 
 ## The Init Function
+What I call the init function is just the original main function that gets change to something else. Not all objects in SADX use an init function, but you should for tidiness. Just do the init stuff in that, then change the MainSub to your main function with `obj->MainSub = function_Main`. If you don't have anything to initialize, there's no need to have an init function.
+
+Here are common stuff you can initialize:
+
 ### Shape collisions
 Shape collision is the most basic collision system of sadx, it does some simple 3D maths to check if the player is within a specific shape. An object can have several shape collisions. Shape collision also come with specific flags that can make them solid, damaging, pickable, etc.
 
@@ -265,14 +254,13 @@ The structure for creating a collision is:
 ```
 struct CollisionData
 {
-	char field_0; // An ID used to differentiate collisions if there are several
+	char field_0; // An ID used to differentiate collisions
 	char field_1; // The Collision Shape
 	char field_2; // The solid flag
-	char field_3; // The special flags
-	int field_4; // Some other flags
+	char field_3; // The interaction flag
+	int field_4; // Bunch of other flags
 	NJS_VECTOR origin; // Position offset from EntityData1->Position
-	NJS_VECTOR scale; // Shape parameters, modify according to the shape you chose
-	int field_20; // unknown
+	Float a, b, c, d; // Parameters, change depending on the collision shape
 	Rotation3 rotation; // offset rotation local to EntityData1->Rotation
 };
 ```
@@ -281,43 +269,46 @@ Here is the list of collision shapes, along with the parameter used:
 
 ```
 enum CollisionShapes {
-	CollisionShape_Sphere,		// sx
-	CollisionShape_Cylinder,	// sx, sy, sx
-	CollisionShape_Cylinder2,	// sx, sy, sx
-	CollisionShape_Cube,		// sx, sy, sz
-	CollisionShape_Cube2,		// sx, sy, sz
-	CollisionShape_Capsule,		// idk
-	CollisionShape_RCylinder	// sx, sy, sx a cylinder with rounded ends, can be rotated, can't be walked on.
+	CollisionShape_Sphere,		// a (radius)
+	CollisionShape_Cylinder,	// a, b (radius, height)
+	CollisionShape_Cylinder2,	// a, b (radius, height)
+	CollisionShape_Cube,		// a, b, c (XYZ scale)
+	CollisionShape_Cube2,		// a, b, c (XYZ scale, support YZ rotation)
+	CollisionShape_Capsule = 6,	// a, b (radius, height; support XYZ rotation; cylinder with rounded ends that can't be walked on),
+	CollisionShape_PushWall = 9	// a, b, c (width, height, power; a wall that pushes the player; support Y rotation)
 };
 ```
 
 Here is the list of solid flags:
-* 0x77 solid
-* 0xF0 not solid
+* 0x07 is solid
+* 0x70 is not pushable
+* 0x77 is solid, not pushable
+* 0xF0 is not solid, not pushable
 
-Here is the list of special flags:
+When an object is pushable, it means it can be pushed by any other solid collision.
+
+Here is the list of interaction flags:
 * 0x0 nothing
 * 0x2F damaging
 
 List of useful functions:
-* `CollisionInit(object, collisiondata, count, list);` // there is 8 lists: 2 and 3 are target collisions (gamma, sonic homing attack), 4 is normal, the rest is unknown
+* `CollisionInit(object, collisiondata, count, collision list);`
 * `AddToCollisionList(data1);` // runs the collision for the current object
-* `GetCollidingEntityA(data1);` // returns the colliding player EntityData1
-* `GetCollidingEntityB(data1);` // returns a colliding object EntityData1
-* `SetCollisionInfoRadius(data1->CollisionInfo, radius);` // if the collision is very large, increase this
+* `GetCollidingEntityA(data1);` // returns the colliding player
+* `GetCollidingEntityB(data1);` // returns a colliding character object
+* `SetCollisionInfoRadius(data1->CollisionInfo, radius);` // set the radius at which the collision starts, usually not needed
 
-Example of collision:
+The collision lists you want to use are:
+* 2 = Targetable 1
+* 3 = Targetable 2
+* 4 = Normal
+
+So here's an example of shape collision:
 
 ```
 CollisionData CustomObject_Col[] = {
 	{ 0, CollisionShape_Cube, 0x77, 0x2F, 0,{ 0, 40, 0 },{ 100, 120, 30 }, 0, 0 },
 	{ ... }
-};
-
-void __cdecl CustomObject_Init(ObjectMaster* obj) {
-	Collision_Init(obj, arrayptrandlength(CustomObject), 4);
-
-	...
 };
 
 void __cdecl CustomObject_Main(ObjectMaster* obj) {
@@ -326,12 +317,17 @@ void __cdecl CustomObject_Main(ObjectMaster* obj) {
 	...
 
 	AddToCollisionList(data); // Add the collision for the current frame
+};
 
+void __cdecl CustomObject_Init(ObjectMaster* obj) {
+	Collision_Init(obj, arrayptrandlength(CustomObject), 4); // Initialize the collision in list 4 (normal collision)
+
+	obj->MainSub = CustomObject_Main;
 	...
 };
 ```
 
-Note: when you initialize a collision, it is put in `data1->CollisionInfo`. You can modify the object collision by going into `data1->CollisionInfo->CollisionArray[index]`.
+Note: when you initialize a collision, it is copied into `data1->CollisionInfo`. So you can modify the collision all you like by going into `data1->CollisionInfo->CollisionArray[index]`.
 
 ### Dynamic collisions
 These are collisions made out of models, it uses the same system as the level collision but in a different list.
