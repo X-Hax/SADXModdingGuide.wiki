@@ -69,6 +69,11 @@ extern "C"
 		// This is where we override functions, replace static data, etc.
 	}
 
+	__declspec(dllexport) void __cdecl OnInitEnd()
+	{
+		// Executed after every mod has been initialized, mainly used to check if a specific mod is also enabled.
+	}
+
 	__declspec(dllexport) void __cdecl OnFrame()
 	{
 		// Executed every running frame of SADX
