@@ -12,10 +12,14 @@
 
 ***
 
-**[[Object editing]]**
+**[[Object Editing]]**
 * **[[Custom Objects]]**
 * **[[About Tasks and Workers|Introduction-to-Tasks-and-Workers]]**
 * **[[Finding Models]]**
+
+**[[Character Editing]]**
+* **[[Model Replacement|Character-model-replacement]]**
+* **[[Face motions]]**
 
 ***
 
@@ -27,3 +31,8 @@
 * **[[List of Character Motions]]**
 * **[[List of CharSel Animations]]**
 * **[[List of Cutscenes]]**
+
+***
+
+* [Discord](https://discord.com/invite/gqJCF47)
+* [Sonic Retro Wiki](http://info.sonicretro.org/SCHG:Sonic_Adventure_DX:_PC)
