@@ -353,4 +353,4 @@ You can the list of ColFlags by looking for the enum in the Mod Loader headers.
 
 Finally, you will need to release the collision when your game object is deleted otherwise the game will likely crash. It can be done by adding `DynamicCOL_Remove(GameObjectPtr, DyncolObjectPtr);` in the delete sub of your game object.
 
-Code example of dyncols: [DynamicCollision.cpp](https://github.com/kellsnc/sadx-modding-guide/blob/master/Object%20Editing/DynamicCollision.cpp), [MovingDynamicCollision.cpp](https://github.com/kellsnc/sadx-modding-guide/blob/master/Object%20Editing/MovingDynamicCollision.cpp).
+Code example of dyncols: [DynamicCollision.cpp](https://github.com/X-Hax/SADXModdingGuide/tree/master/Object%20Editing/DynamicCollision.cpp), [MovingDynamicCollision.cpp](https://github.com/X-Hax/SADXModdingGuide/tree/master/Object%20Editing/MovingDynamicCollision.cpp).
