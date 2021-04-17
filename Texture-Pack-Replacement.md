@@ -110,15 +110,15 @@ The easiest way to edit PVR textures without format conversion is to open them i
 
 ## Rebuilding the PVM archive
 
-Go to the folder with your PVR textures (if you followed the examples above it should be the ADVSS00 folder), open the command prompt window and run ArchiveTool again:
+Go to the folder with your textures subfolder, open the command prompt window and run ArchiveTool again:
 
-`ArchiveTool ADVSS00.txt`
+`ArchiveTool ADVSS00`
 
 The tool will produce a PVM file, which you can put into the mod’s system folder. You can confirm the contents of the PVM file by opening it in Texture Editor.
 
 If you need to PRS compress the PVM file (for example if you want to replace textures in the Dreamcast version) you can do it with the `-prs` command line switch:
 
-`ArchiveTool ADVSS00.txt -prs`
+`ArchiveTool ADVSS00 -prs`
 
 _Note: If you want to use PRS-compressed PVMs with the Mod Loader, rename the file to `PVMNAME.PVM.PRS`._
 
