@@ -76,7 +76,7 @@ enum LoadObj : __int8
 So if you need your task to have `taskwk` and `motionwk`, your `LoadObjFlags` would be 0x3, and if you want to load all workers, it would be 0xF. 
 For a basic interactable object you only need to set up a `taskwk`, so 0x2 is sufficient in most cases.
 
-`index` is an integer value from 0 to 7. It is used to control the order in which the game processes tasks. Up to 8 tasks can be processed at once. At the moment it is not clear whether this value has any real impact on how the task is executed. Here are some examples of how the game uses them:
+`index` is an integer value from 0 to 7. It is used to control the order in which the game processes tasks, since they are split in 8 linked lists. Here are some examples of how the game uses them:
 
 | Index | Used by                                                                          |
 |-------|----------------------------------------------------------------------------------|
