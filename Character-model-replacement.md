@@ -44,6 +44,23 @@ Editing the main model is not enough, characters have several additional models.
 
 Note that some models can be in the `ACTIONS` folder like Super Sonic's jumpball (`142.sa1mdl`).
 
+### Sonic's Light Dash Aura
+
+The colour of the Light Dash Aura model (54th object) is overridden in code.
+
+If you want to edit it you need to hook the function that sets the material colour override like so:
+
+```
+void __cdecl SetLSDColor()
+{
+        // #FF32A852 would translate to SetMaterialAndSpriteColor(1.0f, 0.19f, 0.65f, 0.32f);
+        // To get a float color (range 0-1): 32 in hexadecimal is 50, divided by 255 it gives us 0.19.
+	SetMaterialAndSpriteColor_Float(alpha, red, green, blue);
+}
+
+WriteCall(reinterpret_cast<void*>(0x4A1705), SetLSDColor);
+```
+
 # Getting the models ingame
 
 Once you've edited all the models/textures you needed to change it is time to try out your mod.
@@ -140,7 +157,7 @@ SonicWeldInfo[4].VertIndexes = Sonic_UpperLegIndices_DC;
 
 This links model 12 and 13 ([see model list here](http://info.sonicretro.org/SCHG:Sonic_Adventure_DX:_PC/CHRMODELS.DLL)) together, using the vertices we set in onic_UpperLegIndices_DC.
 
-You can see example applications of welds in [this guide](github.com/X-Hax/SADXModdingGuide/tree/master/Characters/Welds), [SA1Chars](https://github.com/ItsEasyActually/SA1_Chars/blob/master/SA1_Chars/SA1_Chars.cpp#L369), [ShadowSA1](https://github.com/kellsnc/ShadowSA1/blob/master/ShadowSA1/welds.cpp).
+You can see example applications of welds in [this guide](github.com/X-Hax/SADXModdingGuide/tree/master/Characters/Welds), [SA1Chars](https://github.com/ItsEasyActually/SA1_Chars/blob/master/SA1_Chars/SA1_Chars.cpp#L369), [ShadowSA1](https://github.com/kellsnc/ShadowSA1/blob/master/ShadowSA1/welds.cpp) or [Female Sonic](https://github.com/kawaiikaorichan/Female_Sonic/blob/master/Female_Sonic/Fem_Sonic.cpp#L62).
 
 If you fill a weld with zeros, it will be ignored, so you can weld your models one by one.
 
