@@ -77,19 +77,19 @@ To test out your mod we need to disable welds (only if you've a welded models: g
 4. Open the Mod Manager and click "save" to apply the code
 
 ```
-Patch "Disable Sonic Welds" required
+Patch "Disable Sonic Welds" Required
 write8 7D0B50 0xC3
 
-Patch "Disable Tails Welds" required
+Patch "Disable Tails Welds" Required
 write8 7C6D80 0xC3
 
-Patch "Disable Knuckles Welds" required
+Patch "Disable Knuckles Welds" Required
 write8 7C94D0 0xC3
 
-Patch "Disable Big Welds" required
+Patch "Disable Big Welds" Required
 write8 7CE860 0xC3
 
-Patch "Disable Gamma Welds" required
+Patch "Disable Gamma Welds" Required
 write8 7CB560 0xC3
 ```
 
