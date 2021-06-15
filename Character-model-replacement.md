@@ -32,7 +32,9 @@ I strongly recommend you edit models using Blender and the SA Addon. It allows y
 
 ## Main model
 
-The main model is always `000.sa1mdl` in the `OBJECTS` folder. 
+The main model is always `000.sa1mdl` in the `OBJECTS` folder.
+
+Note that the game often has copies of several models to be used for morphing and other stuff. For example, every character has a duplicate head which you will need to replace with the head from your main model, unmodified. Click [here](http://info.sonicretro.org/SCHG:Sonic_Adventure_DX:_PC/CHRMODELS.DLL) for a list of what all the models are for.
 
 Please follow the [addon guide](https://github.com/Justin113D/BlenderSASupport/wiki/Ripping-models#importing-a-model-or-stage) to import the model, its textures, and eventually animations.
 
