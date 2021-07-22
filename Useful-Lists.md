@@ -15,7 +15,7 @@ Please find below lists that might assist you in modding the game.
 * **[List of Sound Effects](http://info.sonicretro.org/SCHG:Sonic_Adventure/Sound_Editing/Sound_Effects)**
 * **[Object Lists](http://info.sonicretro.org/SCHG:Sonic_Adventure/Object_Editing#Object_Lists)**
 
-## Internal level IDs
+## Levels
 The game uses a different order than the Adventure Mode order. Every file with their names based on the level ID, or every function that expect a level ID will use this order. There is 43 level slots.
 
 |ID|Level name|Dreamcast Binary|Layout names (SET & CAM files)|
@@ -59,3 +59,24 @@ The game uses a different order than the Adventure Mode order. Every file with t
 |40|Mystic Ruins Chao Garden|AL_GARDEN01|GARDEN01|
 |41|Egg Carrier Chao Garden|AL_GARDEN02|GARDEN02|
 |42|Chao Race|AL_RACE|AL_RACE|
+
+## Characters
+
+|ID|Name|
+|-|-|
+|0|Sonic|
+|1|Eggman|
+|1|Eggman|
+|1|Eggman|
+|1|Eggman|
+|1|Eggman|
+
+
+Characters_Eggman,
+	Characters_Tails,
+	Characters_Knuckles,
+	Characters_Tikal,
+	Characters_Amy,
+	Characters_Gamma,
+	Characters_Big,
+	Characters_MetalSonic
