@@ -66,17 +66,10 @@ The game uses a different order than the Adventure Mode order. Every file with t
 |-|-|
 |0|Sonic|
 |1|Eggman|
-|1|Eggman|
-|1|Eggman|
-|1|Eggman|
-|1|Eggman|
-
-
-Characters_Eggman,
-	Characters_Tails,
-	Characters_Knuckles,
-	Characters_Tikal,
-	Characters_Amy,
-	Characters_Gamma,
-	Characters_Big,
-	Characters_MetalSonic
+|2|Tails|
+|3|Knuckles|
+|4|Tikal|
+|5|Amy|
+|6|Gamma|
+|7|Big|
+|8|MetalSonic|
