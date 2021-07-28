@@ -65,6 +65,7 @@ If you write `writefloat 03B0F0FC 1.0` the gravity will be reversed.
 More complex, if we write the lines below, the player will only get 999 rings if it has 0 rings.
 
 ```
+Code "Add 999 Rings when without rings"
 ifeq16 03B0F0E4 0
 write16 03B0F0E4 999
 endif
@@ -81,13 +82,14 @@ endif
 This increments the score until it reaches 999.
 
 ```
-ifeq32 03B0F14C 9999
+Code "Add 1 ring every frame"
+ifltu32 03B0F14C 999
 add32 03B0F14C 1
 endif
 ```
 
 Notes:
-* `ifeq32` means "if value is inferior to (9999 here)"
+* `ifltu32` means "if value is inferior to (999 here)"
 * `03B0F14C` is the level score.
 
 **More Examples**
