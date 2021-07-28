@@ -45,7 +45,12 @@ Notes:
 ### Starting with examples
 **Example 1: Simple**
 
-If you write this `write16 03B0F0E4 999`, save your lst file and launch the game with your mod (and the code) enabled, the ring count will be forced to 999 every frame (if it's a code, not a patch.)
+```
+Code "Always Max Rings"
+write16 03B0F0E4 999
+```
+
+If you write this, save your lst file and launch the game with your mod (and the code) enabled, the ring count will be forced to 999 every frame (if it's a code, not a patch.)
 
 Let's see what this line means:
 * `write16` means that it will write to 2 bytes. This is because the Rings variable in SADX is a 2 bytes (a "short" or "Sint16" in c++).
@@ -54,7 +59,12 @@ Let's see what this line means:
 
 **Example 2: Simple (float)**
 
-If you write `writefloat 03B0F0FC 1.0` the gravity will be reversed.
+```
+Code "Upward Gravity"
+writefloat 03B0F0FC 1.0
+```
+
+If you write this the gravity will be reversed. It has to be a code because Gravity is reset by the game several times.
 
 * `writefloat` means that the edited value is a (single precision) floating point value (with a comma)
 * `03B0F0FC` is the hexadecimal address of the up gravity direction.
@@ -79,17 +89,17 @@ endif
 
 **Example 4: Condition 2**
 
-This increments the score until it reaches 999.
+This increments the score until it reaches 9999.
 
 ```
-Code "Add 1 ring every frame"
-ifltu32 03B0F14C 999
+Code "Add 1 point every frame"
+ifltu32 03B0F14C 9999
 add32 03B0F14C 1
 endif
 ```
 
 Notes:
-* `ifltu32` means "if value is inferior to (999 here)"
+* `ifltu32` means "if value is inferior to3 (9999 here)
 * `03B0F14C` is the level score.
 
 **More Examples**
