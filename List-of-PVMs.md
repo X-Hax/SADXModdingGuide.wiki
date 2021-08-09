@@ -107,7 +107,7 @@ Files listed as `(Dreamcast)` are not used in SADX. Files listed as `(DX)` are n
 | AVA\_TRIALACTSEL           | Japanese Trial menu textures                                                     |
 | AVA\_TRIALACTSEL\_E        | English Trial menu textures                                                      |
 | AVA\_VMSSEL                | Japanese Memory Card select screen \(some text used on PC\)                      |
-| AVA\_VMSSEL\_E             | English Memory Card select screen \(some text used on PC\)                       |
+| AVA\_VMSSEL\_E             | English Memory Card select screen \(some text used on PC like "SELECT A FILE"\)  |
 | B\_CHNAM                   | Japanese character names for the character select screen \(bottom\)              |
 | B\_CHNAM\_E                | English character names for the character select screen \(bottom\)               |
 | B\_CHNAM\_SHOW             | Unused / Japanese character names used in SADX demos                             |
