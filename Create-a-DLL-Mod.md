@@ -26,15 +26,15 @@ Now we need to create an empty dll.
 ![Example of step 3](https://user-images.githubusercontent.com/32032763/85239537-7015d700-b434-11ea-9e0c-6c5817cb415b.jpg)
 
 Navigate to the location you've chose for the project.
-* The folder where the `.sln` file is is called the **Project folder**.
-* The subfolder containing the `.vcxproj` files is called the **Solution folder**.
+* The folder where the `.sln` file is is called the **solution folder**.
+* The subfolder containing the `.vcxproj` files is called the **project folder**.
 
 ## 3. Set up the mod loader includes
 
 The Mod Loader includes contain the location of a lot of SADX functions and variables.
 
 1. Open the `programming` folder that is shipped with the [Mod Loader](http://mm.reimuhakurei.net/sadxmods/SADXModLoader.7z).
-2. Copy the files into your *Solution folder* <br> _Note that only the files in the screenshots are necessary, the rest is optional._
+2. Copy the files into your *project folder* <br> _Note that only the files in the screenshots are necessary, the rest is optional._
 
 ![Screenshot of the necessary include files](https://user-images.githubusercontent.com/32032763/85241482-43fe5400-b43c-11ea-8493-9d2d2ad5583a.jpg)
 
