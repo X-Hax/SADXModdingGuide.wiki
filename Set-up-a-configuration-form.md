@@ -1,39 +1,21 @@
-One thing you can do by using DLL is to have configurable options. You can easily provide a configuration form to the Mod Loader with a simple file, and read the resulting ini file in code.
+You can provide a configuration schema to the Mod Manager in order to show a configuration button. The manager will produce a config.ini file that you can parse in a dll mod.
 
-## Create a configuration scheme
+## Create a configuration schema
 
-The Mod Loader can show a configure mod for your mod by simply providing it a `configschema.xml` file at the root of your mod folder.
+Create a `configschema.xml` file at the root of your mod folder, and create your configuration schema using this example as a base:
 
-Basic format:
 ```
 <?xml version="1.0"?>
 <ConfigSchema xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://www.sonicretro.org">
   <Groups>
     <Group name="">
-      <Property name="ConfigBool" type="bool" defaultvalue="True" />
+      <Property name="ConfigBool" type="bool" defaultvalue="True" display="Enable something" /> <!-- Using a custom display name -->
       <Property name="ConfigInt" type="int" defaultvalue="120" />
-      <Property name="ConfigFloat" type="float" defaultvalue="1.25" />
-      <Property name="ConfigString" type="string" defaultvalue="Text" />
-    </Group>
-  </Groups>
-</ConfigSchema>
-```
-
-The name of an element is how you will access the value from a DLL. If you want the form to show something else you can use "display" as follows:
-
-```
-<Property name="ConfigBool" type="bool" defaultvalue="True" display="Enable something" />
-<Property name="ConfigInt" type="int" defaultvalue="120" display="The number of something" />
-```
-
-You can also provide a list of elements as a setting:
-
-```
-<?xml version="1.0"?>
-<ConfigSchema xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://www.sonicretro.org">
-  <Groups>
-    <Group name="">
-      <Property name="ConfigCharacter" type="Characters" defaultvalue="Sonic" />
+      <Property name="ConfigFloat" type="float" defaultvalue="1.25" minvalue="1.0" maxvalue="2.0" />
+      <Property name="ConfigString" type="string" defaultvalue="Text">
+        <HelpText>More information about this setting.</HelpText>
+      </Property>
+      <Property name="ConfigCharacter" type="Characters" defaultvalue="Sonic" /> <!-- Using a custom list -->
     </Group>
   </Groups>
   <Enums>
@@ -45,6 +27,17 @@ You can also provide a list of elements as a setting:
   </Enums>
 </ConfigSchema>
 ```
+
+The configschema contains groups containing properties and eventually enums containing enummembers. Groups will be translated to `[name]` in the ini if the name is not empty. Properties will translate to `Property=value` if their value is not default (except if alwaysinclude is set). Enums can be used as types by using their name in the `type` property, the Manager will hence show a dropdown of the different possible elements.
+
+Here is a list of the different element properties: (italic is compulsory)
+* *`name`: the identifier used to fetch the element (groups, enums, enum members & properties.)*
+* `display`: the name to show for this element in place of the `name` property (groups, enum members & properties)
+* *`type`: the type of property among int, bool, float, string and enum.*
+* *`defaultvalue`: the default property value.*
+* `minvalue`: the minimum value for integer/float property values.
+* `maxvalue`: the maximum value for integer/float property values.
+* `alwaysinclude`: whether the property should be written in the ini if it's using the default value.
 
 Here is how it could look:
 
@@ -60,7 +53,7 @@ In order to read the ini file that the Mod Loader will yield, you can use the In
 
 1. Copy `IniFile.hpp`, `IniFile.cpp`, `Utils.h`, `TextConv.hpp` and `TextConv.cpp` in your project folder.
 2. Move the two cpp files next to your other source files in Visual Studio.
-3. Remove security warnings (or use fopen_s instead of fopen.)
+3. Remove security warnings (or resolve them.)
 
 **Git method:**
 
@@ -74,7 +67,7 @@ It should now build. Note that you can add [sadx-mod-loader](https://github.com/
 
 ### The code
 
-Include `IniFile.hpp`, then create an IniFile instance using the mod path of the init function as follows:
+Include `IniFile.hpp`, then create an IniFile instance using the mod path provided by the init function, then use the available get functions.
 
 ```
 const IniFile* config = new IniFile(std::string(path) + "\\config.ini");
