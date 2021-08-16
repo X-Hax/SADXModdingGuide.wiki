@@ -28,9 +28,9 @@ Create a `configschema.xml` file at the root of your mod folder, and create your
 </ConfigSchema>
 ```
 
-The configschema contains groups containing properties and eventually enums containing enummembers. Groups will be translated to `[name]` in the ini if the name is not empty. Properties will translate to `Property=value` if their value is not default (except if alwaysinclude is set). Enums can be used as types by using their name in the `type` property, the Manager will hence show a dropdown of the different possible elements.
+The configschema contains groups containing properties and eventually enums containing enummembers. Groups will be translated to `[name]` in the ini if the name is not empty. Properties will translate to `Property=value` if their value is not default (except if alwaysinclude is set). Enums can be used as types by using their name in the `type` property, the manager will show a dropdown of the different possible elements.
 
-Here is a list of the different element properties: (italic is compulsory)
+Here is a list of element properties: (italic is compulsory)
 * *`name`: the identifier used to fetch the element (groups, enums, enum members & properties.)*
 * `display`: the name to show for this element in place of the `name` property (groups, enum members & properties)
 * *`type`: the type of property among int, bool, float, string and enum.*
@@ -67,7 +67,7 @@ It should now build. Note that you can add [sadx-mod-loader](https://github.com/
 
 ### The code
 
-Include `IniFile.hpp`, then create an IniFile instance using the mod path provided by the init function, then use the available get functions.
+Include `IniFile.hpp`, then create an IniFile instance using the mod path provided by the init function, then use its get functions.
 
 ```
 const IniFile* config = new IniFile(std::string(path) + "\\config.ini");
