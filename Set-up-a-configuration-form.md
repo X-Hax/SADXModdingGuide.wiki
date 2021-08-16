@@ -11,7 +11,7 @@ Create a `configschema.xml` file at the root of your mod folder, and create your
     <Group name="">
       <Property name="ConfigBool" type="bool" defaultvalue="True" display="Enable something" /> <!-- Using a custom display name -->
       <Property name="ConfigInt" type="int" defaultvalue="120" />
-      <Property name="ConfigFloat" type="float" defaultvalue="1.25" minvalue="1.0" maxvalue="2.0" />
+      <Property name="ConfigFloat" type="float" defaultvalue="1.25" minvalue="1.0" maxvalue="2.0" /> <!-- Using a value range -->
       <Property name="ConfigString" type="string" defaultvalue="Text">
         <HelpText>More information about this setting.</HelpText>
       </Property>
