@@ -207,5 +207,5 @@ Credits: ItsEasyActually for the original list of EV files.
 | EV0179  | Employee Card appears                                  | 377        |
 | EV017A  | Passage to Angel Island opens \(Sonic\)                | 378        |
 | EV017B  | Passage to Angel Island opens \(Tails\)                | 379        |
-| EV017C  | Passage to Angel Island opens \(Big\)                  | 380        |
+| EV017C  | Passage to Angel Island opens \(Gamma\)                | 380        |
 | EV0180  | Sonic sees the Egg Carrier in Red Mountain             | 384        |
