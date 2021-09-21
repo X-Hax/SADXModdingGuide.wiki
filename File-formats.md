@@ -15,16 +15,16 @@ Italics indicate that the program is part of the [SA Tools](https://github.com/s
 | NB                      | Models+animations binary                                                                              | _Split_, _NBTool_                                                                    |
 | PB                      | Dreamcast texture archive (headerless)                                                                | _ArchiveTool_                                                                |
 | MLT                     | Dreamcast soundbank                                                                                   | _MLTExtract_                                                                |
-| DLL                     | Binaries containing models for characters, Adventure Fields, Chaos 0 and the Mystic Ruins Chao garden | _SA Tools Hub/Project Manager_, _Split_, _uSplit_                                                   |
+| DLL                     | Binaries containing models for characters, Adventure Fields, Chaos 0 and the Mystic Ruins Chao garden | _SA Tools Hub_, _Split_, _SAMDL_                                                   |
 
 
 **BIN files**
 | Name or extension       | Description                                                                                           | Tool(s)                                                                    |
 | ----------------------- | ----------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
-| SET\*.BIN               | Object layout for a level                                                                             | _SADXLVL2_, SETEdit, DXEdit etc.                                             |
-| SETMI\*.BIN             | Mission layout for a level                                                                            | _SADXLVL2_                                                                   |
-| PRMMI\*.BIN             | Mission parameters for a level                                                                        | _SADXLVL2_                                                                   |
-| CAM\*.BIN               | Camera layout for a level                                                                             | _SADXLVL2_                                                                   |
+| SET\*.BIN               | Object layout for a level                                                                             | _SALVL_, SETEdit, DXEdit etc.                                             |
+| SETMI\*.BIN             | Mission layout for a level                                                                            | _SALVL_                                                                   |
+| PRMMI\*.BIN             | Mission parameters for a level                                                                        | _SALVL_                                                                   |
+| CAM\*.BIN               | Camera layout for a level                                                                             | _SALVL_                                                                   |
 | SS\_MES\*.BIN           | Text strings used by NPCs in Station Square                                                           | _SADXTweaker2_, SA1 Text Injector                                            |
 | MR\_MES\*.BIN           | Text strings used by NPCs in the Mystic Ruins                                                         | _SADXTweaker2_, SA1 Text Injector                                            |
 | PAST\_MES\*.BIN         | Text strings used by NPCs in the Past                                                                 | _SADXTweaker2_, SA1 Text Injector                                            |
