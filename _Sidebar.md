@@ -33,6 +33,7 @@
 * **[[List of Character Motions]]**
 * **[[List of CharSel Animations]]**
 * **[[List of Cutscenes]]**
+* **[[List of Fish]]**
 
 ***
 
