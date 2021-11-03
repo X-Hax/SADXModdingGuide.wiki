@@ -1,5 +1,5 @@
 This tutorial covers the creation of an empty mod. <br>
-You need this for any kind of mod you are making, except if you are using the [SA Tools](https://github.com/sonicretro/sa_tools/tree/master/SA%20Tools) build system (since it will create the mod folder for you.)
+You need this for any kind of mod you are making, except if you are using the [SA Tools](https://github.com/X-Hax/sa_tools/wiki) build system (since it will create the mod folder for you.)
 
 1. Open the Mod Manager
 2. Click `New...`
