@@ -147,7 +147,7 @@ Credits: ItsEasyActually for the original list of EV files.
 | EV00DC  | Tikal talks to Big                                     | 220        |
 | EV00DD  | Big returns to the Egg Carrier                         | 221        |
 | EV00DE  | Chaos 6 takes Froggy                                   | 222        |
-| EV00DF  | Sonic saves Froggy                                     | 223        |
+| EV00DF  | Big thanks Sonic for saving Froggy                     | 223        |
 | EV00E0  | Big finds the Tornado 2 and leaves                     | 224        |
 | EV00E1  | Error                                                  | 225        |
 | EV00E2  | Big outro                                              | 226        |
