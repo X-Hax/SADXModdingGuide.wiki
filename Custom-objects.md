@@ -1,3 +1,5 @@
+**Note: this tutorial uses the old names, it will be updated soon enough.**
+
 This tutorial covers the creation of custom objects, you will need a [[DLL mod|Create-a-DLL-Mod]] to achieve this.
 
 **Table of contents:**
