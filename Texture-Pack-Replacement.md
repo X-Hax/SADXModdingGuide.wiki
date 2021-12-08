@@ -2,7 +2,7 @@ Texture edits are the easiest mods to make. They usually don’t require custom 
 
 # Prerequisites
 
-* SA Tools that you can download [SA Tools](http://mm.reimuhakurei.net/SA%20Tools.7z) for TextureEditor, a tool that can open, convert and export **PVM**, **GVM**, **PVMX** and **PAK** files and for ArchiveTool which exports PVR files from PVMs.
+* [SA Tools](https://github.com/X-Hax/sa_tools) for TextureEditor, a tool that can open, convert and export **PVM**, **GVM**, **PVMX** and **PAK** files and for ArchiveTool which exports PVR files from PVMs.
 * [PVR Viewer tool](https://segaretro.org/PVR_Viewer) and Adobe Photoshop with the [PVR Plugin](https://sf94.reimuhakurei.net/sa1/tools/pvrtex.8bi) for the **PVR** file format.
 * (Optional) the [oxipng](https://github.com/shssoichiro/oxipng/releases) tool to optimize PNG textures
 
