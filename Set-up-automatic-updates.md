@@ -1,18 +1,18 @@
 If you want the Mod Loader to prompt your mod's updates and to automatically distribute them, you will need to set some update information in your `mod.ini` file. If you have already shipped your mod without this information, you will have to tell people to update manually once before they can take advantage of automatic updates.
 
 1. [Configure automatic updates](#configure-automatic-updates) (first publication)
-    - [FTP Updates](#ftp-updates)
+    - [Self-Hosted Updates](#self-hosted-updates)
     - [GitHub Updates](#github-updates)
-    - [GameBanana updates](#gamebanana-updates)
+    - [GameBanana Updates](#gamebanana-updates)
 2. [Generate the manifest](#generate-the-manifest) (first publication and for **every update**!)
 
 ## Configure automatic updates
 
-Depending on where your mod's package is stored, the configuration changes. Note that as of now, you can only use _one type of mod update_. If you set both FTP updates and GitHub updates, the Mod Loader will use FTP.
+Depending on where your mod's package is stored, the configuration changes. Note that as of now, you can only use _one type of mod update_. If you set both self-hosted and GitHub, the Mod Loader will fetch self-hosted updates.
 
-### FTP Updates
+### Self-Hosted Updates
 
-If you can host the mod yourself, then you can use FTP updates directly. First update your `mod.ini` using the link to where the root of your mod will be. Then, [generate the manifest](#generate-the-manifest) and upload your **unpacked** mod to your server.
+If you can host the mod yourself, then you can use HTTP updates directly. First update your `mod.ini` using the link to where the root of your mod will be. Then, [generate the manifest](#generate-the-manifest) and upload your **unpacked** mod to your server.
 
 ```
 UpdateUrl=http://mywebsite.someweirdfreewebhosturl.net/my-cool-mod
@@ -32,7 +32,7 @@ GitHubAsset=MyMod.7z
 
 The Mod Loader will prompt an update anytime a new release is made.
 
-### GameBanana updates
+### GameBanana Updates
 
 If you are hosting your mod on GameBanana, you will need the **type** and **ID** of your mod. They can both be found in the URL of your mod's page. For example, given the URL `https://gamebanana.com/mods/331757`, `Mod` is the **type** and `331757` is the **ID**.
 
@@ -51,6 +51,6 @@ The Mod Loader will prompt an update anytime a new update is made to your GB pag
 
 If you're uploading the mod for **the first time**, or **every time an update is finalized**, you need to generate the manifest. To do so, right click your mod in the Mod Loader and in the "Developer" context click "Generate manifest".
 
-This file tells the Mod Loader the name, size, and unique identifier of every file in your mod to know what changed between updates. This is very useful for FTP updates as the Mod Loader will only download the files that have changed!
+This file tells the Mod Loader the name, size, and unique identifier of every file in your mod to know what changed between updates. This is very useful for self-hosted updates as the Mod Loader will only download the files that have changed!
 
 ![Image showing how to generate the manifest](https://user-images.githubusercontent.com/32032763/102810371-e5526c80-43c3-11eb-847c-f28c479cafb1.png)
