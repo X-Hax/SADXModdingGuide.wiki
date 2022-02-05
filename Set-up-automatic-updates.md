@@ -34,14 +34,14 @@ The Mod Loader will prompt an update anytime a new release is made.
 
 ### GameBanana updates
 
-If you are hosting your mod on GameBanana, you will need the **type** and **ID** of your mod's page. The **type**, in plain text, is the category of your mod, you can find it in the URL of your mod in plural, make it singular. The **ID** of your mod is also in the URL, at the end. 
+If you are hosting your mod on GameBanana, you will need the **type** and **ID** of your mod. They can both be found in the URL of your mod's page. For example, given the URL `https://gamebanana.com/mods/331757`, `Mod` is the **type** and `331757` is the **ID**.
 
-For example, with the URL `https://gamebanana.com/gamefiles/7104`, `Gamefile` is the **type** and `7104` is the **ID**. Once your `mod.ini` is done, [generate the manifest](#generate-the-manifest) and upload your zip/7z packed mod. Don't forget that every time you're making an update, you need to generate the manifest again.
+Once your `mod.ini` is done, [generate the manifest](#generate-the-manifest) and upload your zip/7z packed mod. Don't forget that every time you're making an update, you need to generate the manifest again. Also, if your mod as a configuration, make sure to remove config.ini before generating the manifest and packing the mod.
 
 _Note: if you don't have a mod page, you can make a private one by uploading a dummy file like an empty text file, add the relevant information to your mod.ini, then edit the GB page to add the package with automatic updates ready and make it public._
 
 ```
-GameBananaItemType=type
+GameBananaItemType=TYPE ("Mod")
 GameBananaItemId=ID
 ```
 
