@@ -1,10 +1,16 @@
-This page contains the list of character animations that are set up for gameplay. A gameplay animation (AnimData in code) is composed of a pointer to a [[character motion|list-of-character-motions]] and different parameters (speed, transition speed, play mode...)
+This page contains the animation sets of characters which are only used during gameplay. For information on character select animation sets, see [[List of CharSel Animations]].
 
-If you want to edit the actual motion data, see the [[list of character motions|list-of-character-motions]] that will indicate where they are located. If you want to edit the ingame current animation, use these lists.
+An animation entry for a character (PL_ACTION) contains:
+- A pointer to a [[character motion|list-of-character-motions]], the actual motion data.<br>These are stored in `CHRMODELS.DLL` and exported by SA Tools under `project\figure\xxx\models`.
+- The number of nodes in the animation (to preload memory for the transition system)
+- The [play mode](#properties) (loop, once, reverse...)
+- The next animation ID (optional depending on the play mode)
+- The animation speed
+- The transition speed
 
-To edit the current gameplay animation you need to get the [[CharObj2/playerwk|List-of-structures]] of your player. There is an array of CharObj2 pointers at `0x03B3CDF0`, one pointer per player. The 0x124 offset is the current animation ID. In code, you can simply do `CharObj2Ptrs[PlayerID]->AnimationThing->Index = AnimID`. See [Properties](#properties) to change how they are played.
+Sets are stored into the executable, for example Sonic's set is at `0x3C56210`, but they are initialized on startup. They can also be found in the player [[worker|Introduction-to-Tasks-and-Workers]] of a character: `playerpwp[pnum]->mj.plactptr[id]`. `mj` contains all of the animation data, including the current animation id (`mj.reqaction`). In CheatEngine, you can set `0x03B3CDF0` as a pointer, and go to the `0x124` offset to access the current animation id.
 
-For information on character select animations, see [[List of CharSel Animations]].
+_Note: "Motion ID" in the tables below are the place of motion data in the CHRMODELS motion tables, it is not relevent anymore since SA Tools now names them by name rather than by ID._
 
 Characters are listed in their internal character index order.
 
@@ -19,11 +25,11 @@ Characters are listed in their internal character index order.
 9. [Properties](#properties)
 
 ## Sonic
-There are 146 animation entries at `0x3C56210`, for 147 different animations in the DLL.<br>
-The motions 73 to 86 and 110, 111 and 112 in CHRMODELS are the snowboard object animations and hence not in this list.
+There are 146 entries at `0x3C56210`, for 147 different motions in the DLL.<br>
+The motions 73 to 86 and 110, 111 and 112 in CHRMODELS are the snowboard object animations and are hence not in this list.
 
 ### Sonic & Metal Sonic (SADX)
-|Anim ID|DLL ID|Description|Speed|Transition Speed|Parameters|Next Anim ID|
+|Anim ID|Motion ID|Description|Speed|Transition Speed|Parameters|Next Anim ID|
 |-|-|-|-|-|-|-|
 |0|1|Standing|0.50|0.0625|Loop (3)|0|
 |1|122|Standing -> Surf Stance|0.25|0.25|Once (4)|2|
@@ -178,9 +184,9 @@ The motions 73 to 86 and 110, 111 and 112 in CHRMODELS are the snowboard object 
 |145|141|142|Jumping|0.20|0.25|Custom delta (10)|145|
 
 ## Eggman
-Eggman is an actual character object just like Sonic or Tails, and as so it has basic abilities like moving or jumping. However, Eggman is not playable so the code  for that ends up not used. See [[List of Character Motions]] for Eggman's event animations.
+Eggman is an actual character object just like Sonic or Tails, and as such it has basic abilities like moving or jumping. However, Eggman is not playable by default. See [[List of Character Motions]] for Eggman's event animations.
 
-There are 25 AnimData entries located at 0x38F3CE0, for 5 different animation.
+There are 25 entries located at 0x38F3CE0, for 5 different motions.
 
 |Anim ID|SONIC.EXE|Description|Speed|Transition Speed|Parameters|Next Anim ID|
 |-|-|-|-|-|-|-|
@@ -211,8 +217,8 @@ There are 25 AnimData entries located at 0x38F3CE0, for 5 different animation.
 |24||Empty animation data|0.00|0.00|0|0|
 
 ## Tails
-There are 135 entries at `0x3C49D90` for a total of 109 animations in CHRMODELS.DLL. In code you can use `TailsAnimData`.<br>
-Not in this list: ID 84, 89, 90, 98 and 99 in CHRMODELS are empty motions; ID 69 and 70 are unused; ID 100-109 are snowboard object animations.
+There are 135 entries at `0x3C49D90` for a total of 109 animations in the DLL.<br>
+Not in this list: motions 84, 89, 90, 98 and 99 in the DLL are empty motions; 69 and 70 are unused; 100-109 are snowboard object animations.
 
 |Anim ID|DLL ID|Description|Speed|Transition Speed|Parameters|Next Anim ID|
 |-|-|-|-|-|-|-|
@@ -354,8 +360,8 @@ Not in this list: ID 84, 89, 90, 98 and 99 in CHRMODELS are empty motions; ID 69
 |135|113|Whistle|1.00|1.00|Once (4)|0|
 
 ## Knuckles
-There are 115 animation entries at `0x3C532A0` for players, for 89 different animations in the DLL.<br>
-Slot 9 in CHRMODELS is an empty animation; several other animations are not in this list.
+There are 115 entries at `0x3C532A0`, for 89 different animations in the DLL.<br>
+Slot 9 in the dll is an empty animation; several other animations are not in this list.
 
 |Anim ID|DLL ID|Description|Speed|Transition Speed|Parameters|Next Anim ID|
 |-|-|-|-|-|-|-|
@@ -476,9 +482,9 @@ Slot 9 in CHRMODELS is an empty animation; several other animations are not in t
 |114|89|Whistle|1.00|1.00|Once (4)|0|
 
 ## Tikal
-Tikal is an actual character object just like Sonic or Tails, and as so it has basic abilities like moving or jumping. However, Tikal is not playable so the code for that ends up not used. See [[List of Character Motions]] for Tikal's event animations.
+Tikal is an actual character object just like Sonic or Tails, and as such it has basic abilities like moving or jumping. However, Tikal is not playable by default. See [[List of Character Motions]] for Tikal's event animations.
 
-There are 8 AnimData entries located at 0x38F38F8, for 4 different animation. SA Tools splits them under `NPCs\Tikal\Anims`.
+There are 8 entries located at 0x38F38F8, for 4 different motions in the DLL.
 
 |Anim ID|SONIC.EXE|Description|Speed|Transition Speed|Parameters|Next Anim ID|
 |-|-|-|-|-|-|-|
@@ -493,8 +499,7 @@ There are 8 AnimData entries located at 0x38F38F8, for 4 different animation. SA
 |8|0x900814|Death|0.90|1.00|Once (4)|0|
 
 ## Amy
-There are 102 animation entries at `0x3C54880`, for 80 different motions in CHRMODELS.<br>
-Several animations in CHRMODELS.DLL are not this list.
+There are 102 entries at `0x3C54880`, for 80 different motions in the DLL.<br>
 
 |Anim ID|DLL ID|Description|Speed|Transition|Type|NextAnim|
 |-|-|-|-|-|-|-|
@@ -602,7 +607,7 @@ Several animations in CHRMODELS.DLL are not this list.
 |101|49|Landing (after Hammer Jump, unused)|1.00|0.25|Once (4)|18|
 
 ## Gamma
-There are 91 animation entries at `0x3C53FA8` for Gamma, with 78 different animations in CHRMODELS.DLL.
+There are 91 animation entries at `0x3C53FA8` for Gamma, for 78 different motions in the DLL.
 
 |Anim ID|Motion ID|Description|Speed|Transition Speed|Parameters|Next Anim ID|
 |-|-|-|-|-|-|-|
@@ -700,10 +705,10 @@ There are 91 animation entries at `0x3C53FA8` for Gamma, with 78 different anima
 
 ## Big
 
-There are 105 animation entries at `0x3C556A0` for Big (`BigAnimData` in code), with a total of 77 animations in CHRMODELS.DLL.<br>
-CHRMODELS.DLL entries 3, 26, 47, 49, 50, 51, 52, 53, 54, 71, 83, 84 and 85 are empty; 78, 79 and 80 are bumping stomach animations seemingly unused.
+There are 105 entries at `0x3C556A0` for Big, with a total of 77 motions in the DLL.<br>
+Motions 3, 26, 47, 49, 50, 51, 52, 53, 54, 71, 83, 84 and 85 are empty; 78, 79 and 80 are unused bumping stomach animations.
 
-Big has a lot of unused entries in-between some hold object animations, probably scrapped object animations like jump or spring since it uses the holding rock animations for that.
+Big has a lot of unused motion entries in-between some hold object animations, probably scrapped object motions like jump or spring since it uses the holding rock animations for that.
 
 |Anim ID|DLL ID|Description|Speed|Transition Speed|Parameters|Next Anim ID|
 |-|-|-|-|-|-|-|
