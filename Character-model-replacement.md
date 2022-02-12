@@ -13,18 +13,14 @@
 SADX models are located in `CHRMODELS.DLL` (or `CHRMODELS_orig.DLL` if you have the Mod Loader), use SA TOOLS to extract them:
 
 1. If you've never used SA TOOLS yet, extract it wherever you want.
-2. In the `tools` folder, open `ProjectManager`. If you've never opened it before, please fill in the path to your game folder.
-3. Either create or open a project. Creating a project will extract lots of things from the game, this might take a while.
-4. Click "Open Project Folder" in Project Manager.
-5. Navigate to `CHRMODELS`
+2. Run `SAToolsHub` and follow the guide to set up a SADX project.
+3. Navigate to `figure\character_to_replace\models` in the software, and order by type for conveniency
 
-Once you're in the CHRMODELS folder, you will see a bunch of folders.
-* Folders named `OBJECTS` contain the main character models
-* Folders named `MODELS` contain some additional character models.
-* Folders named `ACTIONS` contain character animations **(and sometimes unique models!)**
-* Folders named `MOTIONS` contain character face motions.
+Once you're in the correct folder, you will notice:
+* `.sa1mdl` files: these are models used by the character (main model, upgrade models, etc)
+* `.saanim` files: these are motion data
 
-In this tutorial, we will edit Sonic, so we will need the files from `___SONIC_OBJECTS` and `___SONIC_MODELS` (and `___SONIC_ACTIONS` for Super Sonic's jumpball).
+Since we're editing character models, we will need to edit most .sa1mdl files
 
 # Editing character models
 
@@ -32,23 +28,19 @@ I strongly recommend you edit models using Blender and the SA Addon. It allows y
 
 ## Main model
 
-The main model is always `000.sa1mdl` in the `OBJECTS` folder.
+Find the main model, it usually contains "kihonXX", for example sonic's main model is `s_kihon10_sonic.nja.sa1mdl`
 
-Note that the game often has copies of several models to be used for morphing and other stuff. For example, every character has a duplicate head which you will need to replace with the head from your main model, unmodified. Click [here](http://info.sonicretro.org/SCHG:Sonic_Adventure_DX:_PC/CHRMODELS.DLL) for a list of what all the models are for.
+Note that the game often has copies of several models to be used for morphing and other stuff. For example, every character has a duplicate head (`sonic_z`, `tails_head_z`...) which you will need to replace with the head from your main model, unmodified. Click [here](http://info.sonicretro.org/SCHG:Sonic_Adventure_DX:_PC/CHRMODELS.DLL) for a list of what all the models are for.
 
 Please follow the [addon guide](https://github.com/Justin113D/BlenderSASupport/wiki/Ripping-models#importing-a-model-or-stage) to import the model, its textures, and eventually animations.
 
-Note that if you change any texture, you will have to edit the PVM to reflect the changes, and put it in the system folder of your mod. Once the model is done, save back as `000.sa1mdl`.
+You can now edit the main model, the morph target models and all additional models to your liking.
 
-## Upgrade / additional models
+To change textures, navigate into `SADXPC Game Files` in the Tools Hub, and copy the texture pack you want (`SONIC.PVM` for example.) into your project's `system` folder. You can then modify textures and use them in SAMDL. Note that if you're using HD textures, you should save your texture pack as PVMX.
 
-Editing the main model is not enough, characters have several additional models. To know what model corresponds to what, please check [this guide on sonic retro](http://info.sonicretro.org/SCHG:Sonic_Adventure_DX:_PC/CHRMODELS.DLL).
+## Sonic's Light Dash Aura
 
-Note that some models can be in the `ACTIONS` folder like Super Sonic's jumpball (`142.sa1mdl`).
-
-### Sonic's Light Dash Aura
-
-The colour of the Light Dash Aura model (54th object) is overridden in code.
+The colour of the Light Dash Aura model is overridden in code.
 
 If you want to edit it you need to hook the function that sets the material colour override like so:
 
@@ -69,7 +61,7 @@ Once you've edited all the models/textures you needed to change it is time to tr
 
 ## Disabling welds
 
-To test out your mod we need to disable welds (only if you've a welded models: generally hand, arm, leg or shoe.)
+To test out your mod we need to disable welds (only if you changed a welded part: hand, arm, leg or shoe.)
 
 1. Create a `Codes.lst` file in your mod folder
 2. open `mod.ini` and add `Codes=Codes.lst`
@@ -95,10 +87,9 @@ write8 7CB560 0xC3
 
 ## Building the mod
 
-1. In Project Manager, click `Manual Build`
-2. Select the `chrmodels_orig` tab
-3. Be sure all the models you've edited are marked as edited
-4. If everything is alright you can either click `export INI` **OR** close the manual build and click `Auto Build` to automatically create the mod in your game folder.
+1. In Tools Hub, click the build button
+2. Select "characters" then "manual" and hit export.
+3. Copy the resulting files into your mod's folder.
 
 Now you can run the game and see the unwelded model in game.
 
