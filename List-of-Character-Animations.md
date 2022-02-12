@@ -34,13 +34,13 @@ The motions 73 to 86 and 110, 111 and 112 in CHRMODELS are the snowboard object 
 |6|120|Bored Comment 2 -> Standing|0.25|0.25|Reverse (6)|0|
 |7|96|Standing on upward slope|1.00|0.25|Loop (3)|7|
 |8|97|Standing on downward slope|1.00|0.25|Loop (3)|8|
-|9|3|Walk 1|3.40|0.25|Use input (10)|9|
-|10|4|Walk 2|1.40|0.25|Use input (10)|10|
-|11|5|Walk 3|0.80|0.25|Use input (10)|11|
-|12|6|Run 1|0.50|0.25|Use input (10)|12|
-|13|18|Run 2|0.50|0.50|Use input, slow (9)|13|
-|14|14|Jump (in air)/Spindash (on ground)|0.20|0.25|Use input (10)|14|
-|15|14|Roll|0.70|0.25|Use input, slow (9)|15|
+|9|3|Walk 1|3.40|0.25|Custom delta (10)|9|
+|10|4|Walk 2|1.40|0.25|Custom delta (10)|10|
+|11|5|Walk 3|0.80|0.25|Custom delta (10)|11|
+|12|6|Run 1|0.50|0.25|Custom delta (10)|12|
+|13|18|Run 2|0.50|0.50|Input delta (9)|13|
+|14|14|Jump (in air)/Spindash (on ground)|0.20|0.25|Custom delta (10)|14|
+|15|14|Roll|0.70|0.25|Input delta (9)|15|
 |16|8|Spring flight|1.00|0.25|Loop (3)|16|
 |17|9|Spring flight -> Falling|1.00|0.12|Once (4)|18|
 |18|10|Falling|1.00|0.25|Loop (3)|18|
@@ -96,7 +96,7 @@ The motions 73 to 86 and 110, 111 and 112 in CHRMODELS are the snowboard object 
 |68|52|Hold onto monkey bars (right arm forward)|0.25|0.25|Loop (3)|68|
 |69|93|Climbing ladder|1.00|1.00|Manual (12)|69|
 |70|94|Shot from cannon|0.50|1.00|Loop (3)|70|
-|71|95|Slipping on ice|2.00|0.50|Use input, slow (9)|71|
+|71|95|Slipping on ice|2.00|0.50|Input delta (9)|71|
 |72|113|Jump panel flip|1.00|1.00|Once (4)|74|
 |73|114|Flight to next jump panel|2.00|1.00|Once -> stop (5)|73|
 |74|123|Standing on jump panel|1.00|0.25|Loop (3)|74|
@@ -108,7 +108,7 @@ The motions 73 to 86 and 110, 111 and 112 in CHRMODELS are the snowboard object 
 |80|98|Holding vertical rocket|1.00|0.12|Loop (3)|80|
 |81|103|Captured by Egg Keeper|1.00|0.12|Loop (3)|81|
 |82|116|Frozen by enemy (same as last frame of damage animation)|15.00|1.00|Once -> stop (5)|82|
-|83|14|Spin|0.20|1.00|Use input (10)|83|
+|83|14|Spin|0.20|1.00|Custom delta (10)|83|
 |84|115|Breathe bubble|0.25|1.00|Once (4)|18|
 |85|127|Drowning|0.50|1.00|Once -> stop (5)|85|
 |86|116|Begin death animation (midair, same as taking damage)|1.00|1.00|Once -> stop (5)|86|
@@ -150,7 +150,7 @@ The motions 73 to 86 and 110, 111 and 112 in CHRMODELS are the snowboard object 
 |122|108|Spin jump trick -> Falling on Board|1.00|0.25|Once (4)|112|
 |123|72|Ramp jump (grabbing board on the left)|1.50|0.25|Once (4)|112|
 |124|63|Crouch on board|1.50|0.25|Loop (3)|124|
-|125|14|Spin (Pinball tables)|0.20|0.25|Use input (10)|125|
+|125|14|Spin (Pinball tables)|0.20|0.25|Custom delta (10)|125|
 |126|135|Shower 1|0.25|0.25|Once (4)|127|
 |127|136|Shower 2|0.25|0.25|Loop (3)|127|
 |128|137|Shower 3|0.25|0.25|Once (4)|0|
@@ -175,7 +175,7 @@ The motions 73 to 86 and 110, 111 and 112 in CHRMODELS are the snowboard object 
 |142|138|141|Landing (unused)|1.00|1.00|Once (4)|134|
 |143|139|143|Victory|1.00|0.50|Once -> stop (5)|143|
 |144|140|144|Victory->Standing|1.00|0.50|Once (4)|134|
-|145|141|142|Jumping|0.20|0.25|Use input (10)|145|
+|145|141|142|Jumping|0.20|0.25|Custom delta (10)|145|
 
 ## Eggman
 Eggman is an actual character object just like Sonic or Tails, and as so it has basic abilities like moving or jumping. However, Eggman is not playable so the code  for that ends up not used. See [[List of Character Motions]] for Eggman's event animations.
@@ -193,7 +193,7 @@ There are 25 AnimData entries located at 0x38F3CE0, for 5 different animation.
 |6|0x8A3564|Run|1.00|1.00|Loop (3)|6|
 |7|0x8A3564|Run|1.00|1.00|Loop (3)|7|
 |8|0x8A3564|Run|1.00|1.00|Loop (3)|8|
-|9|0x89E254|Standing (placeholder)|1.00|1.00|Use input (10)|9|
+|9|0x89E254|Standing (placeholder)|1.00|1.00|Custom delta (10)|9|
 |10|0x89E254|Standing (placeholder)|1.00|1.00|Loop (3)|10|
 |11|0x89E254|Standing (placeholder)|1.00|1.00|Loop (3)|11|
 |12|0x89E254|Standing (placeholder)|1.00|1.00|Once (4)|13|
@@ -225,13 +225,13 @@ Not in this list: ID 84, 89, 90, 98 and 99 in CHRMODELS are empty motions; ID 69
 |6|96|Look Around (stop)|0.25|0.25|Reverse (6)|0|
 |7|82|Standing uphill|1.00|0.25|Loop (3)|7|
 |8|83|Standing downhill|1.00|0.25|Loop (3)|8|
-|9|80|Walk 1|3.40|0.25|Use input, slow (9)|9|
-|10|47|Walk 2|1.40|0.25|Use input, slow (9)|10|
-|11|47|Walk 3 (tail effect)|1.00|0.25|Use input, slow (9)|11|
-|12|48|Run 1|1.00|0.25|Use input, slow (9)|12|
-|13|48|Run 2|1.00|0.25|Use input, slow (9)|13|
-|14|64|Jump/Spin (spin is unused)|0.40|0.25|Use input (10)|14|
-|15|64|Roll|0.70|0.25|Use input, slow (9)|15|
+|9|80|Walk 1|3.40|0.25|Input delta (9)|9|
+|10|47|Walk 2|1.40|0.25|Input delta (9)|10|
+|11|47|Walk 3 (tail effect)|1.00|0.25|Input delta (9)|11|
+|12|48|Run 1|1.00|0.25|Input delta (9)|12|
+|13|48|Run 2|1.00|0.25|Input delta (9)|13|
+|14|64|Jump/Spin (spin is unused)|0.40|0.25|Custom delta (10)|14|
+|15|64|Roll|0.70|0.25|Input delta (9)|15|
 |16|65|Spinball|1.00|0.50|Loop (3)|16|
 |17|11|Spring flight|1.00|0.25|Loop (3)|17|
 |18|12|Spring flight -> fall|1.00|0.12|Once (4)|19|
@@ -344,7 +344,7 @@ Not in this list: ID 84, 89, 90, 98 and 99 in CHRMODELS are empty motions; ID 69
 |125|59|Board trick 3, 3rd time|1.50|0.25|Once (4)|117|
 |126|60|Board crouch|1.50|0.25|Once (4)|117|
 |127|52|Board (?)|1.50|0.25|Loop (3)|127|
-|128|64|Spin for something else (?)|0.20|0.25|Use input (10)|128|
+|128|64|Spin for something else (?)|0.20|0.25|Custom delta (10)|128|
 |129|79|Stand (?)|0.25|0.25|Once (4)|130|
 |130|79|Stand (?)|0.25|0.25|Loop (3)|130|
 |131|79|Stand (?)|0.25|0.25|Once (4)|0|
@@ -368,13 +368,13 @@ Slot 9 in CHRMODELS is an empty animation; several other animations are not in t
 |6|78|Idle/bored comment (end), start one but reversed|0.25|0.25|Reverse (6)|0|
 |7|58|Standing uphill|1.00|0.25|Loop (3)|7|
 |8|59|Standing downhill|1.00|0.25|Loop (3)|8|
-|9|83|Walking|3.40|0.25|Use input, slow (9)|9|
-|10|56|Jog|1.40|0.25|Use input, slow (9)|10|
-|11|56|Fast jog|1.00|0.25|Use input, slow (9)|11|
-|12|57|Run|1.00|0.25|Use input, slow (9)|12|
-|13|57|Run faster|1.00|0.25|Use input, slow (9)|13|
-|14|61|Jumping|0.20|0.25|Use input (10)|14|
-|15|61|Rolling (same anim as 14)|0.70|0.25|Use input, slow (9)|15|
+|9|83|Walking|3.40|0.25|Input delta (9)|9|
+|10|56|Jog|1.40|0.25|Input delta (9)|10|
+|11|56|Fast jog|1.00|0.25|Input delta (9)|11|
+|12|57|Run|1.00|0.25|Input delta (9)|12|
+|13|57|Run faster|1.00|0.25|Input delta (9)|13|
+|14|61|Jumping|0.20|0.25|Custom delta (10)|14|
+|15|61|Rolling (same anim as 14)|0.70|0.25|Input delta (9)|15|
 |16|62|Duplicate roll/jump anim|1.00|0.50|Loop (3)|16|
 |17|4|Spring flight|1.00|0.25|Loop (3)|17|
 |18|5|Spring flight -> fall transition|1.00|0.12|Once (4)|19|
@@ -405,9 +405,9 @@ Slot 9 in CHRMODELS is an empty animation; several other animations are not in t
 |43|2|Emerging from digging|1.00|0.25|Loop (3)|43|
 |44|3|Jump from digging|1.00|0.12|Once (4)|19|
 |45|0|Failed digging (begin digging looped once)|0.70|0.25|Manual (12)|0|
-|46|35|Climbing up/down|1.60|0.25|Use input, slow (9)|46|
-|47|42|Climb left|1.60|0.25|Use input (10)|47|
-|48|52|Climb right|1.60|0.25|Use input (10)|48|
+|46|35|Climbing up/down|1.60|0.25|Input delta (9)|46|
+|47|42|Climb left|1.60|0.25|Custom delta (10)|47|
+|48|52|Climb right|1.60|0.25|Custom delta (10)|48|
 |49|39|Climb (stationary)|1.00|0.25|Loop (3)|49|
 |50|37|Reached top while climbing|1.00|0.12|Once (4)|0|
 |51|15|Gliding|1.00|0.25|Loop (3)|51|
@@ -483,8 +483,8 @@ There are 8 AnimData entries located at 0x38F38F8, for 4 different animation. SA
 |Anim ID|SONIC.EXE|Description|Speed|Transition Speed|Parameters|Next Anim ID|
 |-|-|-|-|-|-|-|
 |0|0x8F83F4|Standing|1.00|0.0625|Loop (3)|0|
-|1|0x8FC8DC|Walk|3.40|0.25|Use input (10)|1|
-|2|0x8FC8DC|Walk|1.40|0.25|Use input (10)|2|
+|1|0x8FC8DC|Walk|3.40|0.25|Custom delta (10)|1|
+|2|0x8FC8DC|Walk|1.40|0.25|Custom delta (10)|2|
 |3|0x8FC8DC|Walk|1.00|0.25|Loop (3)|3|
 |4|0x8FC8DC|Walk|1.00|0.12|Once (4)|5|
 |5|0x8FC8DC|Walk|1.00|0.25|Loop (3)|5|
@@ -507,13 +507,13 @@ Several animations in CHRMODELS.DLL are not this list.
 |6|67|Bored comment (stop)|0.25|0.25|Reverse (6)|0|
 |7|53|Stand uphill|1.00|0.25|Loop (3)|7|
 |8|54|Stand downhill|1.00|0.25|Loop (3)|8|
-|9|70|Walk|3.40|0.25|Use input, slow (9)|9|
-|10|44|Jog 1|1.40|0.25|Use input, slow (9)|10|
-|11|45|Jog 2|1.00|0.25|Use input, slow (9)|11|
-|12|46|Run|1.00|0.25|Use input, slow (9)|12|
-|13|46|Run|1.00|0.25|Use input, slow (9)|13|
-|14|4|Jump|0.20|0.25|Use input (10)|14|
-|15|69|Stand (?)|0.70|0.25|Use input, slow (9)|15|
+|9|70|Walk|3.40|0.25|Input delta (9)|9|
+|10|44|Jog 1|1.40|0.25|Input delta (9)|10|
+|11|45|Jog 2|1.00|0.25|Input delta (9)|11|
+|12|46|Run|1.00|0.25|Input delta (9)|12|
+|13|46|Run|1.00|0.25|Input delta (9)|13|
+|14|4|Jump|0.20|0.25|Custom delta (10)|14|
+|15|69|Stand (?)|0.70|0.25|Input delta (9)|15|
 |16|4|Spring flight (same as jump)|1.00|0.25|Loop (3)|16|
 |17|5|Spring flight -> fall|1.00|0.12|Once (4)|18|
 |18|6|Fall|1.00|0.25|Loop (3)|18|
@@ -534,7 +534,7 @@ Several animations in CHRMODELS.DLL are not this list.
 |33|26|Hold reel|1.00|0.25|Once (4)|34|
 |34|27|Turn reel|1.00|0.25|Manual (12)|34|
 |35|72|Start balancing|1.00|0.25|Once (4)|36|
-|36|73|Balancing|0.80|0.25|Use input (10)|36|
+|36|73|Balancing|0.80|0.25|Custom delta (10)|36|
 |37|7|Drowning|0.50|1.00|Once -> stop (5)|37|
 |38|8|Take barrel|1.00|1.00|Once (4)|39|
 |39|9|Put barrel (on)|1.00|1.00|Once (4)|0|
@@ -587,10 +587,10 @@ Several animations in CHRMODELS.DLL are not this list.
 |86|1|Hammer Attack|1.00|0.25|Once (4)|88|
 |87|2|Hammer Attack (stop)|1.00|0.25|Once (4)|0|
 |88|3|Hammer Spin Still|1.00|0.25|Once (4)|89|
-|89|40|Hammer Spin Turn|1.00|0.25|Use input (10)|89|
-|90|41|Hammer Spin Attack|1.00|0.25|Use input (10)|90|
+|89|40|Hammer Spin Turn|1.00|0.25|Custom delta (10)|89|
+|90|41|Hammer Spin Attack|1.00|0.25|Custom delta (10)|90|
 |91|42|Hammer Spin Dizziness|0.50|0.25|Loop (3)|91|
-|92|43|Walk with dizziness|3.00|0.25|Use input, slow (9)|92|
+|92|43|Walk with dizziness|3.00|0.25|Input delta (9)|92|
 |93|47|Hammer somersault start|1.00|0.25|Once (4)|94|
 |94|48|Hammer somersault attack|1.00|0.25|Once (4)|95|
 |95|50|Hammer somersault trick 1|1.00|0.25|Once (4)|96|
@@ -607,11 +607,11 @@ There are 91 animation entries at `0x3C53FA8` for Gamma, with 78 different anima
 |Anim ID|Motion ID|Description|Speed|Transition Speed|Parameters|Next Anim ID|
 |-|-|-|-|-|-|-|
 |0|0|Stand|0.30|0.0625|Loop (3)|0|
-|1|3|Walk 1|0.30|0.25|Use input, slow (9)|1|
-|2|4|Walk 2|0.30|0.25|Use input, slow (9)|2|
+|1|3|Walk 1|0.30|0.25|Input delta (9)|1|
+|2|4|Walk 2|0.30|0.25|Input delta (9)|2|
 |3|5|Stand -> wheel|0.30|0.25|Once (4)|5|
-|4|6|Wheel mode|0.30|0.25|Use input, slow (9)|4|
-|5|6|Wheel mode|0.30|0.12|Use input, slow (9)|5|
+|4|6|Wheel mode|0.30|0.25|Input delta (9)|4|
+|5|6|Wheel mode|0.30|0.12|Input delta (9)|5|
 |6|14|Jumping|0.30|0.25|Loop (3)|6|
 |7|15|Jump -> fall|0.30|0.12|Once (4)|8|
 |8|16|Fall|0.30|0.25|Loop (3)|8|
@@ -659,9 +659,9 @@ There are 91 animation entries at `0x3C53FA8` for Gamma, with 78 different anima
 |50|35|Hold -> Water hover hold|1.50|0.25|Once (4)|52|
 |51|36|Wheel hold -> Water hover hold|1.00|0.25|Once (4)|52|
 |52|37|Water hover hold|1.00|0.25|Loop (3)|52|
-|53|40|Walk with object 1|0.50|0.25|Use input, slow (9)|53|
+|53|40|Walk with object 1|0.50|0.25|Input delta (9)|53|
 |54|41|Wheel hold transition (start)|0.80|0.25|Once (4)|55|
-|55|42|Wheel drive with object|0.50|0.25|Use input, slow (9)|55|
+|55|42|Wheel drive with object|0.50|0.25|Input delta (9)|55|
 |56|0|Stand (?)|1.00|0.0625|Reverse (6)|10|
 |57|41|Wheel hold transition (end)|1.00|1.00|Reverse (6)|25|
 |58|22|Water hover -> Wheel mode|1.50|0.25|Reverse (6)|5|
@@ -714,11 +714,11 @@ Big has a lot of unused entries in-between some hold object animations, probably
 |4|81|Stand uphill|0.20|0.0625|Loop (3)|4|
 |5|82|Stand downhill|0.20|0.0625|Loop (3)|5|
 |6|14|Landing (unused)|1.00|1.00|Once (4)|0|
-|7|24|Walk 1|2.00|0.25|Use input, slow (9)|7|
-|8|16|Walk 2|1.40|0.25|Use input, slow (9)|8|
-|9|16|Walk 2 again|0.80|0.25|Use input, slow (9)|9|
-|10|16|Walk 2 again|0.50|0.25|Use input, slow (9)|10|
-|11|16|Walk 2 again|0.50|0.50|Use input, slow (9)|11|
+|7|24|Walk 1|2.00|0.25|Input delta (9)|7|
+|8|16|Walk 2|1.40|0.25|Input delta (9)|8|
+|9|16|Walk 2 again|0.80|0.25|Input delta (9)|9|
+|10|16|Walk 2 again|0.50|0.25|Input delta (9)|10|
+|11|16|Walk 2 again|0.50|0.50|Input delta (9)|11|
 |12|1|Spring flight|1.00|0.25|Loop (3)|12|
 |13|2|Spring fall|1.00|0.12|Once (4)|14|
 |14|13|Fall|1.00|0.25|Loop (3)|14|
@@ -734,11 +734,11 @@ Big has a lot of unused entries in-between some hold object animations, probably
 |24|24|Walk 1 again (unused?)|0.90|1.00|Once (4)|0|
 |25|24|Walk 1 again (unused?)|1.00|0.0625|Loop (3)|25|
 |26|12|Grab rock|0.25|0.12|Once (4)|30|
-|27|9|Walking with rock|0.60|0.12|Use input, slow (9)|27|
+|27|9|Walking with rock|0.60|0.12|Input delta (9)|27|
 |28|10|Holding rock (start)|1.00|0.50|Once (4)|30|
 |29|10|Holding rock (start)|1.00|0.50|Once (4)|30|
 |30|10|Holding rock (loop)|0.25|0.0625|Loop (3)|30|
-|31|11|Walking with rock 2|1.00|0.12|Use input, slow (9)|31|
+|31|11|Walking with rock 2|1.00|0.12|Input delta (9)|31|
 |32|10|Holding rock again|1.00|0.50|Loop (3)|32|
 |33|18|Pull|0.30|0.12|Loop (3)|33|
 |34|17|Shake tree|0.50|0.12|Loop (3)|34|
@@ -782,8 +782,8 @@ Big has a lot of unused entries in-between some hold object animations, probably
 |72|42|Fishing on water, go left|0.50|0.12|Once (4)|68|
 |73|43|Fishing on water, go right|0.50|0.12|Once (4)|68|
 |74|44|Hold object|0.30|0.0625|Loop (3)|74|
-|75|45|Walk with object|1.00|0.12|Use input, slow (9)|75|
-|76|46|Walk with object 2|0.60|0.12|Use input, slow (9)|76|
+|75|45|Walk with object|1.00|0.12|Input delta (9)|75|
+|76|46|Walk with object 2|0.60|0.12|Input delta (9)|76|
 |77|None|Unused|1.00|1.00|Loop (3)|0|
 |78|48|Pick up object|0.25|0.12|Once (4)|74|
 |79|None|Unused|1.00|1.00|Loop (3)|0|
