@@ -814,20 +814,19 @@ Big has a lot of unused entries in-between some hold object animations, probably
 |104|89|Whistle|1.00|1.00|Once (4)|0|
 
 ## Properties
-Here is the list of animation properties with more details than in the tables above. <br>Exceeding 12 will crash the game when the animation is called.
+The `property` field defines the way the animation should play.<br>It starts at 3 because the animation system modes (0, 1, 2 and 13+) are shared.
 
 | ID | Description |
 |-|-|
-|0|Always the first frame|
-|1|Always the first frame|
-|2|Skip animation, puts the player in its default pose|
-|3|Loop animation|
-|4|Play once, smooth transition|
-|5|Play once, then stop at last frame|
-|6|Play reverse from last frame|
-|7|Play reverse from last frame then stop at first frame|
-|8|Play once, hard transition|
-|9|Directional input (slow)|
-|10|Directional input (normal)|
-|11|Directional input (fast)|
-|12|Manually controlled in code (first frame otherwise)|
+|0-2|Reserved (init system)|
+|3|Loop, no transition|
+|4|Play, transition|
+|5|Play, no transition|
+|6|Reverse, transition|
+|7|Reverse, no transition|
+|8|Play, instant transition|
+|9|Loop, speed property multiplied by player's speed (pwp->spd.x)|
+|10|Loop, speed property multiplied by custom speed (pwp->work.f)|
+|11|Loop at custom speed (pwp->work.f)|
+|12|Manual control in code|
+|13+|Reserved (free system)|
