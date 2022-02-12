@@ -1,8 +1,8 @@
 This is the list of motion data for all characters. Once you've found your motion, you can convert it with _AnimJSONConverter_ and use the [Blender add-on](https://github.com/Justin113D/BlenderSASupport/wiki/Ripping-models#importing-animations-for-models) to edit it. See the [[Animation Editing]] tutorial for more information.
 
 **Notes:**
-* Almost all motions that the player can trigger in GamePlay are stored in `CHRMODELS.DLL`, split by [SA TOOLS](https://github.com/sonicretro/sa_tools) under `YourProject\CHRMODELS`
-* Event animations and bumper car animations are stored in `sonic.exe`, which are also split by the [new split](https://github.com/kellsnc/sadx-modding-guide/wiki/Finding-models#finding-models-in-sonicexe---new-split).
+* Gameplay motions are split by [SA TOOLS](https://github.com/sonicretro/sa_tools) under `project\figure\xxx\models`.
+* Event animations are under `project\event\model\xxx`
 * A motion (NJS_ACTION) contains the motion data (NJS_MOTION) and the object to display (NJS_OBJECT) which can sometimes be different than the main model (ball forms, froggy, etc.)
 
 **Table of content:**
@@ -18,7 +18,7 @@ This is the list of motion data for all characters. Once you've found your motio
 
 ### CHRMODELS
 
-Located in `YourProject\CHRMODELS\___SONIC_ACTIONS`; `SONIC_ACTIONS[ID]` in code.
+Located in `project\figure\sonic\models`, SONIC_ACTIONS[ID] in code.
 
 | ID | Description | Comment |
 |-|-|-|
@@ -45,7 +45,7 @@ Located in `YourProject\CHRMODELS\___SONIC_ACTIONS`; `SONIC_ACTIONS[ID]` in code
 
 ### CHRMODELS
 
-Located in `YourProject\CHRMODELS\___MILES_ACTIONS`; `MILES_ACTIONS[ID]` in code.
+Located in `project\figure\miles\models`; `MILES_ACTIONS[ID]` in code.
 
 | ID | Description | Comment |
 |-|-|-|
@@ -57,7 +57,7 @@ Located in `YourProject\CHRMODELS\___MILES_ACTIONS`; `MILES_ACTIONS[ID]` in code
 
 ### CHRMODELS
 
-Located in `YourProject\CHRMODELS\___KNUCKLES_ACTIONS`; `KNUCKLES_ACTIONS[ID]` in code.
+Located in `project\figure\knuckles\models`; `KNUCKLES_ACTIONS[ID]` in code.
 
 | ID | Description | Comment |
 |-|-|-|
@@ -76,7 +76,7 @@ Located in `YourProject\CHRMODELS\___KNUCKLES_ACTIONS`; `KNUCKLES_ACTIONS[ID]` i
 
 ### CHRMODELS
 
-Located in `YourProject\CHRMODELS\___AMY_ACTIONS`; `AMY_ACTIONS[ID]` in code.
+Located in `project\figure\amy\models`; `AMY_ACTIONS[ID]` in code.
 
 | ID | Description | Comment |
 |-|-|-|
@@ -92,11 +92,15 @@ Located in `YourProject\CHRMODELS\___AMY_ACTIONS`; `AMY_ACTIONS[ID]` in code.
 
 ## Gamma
 
+### CHRMODELS
+
+Located in `project\figure\e102\models`
+
 ## Big
 
 ### CHRMODELS
 
-Located in `YourProject\CHRMODELS\___BIG_ACTIONS`; `BIG_ACTIONS[ID]` in code. All animations use Big's main model.
+Located in `project\figure\big\models`; `BIG_ACTIONS[ID]` in code. All animations use Big's main model.
 
 | ID | Description | Comment |
 |-|-|-|
