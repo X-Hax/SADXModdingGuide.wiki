@@ -97,17 +97,20 @@ You should now improve your models, make sure everything is alright with or with
 
 # Welding the models together
 
-This is where you need a DLL mod. We are going to link together every part that should appear linked.
+This is where you need a DLL mod. We are going to link together every part that should appear linked. Make sure you followed the [[Create-a-DLL-Mod]] and that the dll is building fine.
 
-First of all, paste this anywhere in your code, outside of a function. Replace "Sonic" by the name of another character if you're not editing Sonic.
+Then add this line to the init function:
 
 ```
-void InitSonicWeldInfo_r();
-Trampoline InitSonicWeldInfo_t((int)InitSonicWeldInfo, (int)InitSonicWeldInfo + 0x5, InitShadowWeldInfo);
-void InitSonicWeldInfo_r() {
-	((decltype(InitSonicWeldInfo_r)*)InitSonicWeldInfo_t.Target())(); // call original function
+WriteJump(InitSonicWeldInfo, InitSonicWeldInfo_r);
+```
 
-	//...
+And this function:
+
+```
+void InitSonicWeldInfo_r()
+{
+	
 }
 ```
 
@@ -133,7 +136,7 @@ In this example:
 3. the vertex 4 of model A (first leg model) is connected to vertex 6 of modelB (second leg model).
 4. the vertex 5 of model A (first leg model) is connected to vertex 7 of modelB (second leg model).
 
-You can see the vertex indices of a model can be seen in SAMDL and in Blender if you enable the dev features.
+The vertex indices of models can be seen in SAMDL and in Blender [if you enable the feature](https://blender.stackexchange.com/a/3253).
 
 The left upper leg weld is weld number 4 so it gives, in code:
 
@@ -148,11 +151,11 @@ SonicWeldInfo[4].VertexBuffer = 0;
 SonicWeldInfo[4].VertIndexes = Sonic_UpperLegIndices_DC;
 ```
 
-This links model 12 and 13 ([see model list here](http://info.sonicretro.org/SCHG:Sonic_Adventure_DX:_PC/CHRMODELS.DLL)) together, using the vertices we set in onic_UpperLegIndices_DC.
+This links model 12 and 13 ([see model list here](http://info.sonicretro.org/SCHG:Sonic_Adventure_DX:_PC/CHRMODELS.DLL)) together, using the vertices we set in Sonic_UpperLegIndices_DC.
 
-You can see example applications of welds in [this guide](github.com/X-Hax/SADXModdingGuide/tree/master/Characters/Welds), [SA1Chars](https://github.com/ItsEasyActually/SA1_Chars/blob/master/SA1_Chars/SA1_Chars.cpp#L369), [ShadowSA1](https://github.com/kellsnc/ShadowSA1/blob/master/ShadowSA1/welds.cpp) or [Female Sonic](https://github.com/kawaiikaorichan/Female_Sonic/blob/master/Female_Sonic/Fem_Sonic.cpp#L62).
+You can see example applications of welds in [this guide](github.com/X-Hax/SADXModdingGuide/tree/master/Characters/Welds), [SA1Chars](https://github.com/ItsEasyActually/SA1_Chars/blob/master/SA1_Chars/SA1_Chars.cpp#L369), [ShadowSA1](https://github.com/kellsnc/ShadowSA1/blob/master/ShadowSA1/welds.cpp) or [Female Sonic](https://github.com/kawaiikaorichan/Female_Sonic/blob/master/Female_Sonic/Fem_Sonic.cpp#L113). Note that the last two examples use a trampoline to call the original weld init function so that Metal Sonic welds stay intact.
 
-If you fill a weld with zeros, it will be ignored, so you can weld your models one by one.
+If you fill a weld with zeros, it will be ignored, so you can weld models one by one.
 
 # Final notes
 
