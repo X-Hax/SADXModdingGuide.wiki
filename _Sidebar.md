@@ -23,6 +23,9 @@
 * **[[Model Replacement|Character-model-replacement]]**
 * **[[Face motions]]**
 
+**[[Chao Editing]]**
+* **[[Custom Chao Garden|Chao-Garden-replacement]]**
+
 ***
 
 **[[Useful Lists]]**
