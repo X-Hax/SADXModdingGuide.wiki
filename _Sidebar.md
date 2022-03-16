@@ -25,6 +25,7 @@
 
 **[[Chao Editing]]**
 * **[[Custom Chao Garden|Chao-Garden-replacement]]**
+* **[[Editing Chao|Chao-edit]]**
 
 ***
 
