@@ -116,7 +116,8 @@ You can change the Global Index to some larger number if needed. ([See understan
 
 ## Setting Textures to your map:
 
-First of all, before we make Blender load your textures, you will need to add the Texlist pointer from the level you are replacing so the game will be able to apply the textures to your stage properly. To do that, go to “Scene properties”   then look for “SA file info” -> “Landtable data” then click on the arrow to see the whole content. From here, you can edit the field “TexListPtr” to add the Texlist pointer that I just mentioned. Here are the addresses of the texlist pointer for each Garden. (Obviously you just need to add the one you are replacing.):
+First of all, before we make Blender load your textures, you will need to add the Texlist pointer from the level you are replacing so the game will be able to apply the textures to your stage properly. 
+To do that, go to “Scene properties” ![image](https://user-images.githubusercontent.com/50106301/158578389-52c1f482-9d90-49f7-bb4f-4e65fb3ff00c.png) then look for “SA file info” -> “Landtable data” then click on the arrow to see the whole content. From here, you can edit the field “TexListPtr” to add the Texlist pointer that I just mentioned. Here are the addresses of the texlist pointer for each Garden. (Obviously you just need to add the one you are replacing.):
 -	Station Square: 363687C
 -	Mystics Ruin Day and Evening: 100073FC
 -	Mystic Ruins Night: 1000724C
@@ -127,7 +128,9 @@ First of all, before we make Blender load your textures, you will need to add th
 > Example if you replace the Egg Carrier Garden
 
 Adding the textlist pointer is important because otherwise the geometry won’t show up in-game.
-We will now make Blender load the textures that you just exported; click on “Texture list”, then click on the arrow pointing at the bottom   -> “Import SA TexFile”. Browse your files and go to the folder that you exported earlier with Texture Editor (the one that has all the textures) select the txt file and here we go, you should see something like this:
+
+We will now make Blender load the textures that you just exported; click on “Texture list”, then click on the arrow pointing at the bottom 
+![image](https://user-images.githubusercontent.com/50106301/158578517-25a893ed-e513-465d-8863-703b4655a245.png) -> “Import SA TexFile”. Browse your files and go to the folder that you exported earlier with Texture Editor (the one that has all the textures) select the txt file and here we go, you should see something like this:
 
 ![image](https://user-images.githubusercontent.com/50106301/158490505-8330c492-5ab2-4dd8-b2e3-b980c3969c0b.png)
 
@@ -135,8 +138,7 @@ Notice the “Tex-file name” field, you need to put the name of your texture p
 
 ## Assigning new texture ID
 
-From now on, you can click on “Update Material” from this tab  
-![image](https://user-images.githubusercontent.com/50106301/158490530-a16a2d2c-fd8f-4b3d-b135-af5469f0ab74.png) so Blender will assign all the textures to their corresponding ID. The fun part like I said earlier is Blender doesn’t know which texture ID it should use yet, so it defaults all of them with the ID 0, therefore, all the meshes will use the ID 0 which is the first texture of your texture pack.
+From now on, you can click on “Update Material” from this tab ![image](https://user-images.githubusercontent.com/50106301/158490530-a16a2d2c-fd8f-4b3d-b135-af5469f0ab74.png) so Blender will assign all the textures to their corresponding ID. The fun part like I said earlier is Blender doesn’t know which texture ID it should use yet, so it defaults all of them with the ID 0, therefore, all the meshes will use the ID 0 which is the first texture of your texture pack.
 
 But then, how do we fix that?
 
@@ -158,9 +160,11 @@ Patience, the process can take between 5 seconds and 10 minutes depending on the
 
 # Part 2 Building your Mod
 
-Congratulation you have a map ready (also called LandTable by the game), but we aren’t done yet. At this point, I bet you would like to see your level in-game (well if you haven’t tried already). Let’s just do that.
+Congratulation you have a map ready (also called LandTable by the game which is the geometry), but we aren’t done yet. 
+At this point, I bet you would like to see your level in-game (well if you haven’t tried already). Let’s just do that.
 
-Open your project folder (the one you created with Tool hub at the beginning of this tutorial), look for the “chao” folder. From here, check for the garden you want to replace (ie: stg_garden0X_XX). In this tutorial, I’m replacing the Egg Carrier one, so I will go in “stg_garden01_ec”. You should see a file named “landtablegarden0X.c.sa1lvl” (if you picked the Mystic Ruins version there is an extra folder for all the time of the day variation.)
+Open your project folder (the one you created with Tool hub at the beginning of this tutorial), look for the “chao” folder. From here, check for the garden you want to replace (ie: stg_garden0X_XX). In this tutorial, I’m replacing the Egg Carrier one, so I will go in “stg_garden01_ec”.
+Once you are in the garden folder that you want to replace, you should see a file named “landtablegarden0X.c.sa1lvl”. (If you picked the Mystic Ruins version there is an extra folder for all the time of the day variation.)
 
 The main idea is to rename your LandTable by the same name of the garden you are replacing, then replace the file in your project folder.
  
