@@ -1,7 +1,7 @@
 # Editing Start Pos, Chao Pos, Tree Pos...
 
 If you are here, you are able to load your custom map in-game already and/or you want to improve/fix Chao stuff, good, let’s just do it.
-Note that editing object or anyhing related to Chao related will require coding since everything is hardcoded.
+Note that editing object or anything Chao related will require coding since everything is hardcoded.
 
 ## Taking information
 
