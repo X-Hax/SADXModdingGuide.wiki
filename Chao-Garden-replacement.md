@@ -106,13 +106,13 @@ Checking “Is Collision” will simply create a collision similar to how the me
 
 ## Making a Texture Pack:
 
-Great we have our collisions, now the next step is to make the textures of your map working for both the game, and Blender. This part is really important if you want to make your map working in-game so please read carefully. 
+Great we have our collisions, now the next step is to make the textures of our map working for both the game, and Blender. This part is really important if you want to make your map working in-game so please read carefully. 
 Let’s start. You need to make a new Texture Pack. Open Texture Editor from SA Tools, select File -> New -> PVMX. 
  
 ![image](https://user-images.githubusercontent.com/50106301/158490452-223db47c-afec-4c81-8573-927e6ec35cb8.png)
 
 Now, click on “Add...” and, as you guessed, you can now import all your textures.
-You can change the Global Index to some larger number if needed. (See Understanding Texture here.) Great, your texture pack is ready. Go to “File” -> “Export Texture Packs” and give it a name. This will create a folder will all the textures inside. Now you can also save your textures as a PVMX, this file will be used by the game to load the textures, so don’t lose it.
+You can change the Global Index to some larger number if needed. ([See understanding Textures here.](https://github.com/X-Hax/SADXModdingGuide/wiki/Texture-Pack-Replacement#texture-caching-and-global-indices)) Great, your texture pack is ready. Go to “File” -> “Export Texture Packs” and give it a name. This will create a folder will all the textures inside. Now you can also save your textures as a PVMX, this file will be used by the game to load the textures, so don’t lose it.
 
 ## Setting Textures to your map:
 
