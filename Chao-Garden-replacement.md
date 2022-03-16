@@ -33,7 +33,7 @@ If you really don’t want to involve coding at any point, you can technically m
 
 • Patience and perseverance
 
-For convenience, this tutorial will be split into two different parts: Making/Porting your map, building your mod. As for the coding part, it will be on a different tutorial.
+For convenience, this tutorial will be split into two different parts: Making/Porting your map, building your mod. As for the coding part, [it will be on a different tutorial.](https://github.com/X-Hax/SADXModdingGuide/wiki/Chao-edit)
  
 # Part 1 Making your new Map
 
