@@ -23,6 +23,9 @@
 * **[[Model Replacement|Character-model-replacement]]**
 * **[[Face motions]]**
 
+**[[Level Editing]]**
+* **[[Level Replacement|level-replacement]]**
+
 **[[Chao Editing]]**
 * **[[Custom Chao Garden|Chao-Garden-replacement]]**
 * **[[Editing Chao|Chao-edit]]**
