@@ -188,4 +188,4 @@ Don’t forget that pretty much any other mod that edits the same level than you
 
 ![image](https://user-images.githubusercontent.com/50106301/158490684-e6ce9e2b-43c2-4c31-b5dc-42099e11f97e.png)
  
-If you don’t want to code like I said earlier, you can stop here. However, if you plan to improve your mod (and you should) see you in the next tutorial.
+If you don’t want to code like I said earlier, you can stop here. However, if you plan to improve your mod (and you should) see you in [in the next tutorial.](https://github.com/X-Hax/SADXModdingGuide/wiki/Chao-edit)
