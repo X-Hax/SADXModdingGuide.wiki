@@ -133,6 +133,8 @@ We will now make Blender load the textures that you just exported; click on “T
 
 Notice the “Tex-file name” field, you need to put the name of your texture pack that you created with Texture Editor earlier. The name MUST matches your texture pack name, this is really important since this is where the game will take the information to know which PVM it needs to load, if the name doesn’t match, the textures won’t be loaded and the game will crash. Note that both actions that we just did can be done from SALVL too.
 
+## Assigning new texture ID
+
 From now on, you can click on “Update Material” from this tab  
 ![image](https://user-images.githubusercontent.com/50106301/158490530-a16a2d2c-fd8f-4b3d-b135-af5469f0ab74.png) so Blender will assign all the textures to their corresponding ID. The fun part like I said earlier is Blender doesn’t know which texture ID it should use yet, so it defaults all of them with the ID 0, therefore, all the meshes will use the ID 0 which is the first texture of your texture pack.
 
@@ -143,8 +145,6 @@ This is where the fun start and by fun, I mean that you will most likely underst
 Anyway, let’s do it. Select the first mesh of your map, then go to “Material Properties” ![image](https://user-images.githubusercontent.com/50106301/158490575-9edc6c65-c62f-4d72-b137-2938958ade0d.png) look for “SA Material Properties”, notice the “Texture ID”, that’s the part that we are interested for. You will now need to assign the correct ID. Blender should show you the name of the texture that it needs. For example, let’s say the name of the texture is “material0137”, then you can check in Texture Editor to see which ID matches this name. 
 
 ![image](https://user-images.githubusercontent.com/50106301/158490589-6d40a2a6-8a1c-4a47-a5de-563c32605db0.png)
- 
-## Assigning new texture ID
 
 If the mesh has multiple materials, you will have to set the id for all of them. Repeat the whole process for every mesh. During this task, you can check if your textures are assigned properly by simply clicking on “Update Materials” from this tab  .
 
