@@ -148,7 +148,7 @@ Anyway, let’s do it. Select the first mesh of your map, then go to “Material
 
 ![image](https://user-images.githubusercontent.com/50106301/158490589-6d40a2a6-8a1c-4a47-a5de-563c32605db0.png)
 
-If the mesh has multiple materials, you will have to set the id for all of them. Repeat the whole process for every mesh. During this task, you can check if your textures are assigned properly by simply clicking on “Update Materials” from this tab  .
+If the mesh has multiple materials, you will have to set the id for all of them. Repeat the whole process for every mesh. During this task, you can check if your textures are assigned properly by simply clicking on “Update Materials” from this tab ![image](https://user-images.githubusercontent.com/50106301/158490530-a16a2d2c-fd8f-4b3d-b135-af5469f0ab74.png).
 
 ## Exporting your Map:
 
