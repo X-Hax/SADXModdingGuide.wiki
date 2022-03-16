@@ -29,7 +29,6 @@
 **[[Chao Editing]]**
 * **[[Custom Chao Garden|Chao-Garden-replacement]]**
    * **[[Chao Objects Editing|Chao-Edit]]**
-* **[[Command Lines]]**
 
 ***
 
