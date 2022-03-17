@@ -183,7 +183,8 @@ You’re almost done, now you can go to your SADX mods folder (where the game is
  
 ![image](https://user-images.githubusercontent.com/50106301/158490662-f44b929f-9b22-4740-bdc6-896e69367302.png)
 
-Finally, you need to add your texture pack that you created earlier, go to the system folder of your mod, put your PVMX there (replace if it already exists.) then you’re done.
+Finally, you need to add your texture pack that you created earlier, from your mod folder, create a folder and name it "textures" then put your PVMX in it.
+
 You can now start the Mod Manager, check your mod and test it. If you want to save time with your tests, go to the Debug tab of the Mod Manager, check “Level:” select the level you replaced, then click on “Play” this will boot the game directly on the stage, if you crash instantly, then you know you did something wrong.
 
 ![image](https://user-images.githubusercontent.com/50106301/158490676-5ef8cee6-e85d-4db4-ae93-589f24e6390f.png)
