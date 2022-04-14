@@ -35,7 +35,7 @@ For older versions of Windows see [this list](https://support.microsoft.com/en-u
 
 2. Make sure music and voices are enabled in SADX Mod Manager. In the Sound tab, make sure Music Volume and Voice Volume are not 0, `Enable Music` is checked, and `Disable BASS` is unchecked. In the Codes tab, make sure `Disable Music` and `Disable Voices` are unchecked.
 
-3. Click the volume icon in Windows' system tray and check if the sound is going through the correct output device. If you have multiple output devices and don't know which one is correct, try switching between them. For most cases, it should be Speakers or Headphones, or the model of your monitor if it has built-in speakers. Don't select S/PDIF or Optical if you aren't using it.
+3. Click the volume icon in Windows' system tray and check if the sound is going through the correct output device. If you have multiple output devices and don't know which one is correct, try switching between them. For most cases, it should be Speakers or Headphones, or the model of your monitor if it has built-in speakers. Don't select S/PDIF or Optical if you aren't sure you're using it.
 
 ### Missing sound effects
 
