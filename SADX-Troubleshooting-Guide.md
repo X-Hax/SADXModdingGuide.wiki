@@ -1,20 +1,5 @@
 This guide is meant to help beginner players get SADX working with mods. It addresses some of the common problems and errors related to game and mod installation.
 
-- [Common errors](#common-errors)
-  * [SADX Mod Manager: "CHRMODELS.dll could not be found" with the Steam version](#sadx-mod-manager---chrmodelsdll-could-not-be-found--with-the-steam-version)
-  * [Game doesn't start (no error message)](#game-doesn-t-start--no-error-message-)
-  * ["Windows Media Player 9 is not installed" error](#-windows-media-player-9-is-not-installed--error)
-  * [Missing music and/or character voices](#missing-music-and-or-character-voices)
-  * [Missing sound effects](#missing-sound-effects)
-  * [The game skips videos](#the-game-skips-videos)
-  * ["DLL error - The specified module could not be found" error on loading a mod](#-dll-error---the-specified-module-could-not-be-found--error-on-loading-a-mod)
-- [Ingame issues](#ingame-issues)
-  * [Can't rebind keyboard keys](#can-t-rebind-keyboard-keys)
-  * [DualShock controller issues](#dualshock-controller-issues)
-  * [Controller isn't detected (no input at all)](#controller-isn-t-detected--no-input-at-all-)
-  * [Camera spins when Sonic isn't moving, button layout is wrong etc.](#camera-spins-when-sonic-isn-t-moving--button-layout-is-wrong-etc)
-- [Where to get help](#where-to-get-help)
-
 ## Common errors
 ### SADX Mod Manager: "CHRMODELS.dll could not be found" with the Steam version
 ![image](https://user-images.githubusercontent.com/23312549/163314956-6a72611d-2367-422c-93dd-597bd17596d4.png)
