@@ -7,13 +7,16 @@ This guide is meant to help beginner players get SADX working with mods. It addr
 The Mod Loader only works with the old version of SADX released in 2004. You cannot use mods with the Steam version of SADX. However, you can use the [SADX Mod Installer](https://sadxmodinstaller.unreliable.network) or [BetterSADX](https://steamcommunity.com/groups/BetterSADX) to turn the Steam version into the old 2004 version, which lets you use mods.
 
 ### Game doesn't start (no error message)
-In Windows Explorer, right click `sonic.exe` and select `Properties`. In the `Compatibility` tab, click `Change high DPI settings`. Tick `Override high DPI scaling behavior` at the bottom and select `Application` in the dropdown.
+1. In Windows Explorer, right click `sonic.exe` and select `Properties`. In the `Compatibility` tab, click `Change high DPI settings`. Tick `Override high DPI scaling behavior` at the bottom and select `Application` in the dropdown.
 
 ![image](https://user-images.githubusercontent.com/23312549/163316092-9ee96825-e85f-47e7-8411-1e8c0da35514.png)
 
 To avoid this issue in the future, use the [SADX Mod Installer](https://sadxmodinstaller.unreliable.network), which patches the game to not require this workaround.
 
-If the above fix doesn't help, see if you have the file `dsound.dll` in your SADX folder. This is a DirectSound wrapper used by the Sound Overhaul mod. Try renaming this file to something else.
+2. If the above fix doesn't help, see if you have the file `dsound.dll` in your SADX folder. This is a DirectSound wrapper used by the Sound Overhaul mod. Try renaming this file to something else.
+
+
+3. If you have multiple monitors, try changing the Screen in SADX Mod Manager's Display tab.
 
 ### "Windows Media Player 9 is not installed" error
 SADX relies on Windows Media Player components, which are missing in some versions of Windows. To install Windows Media features on Windows 10, do the following:
@@ -72,6 +75,27 @@ There are several things that can cause this error:
 
 - The DLL file was compiled in Debug mode. If you have all the runtimes installed, the mod DLL file exists and you are still getting the error, contact the mod developer.
 
+
+## Ingame issues
+
+### Can't rebind keyboard keys
+Keyboard binds from the Steam version won't work on the modded game because the modded game is based on an old version of SADX that doesn't support custom keybinds. However, you can rebind keys with the Input mod and a configuration tool that is included in the [SADX Mod Installer](https://sadxmodinstaller.unreliable.network). After using the installer, select `Configure Sonic Adventure DX` on Steam or run `AppLauncher.exe` in the SADX folder, and you will be able to change keys in the Controls tab.
+![image](https://user-images.githubusercontent.com/23312549/163325476-f8632229-e21e-4a0a-b6eb-a7d9bdcb97db.png)
+
+
+### DualShock controller issues
+Install [ds4windows](https://ds4-windows.com/) and use it in X360 emulation mode.
+
+
+### Controller isn't detected (no input at all)
+1. Make sure the Input Mod is enabled in SADX Mod Manager.
+2. Make sure your controller is detected and configured in SADX Launcher's Controls tab.
+If you don't have SADX Launcher, you can get it with the [SADX Mod Installer](https://sadxmodinstaller.unreliable.network) or download it manually [here](https://dcmods.unreliable.network/owncloud/data/PiKeyAr/files/Setup/data/AppLauncher.7z). Extract the archive into your SADX folder and run `AppLauncher.exe`.
+![image](https://user-images.githubusercontent.com/23312549/163326263-c4bc4e14-16e9-4066-bf1d-ef34450144a3.png)
+3. If you are using Steam Input, try disabling it.
+
+### Camera spins when Sonic isn't moving, button layout is wrong etc.
+Try the steps for the issue above.
 
 ## Where to get help
 
