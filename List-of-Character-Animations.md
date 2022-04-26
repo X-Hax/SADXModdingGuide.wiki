@@ -281,11 +281,11 @@ Not in this list: motions 84, 89, 90, 98 and 99 in the DLL are empty motions; 69
 |56|41|Loosing (start)|1.00|0.50|Once (4)|57|
 |57|42|Loosing (loop)|1.00|0.50|Loop (3)|57|
 |58|25|Pick up object|1.00|0.50|Once (4)|62|
-|59|26|Walk with object|1.00|0.50|Loop (3)|59|
-|60|27|Brake with object|1.00|0.50|Once (4)|62|
-|61|28|Brake turn with object|1.00|0.50|Once (4)|62|
+|59|26|Running with object|1.00|0.50|Loop (3)|59|
+|60|27|Braking with object|1.00|0.50|Once (4)|62|
+|61|28|Braking turn with object|1.00|0.50|Once (4)|62|
 |62|29|Hold object|0.00|0.50|Loop (3)|62|
-|63|30|Walk with object 2|1.00|0.50|Loop (3)|63|
+|63|30|Walking with object 2|1.00|0.50|Loop (3)|63|
 |64|11|Spring flight (?)|1.00|0.25|Loop (3)|17|
 |65|12|Flight -> fall (?)|1.00|0.50|Once (4)|19|
 |66|11|Spring flight (?)|1.00|0.25|Loop (3)|17|
