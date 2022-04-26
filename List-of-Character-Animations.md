@@ -302,9 +302,9 @@ Not in this list: motions 84, 89, 90, 98 and 99 in the DLL are empty motions; 69
 |77|88|Shake (stop)|0.50|0.50|Once (4)|62|
 |78|74|Grab|1.00|0.50|Once (4)|79|
 |79|75|Grab (stationary)|1.00|0.50|Loop (3)|79|
-|80|25|Take object (?)|1.00|0.50|Loop (3)|80|
-|81|25|Take object (?)|1.00|0.50|Once (4)|82|
-|82|25|Take object (?)|1.00|0.50|Loop (3)|82|
+|80|25|Jumping with object|1.00|0.50|Loop (3)|80|
+|81|25|Falling with object|1.00|0.50|Once (4)|82|
+|82|25|Falling with object 2|1.00|0.50|Loop (3)|82|
 |83|25|Take object|1.00|0.50|Once (4)|62|
 |84|72|Throw object far|1.00|0.50|Once (4)|0|
 |85|73|Throw object|1.00|0.50|Once (4)|0|
