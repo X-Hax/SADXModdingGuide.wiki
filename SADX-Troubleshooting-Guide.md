@@ -82,17 +82,13 @@ There are several things that can cause this error:
 Keyboard binds from the Steam version won't work on the modded game because the modded game is based on an old version of SADX that doesn't support custom keybinds. However, you can rebind keys with the Input mod and a configuration tool that is included in the [SADX Mod Installer](https://sadxmodinstaller.unreliable.network). After using the installer, select `Configure Sonic Adventure DX` on Steam or run `AppLauncher.exe` in the SADX folder, and you will be able to change keys in the Controls tab.
 ![image](https://user-images.githubusercontent.com/23312549/163325476-f8632229-e21e-4a0a-b6eb-a7d9bdcb97db.png)
 
-
-### DualShock controller issues
-Install [ds4windows](https://ds4-windows.com/) and use it in X360 emulation mode.
-
-
 ### Controller isn't detected (no input at all)
 1. Make sure the Input Mod is enabled in SADX Mod Manager.
 2. Make sure your controller is detected and configured in SADX Launcher's Controls tab.
 If you don't have SADX Launcher, you can get it with the [SADX Mod Installer](https://sadxmodinstaller.unreliable.network) or download it manually [here](https://dcmods.unreliable.network/owncloud/data/PiKeyAr/files/Setup/data/AppLauncher.7z). Extract the archive into your SADX folder and run `AppLauncher.exe`.
 ![image](https://user-images.githubusercontent.com/23312549/163326263-c4bc4e14-16e9-4066-bf1d-ef34450144a3.png)
 3. If you are using Steam Input, try disabling it.
+4. If you are using a Sony DualShock controller, install [ds4windows](https://ds4-windows.com/) and use it in X360 emulation mode.
 
 ### Camera spins when Sonic isn't moving, button layout is wrong etc.
 Try the steps for the issue above.
