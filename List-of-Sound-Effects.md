@@ -92,7 +92,7 @@ These sounds can be played at any point in the game. They are loaded into Bank 2
 
 The loaded "Enemy" soundbank depends on the level you're in. Most levels load `ENEMY_SET_BANK04`. Other possible banks are `SKY_DECK_BANK04`, `FINAL_EGG_BANK04`, `MOBILE3_BANK04` (Egg Viper) and `ICE_CAP_BANK04`. `MOBILE3_BANK04` is an exact copy of `SKY_DECK_BANK04` except a minor difference in one sound file size. The first 14 sounds are the same in all banks.
 
-| Filename  | ID  | ID (hex) | Internal Name  | FINAL_EGG_BANK04                     | ENEMY_SET_BANK4               | SKY_DECK_BANK04                       | ICE_CAP_BANK04                |
+| Filename  | ID  | ID (hex) | Internal Name  | FINAL_EGG                     | ENEMY_SET               | SKY_DECK                       | ICE_CAP                |
 |-----------|-----|----------|----------------|--------------------------------------|-------------------------------|---------------------------------------|-------------------------------|
 | B04_00_00 | 858 | 0x35A    | SE_UNI_FIRE    | Unidus background noise              | ←                             | ←                                     | ←                             |
 | B04_00_01 | 859 | 0x35B    | SE_SPI_HYUN    | Spinner flapping noise               | ←                             | ←                                     | ←                             |
