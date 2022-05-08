@@ -40,6 +40,7 @@
 * **[[List of Character Motions]]**
 * **[[List of CharSel Animations]]**
 * **[[List of Cutscenes]]**
+* **[[List of Sound Effects]]**
 * **[[List of Fish]]**
 
 ***
