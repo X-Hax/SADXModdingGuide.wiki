@@ -7,7 +7,7 @@ SADX PC stores sound effects in DAT soundbanks, which can be edited with SADXSnd
 - Bank 3 - Character sounds. This loads the `P_...` soundbank for the current character.
 - Bank 4 - Enemy sounds. This loads the `_BANK04` soundbank for the current level. Some levels share the same soundbank. A lot of levels use the "common" enemy soundbank `ENEMY_SET_BANK04`.
 - Bank 5 - Background noises. This loads the `_BANK05` soundbank for the current level. Some levels share the same soundbank.
-- Bank 6 - Character voice clips and cutscene sounds. This loads the `V_...` soundbank for the current character or the `E_...` soundbank for the current cutscene.
+- Bank 6 - Character voice clips and cutscene sounds. This loads the `V_...` soundbank for the current character and/or the `E_...` soundbank for the current cutscene.
 - Bank 7 - This slot was used for Chao jingles in the Dreamcast version but is unused in vanilla SADX.
 - Bank 8 - This slot was used for DLC sound and music data in the Dreamcast version but is unused in vanilla SADX.
 
