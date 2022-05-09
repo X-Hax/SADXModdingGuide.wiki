@@ -40,7 +40,7 @@ These sounds can be played at any point in the game. They are loaded into Bank 0
 | B00_00_19 | 19 | 0x13     | SE_LAND        | Landing (Unused)                      |
 | B00_00_20 | 20 | 0x14     | SE_THROW       | Throw (Unused)                        |
 | B00_00_21 | 21 | 0x15     | SE_ZOOMUP      | Menu Enlarge                          |
-| B00_00_22 | 22 | 0x16     | SE_ZOOMOUT     | Menu Shring                           |
+| B00_00_22 | 22 | 0x16     | SE_ZOOMOUT     | Menu Shrink                           |
 | B00_00_23 | 23 | 0x17     | SE_DAMAGE2     | Damaged with Barrier or without Rings |
 | B00_00_24 | 24 | 0x18     | SE_DUMMY24     | Animal escaping                       |
 | B00_00_25 | 25 | 0x19     | SE_BOMB        | Enemy destroyed                       |
