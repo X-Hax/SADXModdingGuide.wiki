@@ -109,10 +109,10 @@ The loaded "Enemy" soundbank depends on the level you're in. Most levels load `E
 | B04_00_12 | 870 | 0x366    | SE_SNA_FIRE    | Boa-Boa fire                         | ←                             | ←                                     | ←                             |
 | B04_00_13 | 871 | 0x367    | SE_SNA_WFIRE   | Boa-Boa fire (unused)                | ←                             | ←                                     | ←                             |
 | ?         | 872 | 0x368    | SE_ENE_DUMMY00 | Empty                                | Empty                         | Empty                                 | Empty                         |
-| B04_00_15 | 873 | 0x369    | SE_EK_SLEEP    | Egg Keeper idle                      | Ocean waves                   | Mechanism finishing movement (unused) | Snowman capsule explosion     |
+| B04_00_15 | 873 | 0x369    | SE_EK_SLEEP    | Egg Keeper idle                      | Ocean waves                   | Elevator (unused) | Snowman capsule explosion     |
 | ?         | 874 | 0x36A    | SE_EK_AWAKEN   | Egg Keeper alerted (missing in DX)   | Unknown (Unused)              | Landing/Takeoff (Unused)              | Snowman working               |
-| B04_00_17 | 875 | 0x36B    | SE_EK_CAPTURE  | Egg Keeper rushing towards character | Car engine sound (Unused)     | Damage (Unused)                       | Snowman blowing freezing wind |
-| B04_00_18 | 876 | 0x36C    | SE_EK_BEAM     | Egg Keeper capture beam              | Water stomping sound (Unused) | Explosion (Unused)                    | Snowman step                  |
+| B04_00_17 | 875 | 0x36B    | SE_EK_CAPTURE  | Egg Keeper rushing towards character | Car engine (Unused)     | Damage (Unused)                       | Snowman blowing freezing wind |
+| B04_00_18 | 876 | 0x36C    | SE_EK_BEAM     | Egg Keeper capture beam              | Water stomping (Unused) | Explosion (Unused)                    | Snowman step                  |
 | B04_00_19 | 877 | 0x36D    | SE_EK_DASH     | Egg Keeper dashing                   | Empty                         | Big explosion                         | Snowman noise                 |
 | B04_00_20 | 878 | 0x36E    | SE_EK_DOCKIN   | Egg Keeper docking? (unused)         | Empty                         | Empty                                 | Snowman noise (unused)        |
 | B04_00_21 | 879 | 0x36F    | SE_ENE_DUMMY01 | Empty                                | Empty                         | Empty                                 | Empty                         |
