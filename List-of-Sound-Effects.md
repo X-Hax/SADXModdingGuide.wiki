@@ -286,7 +286,7 @@ These sounds are loaded into Bank 6. Most of them are short phrases like "Wow!" 
 | B06_00_24 | 1246 | 0x4DE    | SE_MV_ITEMGET0 | Tails: Alright! (Sky Deck crane grab)         |
 | B06_00_25 | 1247 | 0x4DF    | SE_MV_ITEMGET1 | Tails: Cool! (unused)                         |
 | B06_00_26 | 1248 | 0x4E0    | SE_MV_LADDER   | Tails: Ladde climbing                         |
-| B06_00_27 | 1249 | 0x4E1    | SE_MV_DAMAGE   | Tails: Ouchi! (hit)                           |
+| B06_00_27 | 1249 | 0x4E1    | SE_MV_DAMAGE   | Tails: Ouch! (hit)                           |
 | B06_00_28 | 1250 | 0x4E2    | SE_MV_FDAMAGE  | Tails: Oof! (unused)                          |
 | B06_00_29 | 1251 | 0x4E3    | SE_MV_EDAMAGE  | Tails: Uuuuh! (unused)                        |
 | B06_00_30 | 1252 | 0x4E4    | SE_MV_JUMP1    | Tails: Yah! (unused)                          |
