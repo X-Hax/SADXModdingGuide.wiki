@@ -266,7 +266,7 @@ These sounds are loaded into Bank 6. Most of them are short phrases like "Wow!" 
 | B06_00_04 | 1226 | 0x4CA    | SE_SV_PUSH     | Sonic: Push                                   |
 | B06_00_05 | 1227 | 0x4CB    | SE_SV_CHARGED  | Sonic: Ready? (Light Speed Dash)              |
 | B06_00_06 | 1228 | 0x4CC    | SE_SV_LDASH    | Sonic: Go! (Light Speed Dash)                 |
-| B06_00_07 | 1229 | 0x4CD    | SE_SV_ITEMGET0 | Sonic: Yes! (Sky Deck cannon destroyed, crane grab)                          |
+| B06_00_07 | 1229 | 0x4CD    | SE_SV_ITEMGET0 | Sonic: Yes! (Sky Deck cannon destroyed, crane grab) |
 | B06_00_08 | 1230 | 0x4CE    | SE_SV_ITEMGET1 | Sonic: Here we go! (Unused)                   |
 | B06_00_09 | 1231 | 0x4CF    | SE_SV_LADDER   | Sonic: Ladder climbing                        |
 | B06_00_10 | 1232 | 0x4D0    | SE_SV_OH       | Sonic: Whoah! (Ice Cap avalanche)             |
@@ -283,7 +283,7 @@ These sounds are loaded into Bank 6. Most of them are short phrases like "Wow!" 
 | B06_00_21 | 1243 | 0x4DB    | SE_MV_ATTACK1  | Tails: Flying start                           |
 | B06_00_22 | 1244 | 0x4DC    | SE_MV_ATTACK2  | Tails: Flying (unused)                        |
 | B06_00_23 | 1245 | 0x4DD    | SE_MV_ATTACK3  | Tails: Flying (unused)                        |
-| B06_00_24 | 1246 | 0x4DE    | SE_MV_ITEMGET0 | Tails: Alright! (unused)                      |
+| B06_00_24 | 1246 | 0x4DE    | SE_MV_ITEMGET0 | Tails: Alright! (Sky Deck crane grab)         |
 | B06_00_25 | 1247 | 0x4DF    | SE_MV_ITEMGET1 | Tails: Cool! (unused)                         |
 | B06_00_26 | 1248 | 0x4E0    | SE_MV_LADDER   | Tails: Ladde climbing                         |
 | B06_00_27 | 1249 | 0x4E1    | SE_MV_DAMAGE   | Tails: Ouchi! (hit)                           |
