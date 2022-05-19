@@ -11,7 +11,7 @@ SADX PC stores sound effects in DAT soundbanks, which can be edited with SADXSnd
 - Bank 7 - This slot was used for Chao jingles in the Dreamcast version but is unused in vanilla SADX.
 - Bank 8 - This slot was used for DLC sound and music data in the Dreamcast version but is unused in vanilla SADX.
 
-Below you can find the contents of some DAT files.
+Below you can find the contents of some DAT files. Empty soundbank slots are crossed out.
 
 ## COMMON_BANK00
 These sounds can be played at any point in the game. They are loaded into Bank 0.
@@ -48,7 +48,7 @@ These sounds can be played at any point in the game. They are loaded into Bank 0
 | B00_00_27 | 27 | 0x1B     | SE_HITENEMY    | Enemy hit (unused)                    |
 | B00_00_28 | 28 | 0x1C     | SE_GETMINIMAL  | Collected Chao Animal                 |
 | B00_00_29 | 29 | 0x1D     | SE_P_JUMP2     | Error (Unused)                        |
-| B00_00_30 | 30 | 0x1E     | SE_P_BRAKE2    | Empty                                 |
+| ~~B00_00_30~~ | 30 | 0x1E     | SE_P_BRAKE2    | Empty slot, file missing            |
 | B00_00_31 | 31 | 0x1F     | SE_P_FT1       | Landing 1 (Unused)                    |
 | B00_00_32 | 32 | 0x20     | SE_P_FT2       | Landing 2 (Unused)                    |
 | B00_00_33 | 33 | 0x21     | SE_P_FT3       | Landing 3                             |
@@ -71,12 +71,12 @@ These sounds can be played at any point in the game. They are loaded into Bank 2
 | B02_00_05 | 743 | 0x2E7    | SE_C_GETEME    | 1-up                             |
 | B02_00_06 | 744 | 0x2E8    | SE_C_RBASE     | Rocket ready to launch           |
 | B02_00_07 | 745 | 0x2E9    | SE_C_RLAUNCH   | Rocket launching                 |
-| B02_00_08 | 746 | 0x2EA    | SE_C_RFLY      | Rocket flying (unused)           |
+| ~~B02_00_08~~ | 746 | 0x2EA    | SE_C_RFLY      | Rocket flying (unused)           |
 | B02_00_09 | 747 | 0x2EB    | SE_C_RBOMB     | Electric spark noise (unused?)   |
 | B02_00_10 | 748 | 0x2EC    | SE_C_BURN      | Unused                           |
 | B02_00_11 | 749 | 0x2ED    | SE_C_ESHOCK    | Unused                           |
 | B02_00_12 | 750 | 0x2EE    | SE_C_TSUBURE   | Unused                           |
-| ?         | 751 | 0x2EF    | SE_C_FALL      | Unused                           |
+| ~~B02_00_13~~ | 751 | 0x2EF    | SE_C_FALL      | Unused                           |
 | B02_00_14 | 752 | 0x2F0    | SE_C_DUMMY14   | Balloon? Unused                  |
 | B02_00_15 | 753 | 0x2F1    | SE_C_BUBBLE    | Bubble (unused)                  |
 | B02_00_16 | 754 | 0x2F2    | SE_C_BUBBLEEAT | Sonic gets bubble (unused)       |
@@ -86,7 +86,7 @@ These sounds can be played at any point in the game. They are loaded into Bank 2
 | B02_00_20 | 758 | 0x2F6    | SE_C_OUTWATER  | Jumping out of water (unused)    |
 | B02_00_21 | 759 | 0x2F7    | SE_C_WATERENV  | Underwater sound effect (unused) |
 | B02_00_22 | 760 | 0x2F8    | SE_C_TIKAL     | Tikal warp sound                 |
-
+| _B02_00_15 | ? | ?    | ?   | This file is in the DAT archive but the game can't play it                 |
 
 ## "Enemy" sounbanks
 
@@ -108,9 +108,9 @@ The loaded "Enemy" soundbank depends on the level you're in. Most levels load `E
 | B04_00_11 | 869 | 0x365    | SE_AME_MOVE    | Sweep noise (unused)                 | ←                             | ←                                     | ←                             |
 | B04_00_12 | 870 | 0x366    | SE_SNA_FIRE    | Boa-Boa fire                         | ←                             | ←                                     | ←                             |
 | B04_00_13 | 871 | 0x367    | SE_SNA_WFIRE   | Boa-Boa fire (unused)                | ←                             | ←                                     | ←                             |
-| ?         | 872 | 0x368    | SE_ENE_DUMMY00 | Empty                                | Empty                         | Empty                                 | Empty                         |
+| ~~B04_00_14~~ | 872 | 0x368    | SE_ENE_DUMMY00 | Empty                                | Empty                         | Empty                                 | Empty                         |
 | B04_00_15 | 873 | 0x369    | SE_EK_SLEEP    | Egg Keeper idle                      | Ocean waves                   | Elevator (unused) | Snowman capsule explosion     |
-| ?         | 874 | 0x36A    | SE_EK_AWAKEN   | Egg Keeper alerted (missing in DX)   | Unknown (Unused)              | Landing/Takeoff (Unused)              | Snowman working               |
+| B04_00_16 | 874 | 0x36A    | SE_EK_AWAKEN   | Egg Keeper alerted (empty slot in DX)   | Unknown (Unused)              | Landing/Takeoff (Unused)              | Snowman idle               |
 | B04_00_17 | 875 | 0x36B    | SE_EK_CAPTURE  | Egg Keeper rushing towards character | Car engine (Unused)     | Damage (Unused)                       | Snowman blowing freezing wind |
 | B04_00_18 | 876 | 0x36C    | SE_EK_BEAM     | Egg Keeper capture beam              | Water stomping (Unused) | Explosion (Unused)                    | Snowman step                  |
 | B04_00_19 | 877 | 0x36D    | SE_EK_DASH     | Egg Keeper dashing                   | Empty                         | Big explosion                         | Snowman noise                 |
