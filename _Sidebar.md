@@ -1,5 +1,7 @@
 **[[Introduction|Home]]**
 
+**[[Game troubleshooting guide|SADX-Troubleshooting-Guide]]**
+
 ***
 
 **[[Setting up a mod|Set-up-your-mod]]**
