@@ -19,7 +19,6 @@
 **[[Object Editing]]**
 * **[[Custom Objects]]**
 * **[[About Tasks and Workers|Introduction-to-Tasks-and-Workers]]**
-* **[[Finding Models]]**
 
 **[[Character Editing]]**
 * **[[Model Replacement|Character-model-replacement]]**
