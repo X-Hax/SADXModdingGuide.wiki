@@ -53,7 +53,8 @@ In order to read the ini file that the Mod Loader will yield, you can use the In
 
 1. Copy `IniFile.hpp`, `IniFile.cpp`, `Utils.h`, `TextConv.hpp` and `TextConv.cpp` in your project folder.
 2. Move the two cpp files next to your other source files in Visual Studio.
-3. Remove security warnings (or resolve them.)
+3. If you have `pch.h` instead of `stdafx.h`, rename the `stdafx.h` includes in IniFile.cpp and TextConv.cpp to `pch.h`.
+4. [Remove security warnings](https://docs.microsoft.com/en-us/cpp/error-messages/compiler-warnings/compiler-warning-level-3-c4996?view=msvc-170) (or resolve them.)
 
 **Git method:**
 
@@ -67,7 +68,9 @@ It should now build. Note that you can add [sadx-mod-loader](https://github.com/
 
 ### The code
 
-Include `IniFile.hpp`, then create an IniFile instance using the mod path provided by the init function, then use its get functions.
+Head over to the cpp file with the Init function and add `#include "IniFile.hpp"` below the pch/stdafx include.
+
+Then you can adapt the following code to your need in the Init function:
 
 ```
 const IniFile* config = new IniFile(std::string(path) + "\\config.ini");
