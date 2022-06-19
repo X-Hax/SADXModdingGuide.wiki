@@ -13,11 +13,13 @@ These sounds load into Slot 5. Several levels have a unique Slot 5 soundbank, so
 | CASINOPOLIS_BANK05    | Casinopolis                     |
 | FINAL_EGG_BANK05      | Final Egg                       |
 | HOT_SHELTER_BANK05    | Hot Shelter                     |
-| CHAOS0_BANK05         | Chaos 0                         |
+| CHAOS0_BANK05         | Chaos 0/2/4                     |
 | CHAOS6_BANK05         | Chaos 6                         |
 | CHAOS7A_BANK05        | Perfect Chaos                   |
 | MOBILE3_BANK05        | Egg Viper                       |
 | STATION_SQUARE_BANK05 | Station Square                  |
-| EGG_CARRIER_BANK05    | Egg Carrier Inside/Outside      |
+| EGG_CARRIER_BANK05    | Egg Carrier Inside/Outside, ZERO, E-101 |
 | MYSTIC_RUIN_BANK05    | Mystic Ruins, Mystic Ruins Past |
-| CHAOVOICE_BANK05      | Chao Race                       |
+| CHAOVOICE_BANK05      | Chao Gardens, Chao Race         |
+
+* Egg Hornet, Egg Walker, E-101R, Twinkle Circuit, Sky Chase and Sand Hill don't load Slot 5 soundbanks.
