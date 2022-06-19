@@ -12,7 +12,7 @@ There are eight soundbank slots:
 - Bank 7 - This slot was used for Chao jingles in the Dreamcast version but is unused in vanilla SADX.
 - Bank 8 - This slot was used for DLC sound and music data in the Dreamcast version but is unused in vanilla SADX.
 
-Below you can find the contents of some DAT files. Empty soundbank slots are crossed out.
+Below you can find the contents of some DAT files.
 
 ### COMMON_BANK00
 These sounds can be played at any point in the game. They are loaded into Bank 0.
