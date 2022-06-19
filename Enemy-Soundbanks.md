@@ -1,5 +1,3 @@
-## Enemy sounbanks
-
 The loaded "Enemy" soundbank depends on the level you're in. Most levels load `ENEMY_SET_BANK04`. Other possible banks are `SKY_DECK_BANK04`, `FINAL_EGG_BANK04`, `MOBILE3_BANK04` (Egg Viper) and `ICE_CAP_BANK04`. `MOBILE3_BANK04` is an exact copy of `SKY_DECK_BANK04` except a minor difference in one sound file size. The first 14 sounds are the same in all banks.
 
 | Filename  | ID  | ID (hex) | Internal Name  | FINAL_EGG                     | ENEMY_SET               | SKY_DECK                       | ICE_CAP                |
