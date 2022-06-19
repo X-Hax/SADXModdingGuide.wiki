@@ -42,6 +42,11 @@
 * **[[List of CharSel Animations]]**
 * **[[List of Cutscenes]]**
 * **[[List of Sound Effects]]**
+   * **[[BANK1: Level Sounds|Level-Sound-Effects]]**
+   * **[[BANK3: Player Effects|Player-Effect-Soundbanks]]**
+   * **[[BANK4: Enemy Soundbanks|Enemy-Soundbanks]]**
+   * **[[BANK5: Level Background Sounds|Level-Background-Sounds]]**
+   * **[[BANK6: Player Gameplay Voices|Player-Gameplay-Voice-Soundbanks]]**
 * **[[List of Fish]]**
 
 ***
