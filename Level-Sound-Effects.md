@@ -4,7 +4,7 @@ These sounds load into slot 1. Most levels have a unique slot 1 soundbank.
 | Filename  | ID  | ID (hex) | Internal Name   | Description                       |
 |-----------|-----|----------|-----------------|-----------------------------------|
 | B01_00_00 | 40  | 0x28     | SE_CS_DUMMY00   | Empty                             |
-| B01_00_01 | 41  | 0x29     | SE_CS_BRIDGE    | Bridge cracking                   |
+| B01_00_01 | 41  | 0x29     | SE_CS_BRIDGE    | Bridge creaking                   |
 | B01_00_02 | 42  | 0x2A     | SE_CS_DAIBREAK  | Wreckage                          |
 | B01_00_03 | 43  | 0x2B     | SE_CS_YAMABREAK | Wreckage 2                        |
 | B01_00_04 | 44  | 0x2C     | SE_CS_IWABREAK  | Rumble                            |
