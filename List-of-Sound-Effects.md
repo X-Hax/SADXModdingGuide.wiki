@@ -1,7 +1,7 @@
 ## List of Sound Banks
 SADX PC stores sound effects in DAT soundbanks, which can be edited with SADXSndSharp in SA Tools. Some banks are only available in some levels or when playing with a specific character. Here is a quick overview of the sound bank system. There are eight soundbank slots:
 
-- Bank 0 - Common sounds. This always loads `COMMON_BANK00.DAT`.
+- Bank 0 - [Common sounds](https://github.com/X-Hax/SADXModdingGuide/wiki/List-of-Sound-Effects#common_bank00). This always loads `COMMON_BANK00.DAT`.
 - Bank 1 - [Level sounds](https://github.com/X-Hax/SADXModdingGuide/wiki/Level-Sound-Effects). This loads a `_BANK01` soundbank containing sound effect for objects in the current level.
 - Bank 2 - General object sounds. This always loads `check_sheet_bank02.DAT`.
 - Bank 3 - [Character sounds](https://github.com/X-Hax/SADXModdingGuide/wiki/Player-Effect-Soundbanks). This loads the `P_...` soundbank for the current character.
