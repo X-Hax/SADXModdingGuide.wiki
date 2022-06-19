@@ -1,4 +1,3 @@
-## Player gameplay voice soundbanks
 These sounds are loaded into Bank 6. Most of them are short phrases like "Wow!" or grunts. Sometimes they can be loaded together with cutscene sounds (`E_....` ) into the same bank. The voice soundbanks have English an Japanese versions, such as `V_E102_E_BANK06` (Gamma, English) and `V_E102_J_BANK06` (Gamma, Japanese). Gameplay voices for Sonic and Tails are stored in a single DAT file. These voices and grunts can be used both during gameplay and in cutscenes as sound effects. 
 
 * The voices described above are technically sound effects. Longer phrases and story-related dialog (which are more commonly referred to as "voices") are stored as WMA or ADX files in `voice_us` and `voice_jp` folders. They are played by the same sound system that plays music, which is different from the one used to play sound effects.
