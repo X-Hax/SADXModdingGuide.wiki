@@ -3,7 +3,7 @@ SADX PC stores sound effects in DAT soundbanks, which can be edited with SADXSnd
 
 - Bank 0 - [Common sounds](https://github.com/X-Hax/SADXModdingGuide/wiki/List-of-Sound-Effects#common_bank00). This always loads `COMMON_BANK00.DAT`.
 - Bank 1 - [Level sounds](https://github.com/X-Hax/SADXModdingGuide/wiki/Level-Sound-Effects). This loads a `_BANK01` soundbank containing sound effect for objects in the current level.
-- Bank 2 - General object sounds. This always loads `check_sheet_bank02.DAT`.
+- Bank 2 - [General object sounds](https://github.com/X-Hax/SADXModdingGuide/wiki/List-of-Sound-Effects#check_sheet_bank02). This always loads `check_sheet_bank02.DAT`.
 - Bank 3 - [Character sounds](https://github.com/X-Hax/SADXModdingGuide/wiki/Player-Effect-Soundbanks). This loads the `P_...` soundbank for the current character.
 - Bank 4 - [Enemy sounds](https://github.com/X-Hax/SADXModdingGuide/wiki/Enemy-Soundbanks). This loads the `_BANK04` soundbank for the current level. Some levels share the same soundbank. A lot of levels use the "common" enemy soundbank `ENEMY_SET_BANK04`.
 - Bank 5 - Background noises. This loads the `_BANK05` soundbank for the current level. Some levels share the same soundbank.
