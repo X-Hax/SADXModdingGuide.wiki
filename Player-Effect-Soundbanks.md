@@ -1,5 +1,3 @@
-## Player effect soundbanks
-
 These soundbanks load into slot 3. The exact soundbank depends on the character you have selected. Sonic and Tails' sounds are merged into one soundbank. The Sonic/Tails soundbank has a Metal Sonic version with additional sounds.
 
 ### P_SONICTAILS_BANK03 / P_METALTAILS_BANK03
