@@ -8,7 +8,7 @@
 * **[[Set up automatic updates]]**
 * **[[File Replacement|Basic-File-Replacement]]**
    * **[[Texture Pack Replacement]]**
-   * **[[Sound Pack Replacement]]**
+   * **[[Sound Effect Replacement]]**
 * **[[Create Cheat Codes|cheat-code-mods]]**
 * **[[Create a DLL Mod]]**
    * **[[Set up a configuration form]]**
