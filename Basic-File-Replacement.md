@@ -9,7 +9,6 @@ The mod loader then links files on startup.
 
 If you want to edit a sound file, you must copy the file hierarchy: if you want to replace `GAMEPATH\system\sounddata\bgm\wma\sonic.wma`, the edited file will be in `GAMEPATH\mods\YOURMOD\system\sounddata\bgm\wma\sonic.wma`.
 
-Note that the Mod Loader brings support to _every sound format_ supported by [Bass](http://www.un4seen.com) and [vgmstream](https://github.com/losnoco/vgmstream#supported-file-types) to BGM and Voices.
-Sound Effects are still limited to the original format, but you can skip the use of DAT archives using [[SoundPack Replacement|sound-pack-replacement]].
+The Mod Loader makes the game work with _any sound format_ supported by [BASS](http://www.un4seen.com) and [vgmstream](https://github.com/losnoco/vgmstream#supported-file-types).
 
 You can replace PVMs by editing them with Texture Editor ([SA Tools](http://mm.reimuhakurei.net/SA%20Tools.7z)) and saving them as PVM. However, this reduces the quality of your textures. If you want to use high quality textures, you can save them as PVMX and use [[Texture Pack Replacement|texture-pack-replacement]] by placing them in `YOURMOD\textures`.
