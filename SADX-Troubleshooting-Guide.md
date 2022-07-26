@@ -75,6 +75,15 @@ There are several things that can cause this error:
 
 - The DLL file was compiled in Debug mode. If you have all the runtimes installed, the mod DLL file exists and you are still getting the error, contact the mod developer.
 
+## "Direct3D Reset Failed: D3DERR_INVALIDCALL" error during gameplay
+
+![image](https://user-images.githubusercontent.com/23312549/180914076-3124226a-1114-449e-ab32-33341a86d16f.png)
+
+
+This error occurs when the Direct3D device handle used by the game becomes invalid. This can happen when other 3D programs or games take control of the Direct3D device, or when User Account Control (UAC) dims the desktop. To avoid this issue, you can do the following:
+1. Avoid running other programs (especially those that require elevation) while the game is running.
+2. Enable "Resizable Window" in SADX Mod Manager's Graphics settings.
+
 
 ## Ingame issues
 
