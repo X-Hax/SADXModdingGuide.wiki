@@ -34,7 +34,7 @@ Note that the game often has copies of several models to be used for morphing an
 
 Please follow the [addon guide](https://github.com/Justin113D/BlenderSASupport/wiki/Ripping-models#importing-a-model-or-stage) to import the model, its textures, and eventually animations.
 
-You can now edit the main model, the morph target models and all additional models to your liking.
+You can now edit the main model, the morph target models and all additional models to your liking. [Here's an example of how to replace a mesh on Blender.](https://gamebanana.com/tuts/14718)
 
 To change textures, navigate into `SADXPC Game Files` in the Tools Hub, and copy the texture pack you want (`SONIC.PVM` for example.) into your project's `system` folder. You can then modify textures and use them in SAMDL. Note that if you're using HD textures, you should save your texture pack as PVMX.
 
