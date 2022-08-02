@@ -78,6 +78,9 @@ write8 7C6D80 0xC3
 Patch "Disable Knuckles Welds" Required
 write8 7C94D0 0xC3
 
+Patch "Disable Amy Welds" Required
+write8 7CCB90 0xC3
+
 Patch "Disable Big Welds" Required
 write8 7CE860 0xC3
 
