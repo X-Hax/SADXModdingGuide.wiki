@@ -109,4 +109,4 @@ If you don't have SADX Launcher, you can get it with the [SADX Mod Installer](ht
 
 ## Where to get help
 
-You can ask for help on the #sa1-troubleshooting channel on the [x-hax Discord server](https://discord.com/invite/gqJCF47).
+You can ask for help on the #troubleshooting channel on the [x-hax Discord server](https://discord.com/invite/gqJCF47).
