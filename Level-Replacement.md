@@ -4,7 +4,7 @@
 # Introduction
 
 Custom levels have been possible for years now, one of the very first custom stage was [Sonic RDX](http://info.sonicretro.org/Sonic_Adventure_RDX). 
-Back in the day, replacing a level was a lot of work. However, thanks to Justin and other modders, the whole process is now easier and faster, although, this is still a pretty long and sometimes challenging task. 
+Back in the day, replacing a level was a lot of work. However, thanks to Justin, ItsEasyActually and other modders, the whole process is now easier and faster, although, this is still a pretty long and sometimes challenging task. 
 
 In this tutorial, we will learn how to import a new level from scratch. Note that if you want to make custom objects for your level, you will need coding, that part will be covered in a different tutorial. However, if you simply plan to add basic objects like checkpoint, rings etc. then you won't need a DLL Mod.
 
