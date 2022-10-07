@@ -38,7 +38,7 @@ So, you have your map, you can now import it in Blender and… let the fun start
 
 Start by removing the cube light and camera. Right click on “Collection” -> Delete Hierarchy.
 
-Now go to File -> Import then selects whatever format your map is and import it.
+Now go to File -> Import then select whatever format your map is and import it.
 
 If your map comes with an armature (sometimes they do for some reason.), you can delete it, you only need the meshes.
 
