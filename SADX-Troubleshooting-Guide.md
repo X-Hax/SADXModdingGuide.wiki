@@ -105,7 +105,6 @@ Keyboard binds from the Steam version won't work on the modded game because the 
 If you don't have SADX Launcher, you can get it with the [SADX Mod Installer](https://sadxmodinstaller.unreliable.network) or download it manually [here](https://dcmods.unreliable.network/owncloud/data/PiKeyAr/files/Setup/data/AppLauncher.7z). Extract the archive into your SADX folder and run `AppLauncher.exe`.
 ![image](https://user-images.githubusercontent.com/23312549/163326263-c4bc4e14-16e9-4066-bf1d-ef34450144a3.png)
 3. If you are using Steam Input, try disabling it.
-4. If you are using a Sony DualShock controller, install [ds4windows](https://ds4-windows.com/) and use it in X360 emulation mode.
 
 ### Issues with Sony DualShock or Nintendo Switch Pro controllers
 1. Install [ds4windows](https://ds4-windows.com/) and use it in X360 emulation mode.
