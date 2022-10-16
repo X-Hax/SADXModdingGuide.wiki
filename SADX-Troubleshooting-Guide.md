@@ -107,6 +107,10 @@ If you don't have SADX Launcher, you can get it with the [SADX Mod Installer](ht
 3. If you are using Steam Input, try disabling it.
 4. If you are using a Sony DualShock controller, install [ds4windows](https://ds4-windows.com/) and use it in X360 emulation mode.
 
+### Issues with Sony DualShock or Nintendo Switch Pro controllers
+1. Install [ds4windows](https://ds4-windows.com/) and use it in X360 emulation mode.
+2. Run SADX Launcher and configure the axes and buttons as usual. The visual representations will not match but the bindings will work fine.
+
 ## Where to get help
 
 You can ask for help on the #troubleshooting channel on the [x-hax Discord server](https://discord.com/invite/gqJCF47).
