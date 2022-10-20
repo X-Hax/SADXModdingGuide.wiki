@@ -9,6 +9,7 @@
 * **[[File Replacement|Basic-File-Replacement]]**
    * **[[Texture Pack Replacement]]**
    * **[[Sound Effect Replacement]]**
+* **[[Mod Dependencies]]**
 * **[[Create Cheat Codes|cheat-code-mods]]**
 * **[[Create a DLL Mod]]**
    * **[[Set up a configuration form]]**
