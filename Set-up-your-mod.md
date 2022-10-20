@@ -28,3 +28,4 @@ Now you can do one of the following:
 * [[Replace a game file|basic-file-replacement]]
 * [[Create a DLL Mod|Create-a-DLL-Mod]]
 * [[Add Cheat Codes|cheat-code-mods]]
+* [[Add Mod Dependencies|Mod-Dependencies]]
