@@ -5,7 +5,7 @@ Sometimes when making a mod, you may find yourself relying on something provided
 Within `mod.ini` you can create a list of Mod Dependencies by simply writing them out in a list. 
 
 The format for a Mod Dependency is pretty straight forward. A fully formatted dependency is shown below followed by a break down of each section:\
-`Depdency1=ModID|ModFolder|ModName|ModLink`
+`Dependency1=ModID|ModFolder|ModName|ModLink`
 
 - `Dependency` is the identifier used to mark a Dependency in `mod.ini`. 
   - This is formatted like a list, so all items would end with an index. ie: 
