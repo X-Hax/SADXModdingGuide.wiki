@@ -126,24 +126,23 @@ From the "SA Tools" tab, look for "Quick Edit Menu" then check "LandEntry Quick 
 * If one of your model is [too spaced like this](https://i.imgur.com/vXFNKxT.png), select it in Edit Mode, then press P -> "By Loose part".
 * The game has just a terrible collision system in general, so this will be trial and error most likely.
 
-## Making a Texture Pack:
 
-Great we have our collisions, now the next step is to make the textures of our map working for both the game, and Blender. This part is really important if you want to make your map working in-game so please read carefully. 
-Let’s start. You need to make a new Texture Pack. Open Texture Editor from SA Tools, select File -> New -> PVMX. 
- 
-![image](https://user-images.githubusercontent.com/50106301/158490452-223db47c-afec-4c81-8573-927e6ec35cb8.png)
+## Setting Textures
 
-Now, click on “Add...” and, as you guessed, you can now import all your textures.
-You can change the Global Index to some larger number if needed. ([See understanding Textures here.](https://github.com/X-Hax/SADXModdingGuide/wiki/Texture-Pack-Replacement#texture-caching-and-global-indices)) Great, your texture pack is ready. Go to “File” -> “Export Texture Packs” and give it a name. This will create a folder will all the textures inside. Now you can also save your textures as a PVMX, this file will be used by the game to load the textures, so don’t lose it.
+Great we have our collisions, now the next step is to make the textures of our map working for both: the game, and Blender. This part is really important if you want to make your map working in-game so please read carefully. 
+Let’s start.
 
-## Setting Textures to your map:
+We need to assign the textlist pointer of the Chao Garden you are replacing. If you don't know, a Textlist is what the game uses to determine which textures are loaded. Most of the time, the geometry file of a level store data (such as textlist) so the game can read (and take) information from them directly. In that case, you will need to add the Texlist pointer from the Chao Garden you are replacing so the game will be able to apply the textures to your stage properly. Each garden has an unique textlist pointer that you can get by opening the stage you want to replace in SALVL.
 
-First of all, before we make Blender load your textures, you will need to add the Texlist pointer from the level you are replacing so the game will be able to apply the textures to your stage properly. 
-To do that, go to “Scene properties” ![image](https://user-images.githubusercontent.com/50106301/158578389-52c1f482-9d90-49f7-bb4f-4e65fb3ff00c.png) then look for “SA file info” -> “Landtable data” then click on the arrow to see the whole content. From here, you can edit the field “TexListPtr” to add the Texlist pointer that I just mentioned. Here are the addresses of the texlist pointer for each Garden. (Obviously you just need to add the one you are replacing.):
--	Station Square: 363687C
--	Mystics Ruin Day and Evening: 100073FC
--	Mystic Ruins Night: 1000724C
--	Egg Carrier: 33D0F5C
+Here are the textlist pointer for all the gardens.
+
+    Station Square: 363687C
+    Mystics Ruin Day and Evening: 100073FC
+    Mystic Ruins Night: 1000724C
+    Egg Carrier: 33D0F5C
+
+Now, click on "SA Tools" tab again then: "Level Info" -> "Textlist Pointer". From that field, paste the Texlist pointer of the garden.
+
  
 ![image](https://user-images.githubusercontent.com/50106301/158490490-0ac6bfc1-be8e-48b1-8624-a10752c80ad3.png)
 
@@ -151,26 +150,51 @@ To do that, go to “Scene properties” ![image](https://user-images.githubuser
 
 Adding the textlist pointer is important because otherwise the geometry won’t show up in-game.
 
-We will now make Blender load the textures that you just exported; click on “Texture list”, then click on the arrow pointing at the bottom 
-![image](https://user-images.githubusercontent.com/50106301/158578517-25a893ed-e513-465d-8863-703b4655a245.png) -> “Import SA TexFile”. Browse your files and go to the folder that you exported earlier with Texture Editor (the one that has all the textures) select the txt file and here we go, you should see something like this:
+You may have noticed that there is a empty field "Texture Filename", don't worry, we will fill that later.
+
+## Making a Texture Pack:
+
+Now that your geometry has the textlist pointer, you need to make a new Texture Pack. Leave Blender for now and go back to your SA Tools folder. Open Texture Editor and select "File" -> "New" -> "PVMX". 
+ 
+![image](https://user-images.githubusercontent.com/50106301/158490452-223db47c-afec-4c81-8573-927e6ec35cb8.png)
+
+Now, click on “Add...” and, as you guessed, you can now import all your textures.
+Great, your texture pack is ready. Go to “File” -> “Export Texture Packs” and give it a name. This will create a folder with all the textures inside. Now you can also save your textures as a PVMX, this file will be used by the game to load the textures, so don’t lose it.
+
+## Setting Textures to your map:
+
+We will now make Blender loads the textures that you just exported. Click on "SA Tools" tab again, then click on "Scene Information" ->  “Texture List Info”. 
+
+You should see a small arrow on the right side: click on it -> “Import SA TexFile”. 
+
+![image](https://i.imgur.com/H9KFy6K.png)
+
+Browse your files and go to the folder that you exported earlier with Texture Editor (the one that has all the textures) select the txt file and here we go, you should see something like this:
 
 ![image](https://user-images.githubusercontent.com/50106301/158490505-8330c492-5ab2-4dd8-b2e3-b980c3969c0b.png)
 
-Notice the “Tex-file name” field, you need to put the name of your texture pack that you created with Texture Editor earlier. The name MUST matches your texture pack name, this is really important since this is where the game will take the information to know which PVM it needs to load, if the name doesn’t match, the textures won’t be loaded and the game will crash. Note that both actions that we just did can be done from SALVL too.
+Look for the “Tex-file name” field, you need to put the name of your textures pack that you created with Texture Editor earlier. The name MUST match your textures pack, this is really important since this is where the game will take the information to know which PVM it needs to load. Otherwise the textures won’t be loaded and the game will crash. Note that both actions that we just did can be done from SALVL too.
 
 ## Assigning new texture ID
 
-From now on, you can click on “Update Material” from this tab ![image](https://user-images.githubusercontent.com/50106301/158490530-a16a2d2c-fd8f-4b3d-b135-af5469f0ab74.png) so Blender will assign all the textures to their corresponding ID. The fun part like I said earlier is Blender doesn’t know which texture ID it should use yet, so it defaults all of them with the ID 0, therefore, all the meshes will use the ID 0 which is the first texture of your texture pack.
+Luckily this process is now a lot faster than what it used to be (most of the time at least).
 
-But then, how do we fix that?
+* Make sure your textures pack is loaded.
+* Click on "Auto Assign Textures" from "Scene Information" (SA Tools Tab).
+* Click on "Update Materials"
 
-This is where the fun start and by fun, I mean that you will most likely understand what the word “pain” means. You need to manually assign the correct texture ID to each mesh, this is the biggest reason of why you shouldn’t use a big map, at least until we find a way to somehow automate that process. 
+If everything has been done correctly, the textures of your map should now have their tex ID assigned properly. 
+If all the textures look very wrong, then it failed. In that case, you will have to manually assign all the tex IDs. If it worked you can skip the next section of this guide.
 
-Anyway, let’s do it. Select the first mesh of your map, then go to “Material Properties” ![image](https://user-images.githubusercontent.com/50106301/158490575-9edc6c65-c62f-4d72-b137-2938958ade0d.png) look for “SA Material Properties”, notice the “Texture ID”, that’s the part that we are interested for. You will now need to assign the correct ID. Blender should show you the name of the texture that it needs. For example, let’s say the name of the texture is “material0137”, then you can check in Texture Editor to see which ID matches this name. 
+### Fixing Tex ID Manually (skip if it worked for you)
 
-![image](https://user-images.githubusercontent.com/50106301/158490589-6d40a2a6-8a1c-4a47-a5de-563c32605db0.png)
+> This is where the fun start, and by fun, I mean that you will most likely understand what the word “pain” means. You need to manually assign the correct texture ID to each mesh. 
 
-If the mesh has multiple materials, you will have to set the id for all of them. Repeat the whole process for every mesh. During this task, you can check if your textures are assigned properly by simply clicking on “Update Materials” from this tab ![image](https://user-images.githubusercontent.com/50106301/158490530-a16a2d2c-fd8f-4b3d-b135-af5469f0ab74.png).
+> Let’s do it. Select the first mesh of your map, then go to “Material Properties” from the SA Tools tab. Now Look for “SA Material Properties”, notice the “Texture ID”, that’s the part that we are interested for. You will now need to assign the correct ID. Blender should show you the name of the texture that it needs. For example, let’s say the name of the texture is “material0137”, then you can check in Texture Editor to see which ID matches this name. 
+
+> ![image](https://user-images.githubusercontent.com/50106301/158490589-6d40a2a6-8a1c-4a47-a5de-563c32605db0.png)
+
+> If the mesh has multiple materials, you will have to set the id for all of them. Repeat the whole process for every mesh. During this task, you can check if your textures are assigned properly by simply clicking on “Update Materials”.
 
 ## Exporting your Map:
 
