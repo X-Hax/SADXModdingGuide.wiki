@@ -44,34 +44,40 @@ Go to the SA Tools folder then Run SAToolsHub, create a new project, then follow
 ## Getting the map
 
 Obviously your first step is to get the map that you want to port in the game. Most people will get it on [Model Resource](https://www.models-resource.com/) or any other link found on Google. Sometimes you may have to directly extract the map from the game that you want if you can’t find it on the internet.
-I recommend using a small map, preferably from a game that came from the same era as PS2/ GameCube/Xbox or before. Why a small map? Well, for multiple reasons: 
 
-- First of all, a big Chao Garden will make it hard to find your Chao and can lead to frustration for the players. 
+* I recommend using a map not too big, preferably from a game that came from the same era as PS2/ GameCube/Xbox or before. Mostly because using a modern map might be too greedy and could result to the game (or even the addon) not being able to handle it. 
+* Another reason is, on a rare occasion, you can have the addon not able to handle auto textures for your stage and you will have to manually assign each textures and trust me you don't want to do that.
+* Finally, you need to know that if the player is too far from a Chao, it will have its collision unloaded and will clip the floor. This is due to how limited the game is when it comes to collision and distance. You can use some tweaks to avoid that, but it will require coding, I had to do that in SA2 Past Garden. It’s not really hard or long, but just so you know.
 
-- Second, you need to know that if the player is too far from a Chao, it will have its collision unloaded and will clip the floor. This is due to how limited the game is when it comes to collision and distance. You can use some tweaks to avoid that, but it will require coding, I had to do that in SA2 Past Garden. It’s not really hard or long, but just so you know. 
-
-- Finally, and this is important, when you port a new map to SADX or SA2, the game cannot guess which textures your stage should use. Therefore, you have to manually assign each texture ID to all the meshes of your map, this is a big reason of why you should use a small map if you don’t want this task to take forever. As for getting a map from the same (or before) console era, it’s mostly because a more modern map will be greedier and the game (or even the addon) may not handle it. 
-Note that if you plan to port a map from SA2 in SADX (or vice versa), you won’t have to do the textures and the collisions part.
+Besides the criteria above, you should be able to use any map you want, as long as you are able to import it in Blender.
 
 So, you have your map, you can now import it in Blender and… let the fun start. If you never used Blender before, I can tell you this won’t be a fun task.
 
-## Importing a map to Blender:
+## Importing a map to Blender
 
 Start by removing the cube light and camera. Right click on “Collection” -> Delete Hierarchy.
 
-Now go to File -> Import then selects whatever format your map is and import it.
+Now go to File -> Import then select whatever format your map is and import it.
 
 If your map comes with an armature (sometimes they do for some reason.), you can delete it, you only need the meshes.
 
-Small tip, press N go to “View” and increase the number on the “End” field. (Something like 100 000 is good.) You can thank me later.
+Small tip, press N to open Blender's toolbox then go to “View” and increase the number on the “End” field. (Something like 100 000 is good.) You can thank me later.
 
 ![image](https://user-images.githubusercontent.com/50106301/158489778-c1441fcf-aa94-4d45-8223-3d1b9a5cd4c4.png)
+
+Since we have the Blender toolbox open, let's use this opportunity to talk quickly about how to use the addon. In the toolbox, you should see a tab called "SA Tools", that's where most of the features of the addon are available so please remember that for the future. Every time you want to do something with the addon such as collision or textures, press N and go to the SA Tools tab. 
+
+![image](https://i.imgur.com/PYdefgw.png)
+
+Once you are on the SA Tools tab, click on "Scene Information" and check "Enable level Tools". We will need that later.
+
+![image](https://i.imgur.com/cT0dnLh.png)
 
 Also, if you want to see the textures of your map, you need to click on the arrow on top and select “texture”
   
 ![image](https://user-images.githubusercontent.com/50106301/158489790-c6224ffb-de0d-44de-9672-30c0545660f7.png)
 
-Alternately you can click directly on “Viewport Shading”   at the top right of Blender but this will cost extra performance.
+Alternately you can click directly on “Viewport Shading” at the top right of Blender but this will cost extra performance.
 
 ![image](https://user-images.githubusercontent.com/50106301/158489801-5207ff2b-f64c-438d-be64-78ba811c754a.png)
 
@@ -93,16 +99,32 @@ Once you reach an acceptable size, you can stop. Delete the Sonic model, then pr
 
 ## Setting Collisions:
 
-This is the most important step followed by textures, you don’t want Sonic or your Chao to not be able to stand on the map, so you will need to add collisions, but how do you do that? It’s not really hard, but this task can become incredibly annoying and long depending on the map form. Anyway, first you have to make sure that your map is split into different meshes, if the whole map is only one giant mesh, this won’t work. So first of all, select that one mesh, then press tab to swap to “Edit Mode”. Next, press A to select the whole mesh then press P -> By material. This will split the whole map into different meshes. Re press tab to go back to Object Mode. You can now apply all transform again. 
+Now let's talk about collisions. This is the most important step followed by textures so please read that multiple times if you have to. You don’t want Sonic to not be able to stand on the map, so you will need to add collisions, but how do you do that? It’s not really hard, but this task can become incredibly annoying and long depending on the map form. 
+Anyway, first you have to make sure that your map is split into different meshes, if the whole map is only one giant mesh, this won’t work. So first of all, select that one mesh, then press tab to swap to “Edit Mode”. Next, press A to select the whole mesh then press P -> By material. This will split the whole map into different meshes. Re press tab to go back to Object Mode. You can now apply all transform again. 
 
-Now to actually set up collision, select a mesh that need a collision (the ground for example) then go in “Object Properties.”  ![image](https://user-images.githubusercontent.com/50106301/158490191-24c89814-24a1-487f-b6fc-cd8e537042da.png)
-Then check “Is Collision” and “Is Visible”. 
+Now to actually set up collision, select a mesh that need a collision (the ground for example) then press N -> "SA Tools" -> "Surface Flags" then check “Solid” and “Visible”.
+
+**ALL YOUR MESHES SHOULD HAVE THE FLAG "VISIBLE" EVEN IF THEY AREN'T COLLISION, OTHERWISE THEY WON'T SHOW UP IN-GAME!!!**
  
-![image](https://user-images.githubusercontent.com/50106301/158490271-abb8cc8a-1cb9-4a1b-bcc1-028e54735cff.png)
+![image](https://i.imgur.com/R86CFrd.png)
 
 Congrats, you made a collision. Now you can repeat that for every mesh that will need it, this is why this step can take forever. 
 
-Checking “Is Collision” will simply create a collision similar to how the mesh look, that said, pay attention to the form of the meshes when you do this, simply because the game might not like that you create a collision with some of them. (Depending on their form, I guess the more complex ones?) and it can result to either, the collision not working properly, or worst scenario, a game crash. If you have a lot of meshes, it can be interesting to start by just adding collisions to the floor, see if the game handle that, and if it does, continues and adds the rest. Trust me, having to debug a crash when you have all your collisions set is incredibly annoying, so be careful with that. Good luck, this part can be annoying, but I hope for you that it won’t.
+One thing you can do to make this process a bit quicker is using the "Quick Edit menu". 
+From the "SA Tools" tab, look for "Quick Edit Menu" then check "LandEntry Quick Edit". Next, click on the arrow to show the whole thing and again, check "Visible" and "Solid". Finally, press the big button "SET" to apply everything.
+
+![](https://i.imgur.com/8uhiTYZ.png)
+
+### Some tips and info about Collisions in general:
+* SADX uses the visual geometry as collision most of the time (which means the collision aren't a separate model unlike SA2).
+* Small collisions tend to not work, it's best to have a model big enough but not too big either. You can join meshes if needed (select meshes and press ctrl + J).
+* Ideally, each model that will be a collision should have a dimension inferior to 1000. (You can check that in the Item tab when you press N).
+* If the model is too big, you can manually make it smaller in Edit Mode. (Select a part of the model, press P then "By selection".)
+* You shouldn't have collisions [bigger than that.](https://cdn.discordapp.com/attachments/738193686290235439/1026974919868817469/unknown.png)
+* You can import original level from the game to see how they did it, that can sometimes help. (They can be found in your project files.)
+* Complex collisions models like stairs/buildings/towers tend to not work properly. It's best to make a simpler model yourself for them. (For example, SADX tends to use a simple plane/slope for stairs. You can easily add simple model form with the top bar menu "Add -> Mesh".)
+* If one of your model is [too spaced like this](https://i.imgur.com/vXFNKxT.png), select it in Edit Mode, then press P -> "By Loose part".
+* The game has just a terrible collision system in general, so this will be trial and error most likely.
 
 ## Making a Texture Pack:
 
