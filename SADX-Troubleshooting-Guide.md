@@ -60,7 +60,7 @@ If you can't find them, use the [SADX Mod Installer](https://sadxmodinstaller.un
 
 1. Check if your game has video files. There should be `MPG` files in `Sonic Adventure DX\system`. The intro is called `RE-US.mpg`. If it is missing, you need to reinstall the game (and run the SADX Mod Installer if you have the Steam version).
 
-2. Make sure the `Skip Intro` code is unchecked in SADX Mod Manager's Codes tab.
+2. Make sure the `Disable Videos` and `Skip Intro` codes are unchecked in SADX Mod Manager's Codes tab.
 
 3. If you have any software that affects video playback, such as ffdshow, LAV, Smooth Video Project etc., you might need to disable or uninstall it.
 
