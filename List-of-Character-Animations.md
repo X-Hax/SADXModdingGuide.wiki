@@ -106,8 +106,8 @@ The motions 73 to 86 and 110, 111 and 112 in CHRMODELS are the snowboard object 
 |72|113|Jump panel flip|1.00|1.00|Once (4)|74|
 |73|114|Flight to next jump panel|2.00|1.00|Once -> stop (5)|73|
 |74|123|Standing on jump panel|1.00|0.25|Loop (3)|74|
-|75|100|Win level|1.00|0.50|Once -> stop (5)|75|
-|76|101|Win -> Standing|1.00|0.50|Once (4)|0|
+|75|100|Victory|1.00|0.50|Once -> stop (5)|75|
+|76|101|Victory -> Standing|1.00|0.50|Once (4)|0|
 |77|42|Standing -> holding tree/rocket|1.00|0.12|Once (4)|78|
 |78|43|holding tree/rocket|1.00|0.12|Loop (3)|78|
 |79|99|Holding horizontal rocket|1.00|0.12|Loop (3)|79|
@@ -545,7 +545,7 @@ There are 102 entries at `0x3C54880`, for 80 different motions in the DLL.<br>
 |39|9|Put barrel (on)|1.00|1.00|Once (4)|0|
 |40|10|Walk in barrel|1.00|1.00|Loop (3)|40|
 |41|9|Put barrel (off)|1.00|1.00|Manual (12)|41|
-|42|29|Winning pose|0.50|1.00|Once -> stop (5)|42|
+|42|29|Victory|0.50|1.00|Once -> stop (5)|42|
 |43|22|Hold object (start)|1.00|0.50|Once (4)|47|
 |44|18|Walk with object|1.00|0.50|Loop (3)|44|
 |45|23|Brake with object|1.00|0.50|Once (4)|47|
@@ -678,8 +678,8 @@ There are 91 animation entries at `0x3C53FA8` for Gamma, for 78 different motion
 |64|52|Air shoot (start)|1.00|0.17|Reverse (6)|65|
 |65|52|Air shoot (end)|1.00|0.25|Once (4)|64|
 |66|53|Climb ladder|1.00|0.12|Manual (12)|66|
-|67|77|Win|0.35|1.00|Once -> stop (5)|67|
-|68|55|Win -> Stand|0.35|1.00|Once (4)|0|
+|67|77|Victory|0.35|1.00|Once -> stop (5)|67|
+|68|55|Victory -> Stand|0.35|1.00|Once (4)|0|
 |69|56|Death|1.00|0.25|Once -> stop (5)|69|
 |70|0|Stand (?)|1.00|0.25|Once (4)|69|
 |71|0|Stand (?)|1.00|0.25|Once (4)|69|
@@ -760,7 +760,7 @@ Big has a lot of unused motion entries in-between some hold object animations, p
 |45|12|Hold rock (start)|0.25|1.00|Reverse (6)|0|
 |46|25|Ladder|0.50|1.00|Manual (12)|46|
 |47|28|Launched? Swimming?|0.30|1.00|Loop (3)|47|
-|48|27|Win|0.50|0.50|Loop (3)|48|
+|48|27|Victory|0.50|0.50|Loop (3)|48|
 |49|0|Rod attack|1.00|1.00|Once (4)|0|
 |50|4|Fish start|1.00|1.00|Once -> stop (5)|0|
 |51|4|Fishing|1.00|1.00|Manual (12)|0|
@@ -774,7 +774,7 @@ Big has a lot of unused motion entries in-between some hold object animations, p
 |59|35|Fishing, go right|0.50|1.00|Once (4)|51|
 |60|36|Caught fish|0.50|1.00|Loop (3)|60|
 |61|37|Caught big fish|0.50|1.00|Loop (3)|61|
-|62|38|Win|0.50|1.00|Loop (3)|62|
+|62|38|Victory|0.50|1.00|Loop (3)|62|
 |63|57|Lost start|0.50|1.00|Once (4)|64|
 |64|58|Lost|0.50|1.00|Loop (3)|0|
 |65|59|Lost recover (unused?)|1.00|1.00|Loop (3)|0|
