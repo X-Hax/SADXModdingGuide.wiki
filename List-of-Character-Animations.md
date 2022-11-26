@@ -81,7 +81,7 @@ The motions 73 to 86 and 110, 111 and 112 in CHRMODELS are the snowboard object 
 |47|50|Hanging from helicopter/pulley|0.50|0.50|Loop (3)|47|
 |48|37|Pull|1.00|0.50|Loop (3)|48|
 |49|36|Shake Tree|0.50|0.50|Loop (3)|49|
-|50|124|Pick up object|0.50|0.50|Once (4)|51|
+|50|124|Hold Object -> Shake (transition)|0.50|0.50|Once (4)|51|
 |51|125|Shake object|0.50|0.50|Loop (3)|51|
 |52|126|Stop shaking|0.50|0.50|Once (4)|37|
 |53|42|Standing -> Pick up|0.50|0.50|Once (4)|54|
