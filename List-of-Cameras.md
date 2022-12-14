@@ -210,6 +210,8 @@ The Cam Priority is how cameras interact with others when their bounding areas o
 
 ## Camera Adjustment
 The Cam Adjustment is how the camera will ease between the active camera and the next camera the player enters. Below is a list of all of the adjustment types.
+
+**Editor's Note: Descriptions will come. These are kind of hard to explain. The commonly used one tends to be the RELATIVE3**
 | ID   | Name                 | Description |
 |------|----------------------|-------------|
 | 0x00 | CAMADJ_NONE          |             |
