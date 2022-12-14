@@ -27,6 +27,7 @@
 
 **[[Level Editing]]**
 * **[[Level Replacement|level-replacement]]**
+* **[[Camera Editing|list-of-cameras]]**
 
 **[[Chao Editing]]**
 * **[[Custom Chao Garden|Chao-Garden-replacement]]**
