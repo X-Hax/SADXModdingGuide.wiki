@@ -3,7 +3,6 @@ Below you will find the current documentation on cameras used within SADX. This 
 1. [Structures](#structures)
     * [Camera Entry](#camera-entry)
     * [Camera Parameters](#camera-parameters)
-    * [Camera Controller](#camera-controller)
 2. [Enums](#enums)
     * [Camera Modes](#camera-types)
     * [Camera Priority](#camera-priority)
