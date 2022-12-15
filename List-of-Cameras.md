@@ -487,7 +487,7 @@ Below is a more in-depth look at the different Camera Modes that are used in the
 * Description: This is used only for helping prevent the camera from phasing into level geometry. It acts as collision that only the camera will react to.
 
 ## RuinWaka1
-* Description: Broken exactly like [Advertise](#advertise) is.
+* Description: Used in the waterfall section of Lost World. Not intended for use outside of this level.
 * **Parameters are not used.**
 * **Not used by the base game cam files.**
 
