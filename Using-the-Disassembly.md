@@ -30,13 +30,13 @@ Just for reference, my first mod was the SADX Randomizer and I had basically 0 k
 
 ## What is the disassembly?
 
-Often confused with "source code", the dissasembly is basically compiled code which can be viewed with tools like Ghidra or IDA. Those tools will show you the compiled code in the Assembly languagee (ASM). Thankfully, IDA and Ghidra both have a way to show you "pseudo code", which is basically a translation of the ASM in C. Now, that translation is very far from perfect and it is not rare when those softwares show you something wrong. The tools are often used to make a decompilation of a function and sometimes even the full game, we then talk about "Reverse engineering". 
+Often confused with "source code", the disassembly is basically compiled code which can be viewed with tools like Ghidra or IDA. Those tools will show you the compiled code in the Assembly languagee (ASM). Thankfully, IDA and Ghidra both have a way to show you "pseudo code", which is basically a translation of the ASM in C. Now, that translation is very far from perfect and it is not rare when those softwares show you something wrong. The tools are often used to make a decompilation of a function and sometimes even the full game, we then talk about "Reverse engineering". 
 
 ## Understand the difference between Source Code and Disassembly
 
-The source code is the original code in C that the dev originally wrote (in that case Sonic Team). This code is easy to understand as you have the original names the developpers used, with comments and so on. Unfortunately, we do not have that. It is very rare when you get that from a game, usually we talk about "leaked source code". So, that lead us the second option: using the dissasembly.
+The source code is the original code in C that the dev originally wrote (in that case Sonic Team). This code is easy to understand as you have the original names the developpers used, with comments and so on. Unfortunately, we do not have that. It is very rare when you get that from a game, usually we talk about "leaked source code". So, that lead us the second option: using the disassembly.
 
-The dissasembly is compiled code which adds a ton of optimisations and those make the whole thing already more annoying to understand, but it get worse, because all the variables, functions name and struct just become memory addresses instead of the original names the dev used. Basically, imagine that you had a book, but all the chapters content have encrypted text and you have to guess yourself what they are talking about, until you can eventually understand most of the book. Sounds pretty annoying right? And how do you even do that?
+The disassembly is compiled code which adds a ton of optimisations and those make the whole thing already more annoying to understand, but it get worse, because all the variables, functions name and struct just become memory addresses instead of the original names the dev used. Basically, imagine that you had a book, but all the chapters content have encrypted text and you have to guess yourself what they are talking about, until you can eventually understand most of the book. Sounds pretty annoying right? And how do you even do that?
 
 Well, It all comes with research and patience. Tools like Cheat Engine can be helpful to find and understand what an address does. That address can lead to a function, and then eventually you can figure out what the game is doing at this specific part.
 
@@ -53,7 +53,7 @@ Thankfully SADX had years of reserach already and thanks to some awesome modders
 
 # Using IDA
 
-In order to use the dissasembly, you will need IDA as mentioned at the beginning of this guide.
+In order to use the disassembly, you will need IDA as mentioned at the beginning of this guide.
 Once you have it installed, start it and then do file -> open -> sonic.idb
 After a bit of waiting, it eventually show the thing.
 
@@ -71,7 +71,7 @@ If you double click on one of them, it will show you its content. Additionally, 
 
 But how do you get an address of a function you may ask?
 
-First, if you take a look at "SADXFunctions.h" and "SADXVariables.h" in the Programming folder of SADX, you will see a ton of addresses that you can simply copy and paste there to navigate in the dissasembly. 
+First, if you take a look at "SADXFunctions.h" and "SADXVariables.h" in the Programming folder of SADX, you will see a ton of addresses that you can simply copy and paste there to navigate in the disassembly. 
 
 ![image](https://user-images.githubusercontent.com/50106301/210158588-4e5be9ad-c258-4fb5-a5e9-0f9243de00cd.png)
 
