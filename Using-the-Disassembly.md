@@ -40,7 +40,7 @@ The dissasembly is compiled code which adds a ton of optimisations and those mak
 
 Well, It all comes with research and patience. Tools like Cheat Engine can be helpful to find and understand what an address does. That address can lead to a function, and then eventually you can figure out what the game is doing at this specific part.
 
-Thankfully SADX had years of reserach already and thanks to some awesome modders like MainMemory and SonicFreak, many stuff got figured out, so you aren't doing this blindly. Now let's see how to set up that.
+Thankfully SADX had years of reserach already and thanks to some awesome modders like MainMemory and SonicFreak, many stuff got figured out, so you aren't doing this blindly. Alright, let's see how to set up that.
 
 # Requirements
 
@@ -75,7 +75,7 @@ First, if you take a look at "SADXFunctions.h" and "SADXVariables.h" in the Prog
 
 ![image](https://user-images.githubusercontent.com/50106301/210158588-4e5be9ad-c258-4fb5-a5e9-0f9243de00cd.png)
 
-Now, on IDA, if you press G, it will open the "Jump to address" feature, which is really useful if you want to quickly navigate to something. 
+Then on IDA, if you press G, it will open the "Jump to address" feature, which is really useful if you want to quickly navigate to something. 
 Let's give it a shot, press G, and type 425BE0 then press Enter.
 
 ![](https://i.imgur.com/SytovCD.png)
@@ -121,7 +121,7 @@ You can notice that the game call different functions inside that function.
 For example here it checks if you are playing Gamma and if so, play a different sound. Note that you can also press X on those functions here to see where they are called. If you do it on "GetCurrentCharacterID" you will see it's used in countless place for obvious reason.
 You can also press X on global variables and arrays to see where the game use them.
 
-And with that you can now explore the disassembly and get lost easily.
+And with that you can explore the disassembly and get lost easily.
 
 Sometimes, you will find a function that isn't labeled at all like, the one at 425C50 (IDA will call those sub_XXXX).
 A good habbit here is to click on the name of that function and then press N to give it a name of what you think it is. You can also do that on global arrays and variables.
@@ -144,10 +144,10 @@ Once SADX is open, go back to Cheat Engine and do "File -> Open Process" and pic
 
 You now successfully attached sonic.exe to Cheat Engine. That way we will be able to see and edit the game memory.
 
-Now, let's pretend we want to find in the code where the game give Sonic a new life. We gonna open the Cheat Engine Table that we
+So, let's pretend we want to find in the code where the game gives Sonic a new life. We gonna open the Cheat Engine Table that we
 downloaded earlier. File -> Load (ctrl + o) then pick sonic.ct
 
-You should now see something like that. 
+You should see something like that:
 
 ![image](https://user-images.githubusercontent.com/50106301/210171193-9dfd8799-ff40-4956-9ddc-0d7be6e2e350.png)
 
@@ -159,16 +159,17 @@ Now here's where the magic starts: Right click on lives -> "Find out what write 
 
 ![image](https://user-images.githubusercontent.com/50106301/210170028-5b63347e-9945-472d-8141-8869d02ce739.png)
 
-Now Cheat Engine is currently looking at everything that will change your life counter, from death to getting a new life.
+Cheat Engine is now currently looking at everything that will change your life counter, from death to getting a new life.
 
 If you play Emerald Coast for a bit, you can grab a new life after the first CheckPoint.
 
 ![](https://i.imgur.com/RLNqYSb.jpeg)
 
-Once you grab it, go back to Cheat Engine and you should now have a window showing this.
+Once you grab it, go back to Cheat Engine and you should now have a window showing this:
+
 ![image](https://user-images.githubusercontent.com/50106301/210170088-4f3e8d57-0655-4c3a-9e46-b87de4fab52b.png)
 
-Hm? What is this? Well Jack, this is the address that gave a life to Sonk. Now you can copy it and paste it in the disassembly.
+Hm? What is this? Well Jack, this is the address that gave a life to Sonk. You can copy it and paste it in the disassembly.
 
 ![image](https://user-images.githubusercontent.com/50106301/210170120-1988c923-a825-4810-ba74-eb14b9f747e9.png)
 
