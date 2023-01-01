@@ -8,7 +8,7 @@
 
     1.1 [What is the disassembly?](#what-is-the-disassembly)
 
-    1.2 [Understand the difference between Source Code and Dissasembly](#understand-the-difference-between-source-code-and-dissasembly)
+    1.2 [Understand the difference between Source Code and Disassembly](#understand-the-difference-between-source-code-and-disassembly)
 2. [Requirements](#Requirements)
 3. [Using IDA](#using-ida)
 
