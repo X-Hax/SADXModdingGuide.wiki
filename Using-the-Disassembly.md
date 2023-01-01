@@ -179,8 +179,6 @@ And then...
 
 Wow would you look at that? We found the function where the game set and remove a life to Sonk.
 
-![image](https://user-images.githubusercontent.com/50106301/210169967-88d7ab00-565d-46cb-b6a1-c6248850d42d.png)
-
 # Going further
 
 Now you know how to do basic navigation on IDA, how to get a function call with the referencement and how to find an address with Cheat Engine.
