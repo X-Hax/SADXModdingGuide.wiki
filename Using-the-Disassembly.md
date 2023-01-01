@@ -6,7 +6,7 @@
 # Table of contents
 1. [Introduction](#Introduction) 
 
-    1.1 [What is the dissasembly?](#what-is-the-dissasembly)
+    1.1 [What is the disassembly?](#what-is-the-disassembly)
 
     1.2 [Understand the difference between Source Code and Dissasembly](#understand-the-difference-between-source-code-and-dissasembly)
 2. [Requirements](#Requirements)
@@ -28,7 +28,7 @@ In this guide, we will learn the basic of how to explore the disasembly of the g
 No need to be a programmer or a pro at all btw, just try to get the main idea of those things I listed.
 Just for reference, my first mod was the SADX Randomizer and I had basically 0 knowledge in C. So yeah, if I can do it, you can do it.
 
-## What is the dissasembly?
+## What is the disassembly?
 
 Often confused with "source code", the dissasembly is basically compiled code which can be viewed with tools like Ghidra or IDA. Those tools will show you the compiled code in the Assembly languagee (ASM). Thankfully, IDA and Ghidra both have a way to show you "pseudo code", which is basically a translation of the ASM in C. Now, that translation is very far from perfect and it is not rare when those softwares show you something wrong. The tools are often used to make a decompilation of a function and sometimes even the full game, we then talk about "Reverse engineering". 
 
