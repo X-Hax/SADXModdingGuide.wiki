@@ -24,18 +24,21 @@
 
 When it comes to making DLL mods, you will often have to use the disassembly of the game. Sometimes to take a look at how the game does something, sometimes to get an address to edit the game code, or even just to mess around. Although nowadays most game use C++, both Adventure games were coded in C since it was pretty common for early 3D game to do that.
 
-In this guide, we will learn the basic of how to explore the disasembly of the game with some tips here and there. This tutorial assume you already have some basic knowledge in C, so you could at least understand a bit how that works. If you don't, please use Google and learn the basic first; at least variable, functions, conditions, array and loop. No need to be a programmer or a pro at all btw, just try to get the main idea of those things I listed. Just for refference, my first mod was the SADX Randomizer and I had basically 0 knowledge in C. So yeah, if I can do it, you can do it.
+In this guide, we will learn the basic of how to explore the disasembly of the game with some tips here and there. This tutorial assume you already have some basic knowledge in C, so you could at least understand a bit how that works. If you don't, please use Google and learn the basic first; at least variable, functions, conditions, array and loop. 
+No need to be a programmer or a pro at all btw, just try to get the main idea of those things I listed.
+Just for reference, my first mod was the SADX Randomizer and I had basically 0 knowledge in C. So yeah, if I can do it, you can do it.
 
 ## What is the dissasembly?
 
-Often confused with "source code", the dissasembly is basically compiled code which can be viewed with tools like Ghidra or IDA (in that case here, we are talking about exploring "sonic.exe".) Those tools will show you the compiled code in the Assembly languagee (ASM). Thankfully, IDA and Ghidra both have a way to show you "pseudo code", which is basically a translation of the ASM in C. Now, that translation is far from perfect and it is not rare when those softwares show you something wrong. The tools are often used to make a decompilation of a function or even the full game, we then talk about "Reverse engineering". 
+Often confused with "source code", the dissasembly is basically compiled code which can be viewed with tools like Ghidra or IDA. Those tools will show you the compiled code in the Assembly languagee (ASM). Thankfully, IDA and Ghidra both have a way to show you "pseudo code", which is basically a translation of the ASM in C. Now, that translation is very far from perfect and it is not rare when those softwares show you something wrong. The tools are often used to make a decompilation of a function and sometimes even the full game, we then talk about "Reverse engineering". 
 
 ## Understand the difference between Source Code and Dissasembly
 
 The source code is the original code in C that the dev originally wrote (in that case Sonic Team). This code is easy to understand as you have the original names the developpers used, with comments and so on. Unfortunately, we do not have that. It is very rare when you get that from a game, usually we talk about "leaked source code". So, that lead us the second option: using the dissasembly.
 
 The dissasembly is compiled code which adds a ton of optimisations and those make the whole thing already more annoying to understand, but it get worse, because all the variables, functions name and struct just become memory addresses instead of the original names the dev used. Basically, imagine that you had a book, but all the chapters content have encrypted text and you have to guess yourself what they are talking about, until you can eventually understand most of the book. Sounds pretty annoying right? And how do you even do that?
-Well, It all come with research and patience. Tools like Cheat Engine can be helpful to find and understand what an address does. That address can lead to a function, and then eventually you can figure out what the game is doing at this specific part.
+
+Well, It all comes with research and patience. Tools like Cheat Engine can be helpful to find and understand what an address does. That address can lead to a function, and then eventually you can figure out what the game is doing at this specific part.
 
 Thankfully SADX had years of reserach already and thanks to some awesome modders like MainMemory and SonicFreak, many stuff got figured out, so you aren't doing this blindly. Now let's see how to set up that.
 
@@ -51,12 +54,12 @@ Thankfully SADX had years of reserach already and thanks to some awesome modders
 # Using IDA
 
 In order to use the dissasembly, you will need IDA as mentioned at the beginning of this guide.
-Once you have IDA installed, start it and then do file -> open -> sonic.idb
+Once you have it installed, start it and then do file -> open -> sonic.idb
 After a bit of waiting, it eventually show the thing.
 
 ![image](https://user-images.githubusercontent.com/50106301/210158402-879b1f82-d5e3-451f-904a-aff493aa47de.png)
 
-Wow what is that? Pretty scary right? Don't worry we will see the pseudo-code in a bit and it will become much easier.
+Wow what is that? Pretty scary right? Don't worry, we will see the pseudo-code in a bit and everything will become much easier.
 
 ## Navigation on Ida
 
@@ -82,19 +85,19 @@ Now we're here.
 ![image](https://user-images.githubusercontent.com/50106301/210158466-cc862b0d-5a47-434f-ad3e-0fe32e08e322.png)
 
 Pay attention to the "AddRings" on top. You just jumped to the function that give rings to the player.
-Now that's where the magic happen, press Tab or F5 andddddddd....
+Now that's where the magic happen, press TAB or F5 andddddddd....
 
 ![image](https://user-images.githubusercontent.com/50106301/210158480-211b6417-2ee2-4e3c-877d-07e3985220bd.png)
 
-Boom! Wow, actual C language! Much easier to understand right? So, from now on, when you are reading the ASM like you were 2 min ago, just press Tab or F5 to show the pseudo-code. Remember though, it only work if you are on a function, if you are currently looking at variables or array, this won't show up pseudo code.
+Boom! Wow, actual C language! Much easier to understand, right? So, from now on, when you are reading the ASM like you were 2 min ago, just press TAB or F5 to show the pseudo-code. Remember though, it only work if you are on a function, if you are currently looking at variables or arrays, this won't show up pseudo-code.
 
 ## Getting a function call address
 
-Ok so now you are in this function, here's some stuff you can do. First, you can click on the title of the function and press X. It will show you a window like this.
+Ok, so now you are in this function, here's some stuff you can do. First, you can click on the name of the function on top and press X. It will show you a window like this.
 
 ![image](https://user-images.githubusercontent.com/50106301/210158882-55218668-3772-406f-8aa2-d3983b3b712a.png)
 
-This list reference the function we currently are. In other words, IDA is showing you every place where the game is calling the "AddRings" function. Those are also called "function call". It can be useful during some researches or when you want to edit a specific part of the code. For example, if you double click on "FiveRingsPowerup" it will lead you to the function that give rings to the player when you hit a 5 rings Item box.
+This list reference the function we currently are. In other words, IDA is showing you every place where the game is calling the "AddRings" function. Those are also called "Function Call". It can be useful during some researches or when you want to edit a specific part of the code. For example, if you double click on "FiveRingsPowerup" it will lead you to the function that give rings to the player when you hit a 5 rings Item Box.
 
 ![image](https://user-images.githubusercontent.com/50106301/210168976-54896882-05c0-434e-8294-9d9044dab4cd.png)
 
