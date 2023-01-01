@@ -32,7 +32,7 @@ Just for reference, my first mod was the SADX Randomizer and I had basically 0 k
 
 Often confused with "source code", the dissasembly is basically compiled code which can be viewed with tools like Ghidra or IDA. Those tools will show you the compiled code in the Assembly languagee (ASM). Thankfully, IDA and Ghidra both have a way to show you "pseudo code", which is basically a translation of the ASM in C. Now, that translation is very far from perfect and it is not rare when those softwares show you something wrong. The tools are often used to make a decompilation of a function and sometimes even the full game, we then talk about "Reverse engineering". 
 
-## Understand the difference between Source Code and Dissasembly
+## Understand the difference between Source Code and Disassembly
 
 The source code is the original code in C that the dev originally wrote (in that case Sonic Team). This code is easy to understand as you have the original names the developpers used, with comments and so on. Unfortunately, we do not have that. It is very rare when you get that from a game, usually we talk about "leaked source code". So, that lead us the second option: using the dissasembly.
 
