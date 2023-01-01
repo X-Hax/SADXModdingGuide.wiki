@@ -147,7 +147,11 @@ You now successfully attached sonic.exe to Cheat Engine. That way we will be abl
 Now, let's pretend we want to find in the code where the game give Sonic a new life. We gonna open the Cheat Engine Table that we
 downloaded earlier. File -> Load (ctrl + o) then pick sonic.ct
 
-You should now see something like that. Scroll down a bit the table and look for the Lives address.
+You should now see something like that. 
+
+![image](https://user-images.githubusercontent.com/50106301/210171193-9dfd8799-ff40-4956-9ddc-0d7be6e2e350.png)
+
+Scroll down a bit the table and look for the "Lives" address.
 
 ![image](https://user-images.githubusercontent.com/50106301/210169996-1c6cadf8-4eea-4e31-9f41-18062c89323f.png)
 
