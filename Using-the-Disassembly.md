@@ -124,7 +124,7 @@ You can also press X on global variables and arrays to see where the game use th
 And with that you can now explore the disassembly and get lost easily.
 
 Sometimes, you will find a function that isn't labeled at all like, the one at 425C50 (IDA will call those sub_XXXX).
-A good habbit here is  on the name of that function and press N to give it a name of what you think it is. You can also do that on global arrays and variables.
+A good habbit here is to click on the name of that function and then press N to give it a name of what you think it is. You can also do that on global arrays and variables.
 
 Going back to the "AddRings" function: this kind of situation was easy, because you can easily get the address of "AddRings" as it was listed in SADXFunctions.h. But what if... you don't know the address that you want?
 
