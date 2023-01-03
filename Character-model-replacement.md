@@ -57,7 +57,7 @@ WriteCall(reinterpret_cast<void*>(0x4A1705), SetLSDColor);
 
 # Editing Event Head
 
-Each character with the exception of Gamma have a dedicated event head that use shape motion for animations in cutscene (when characters talk or when they express emotion like "watch out, you gonna crash.
+Each character with the exception of Gamma have a dedicated event head that use shape motion for animations in cutscene (when characters talk or when they express emotion like "watch out, you gonna crash".
 
 Most skin mods tend to just disable those, but if you want to add support to improve your mod quality, you can use the Blender addon to export the shape motion and replace each head.
 
