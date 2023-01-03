@@ -61,6 +61,8 @@ Each character with the exception of Gamma have a dedicated event head that use 
 
 Most skin mods tend to just disable those, but if you want to add support to improve your mod quality, you can use the Blender addon to export the shape motion and replace each head.
 
+## Disabling event head
+
 Otherwise (or for testing) you can disable those with the following code:
 
 ```WriteData<1>((int*)0x493730, 0xC3); //disable face motion Sonk
