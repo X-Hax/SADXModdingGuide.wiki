@@ -65,7 +65,8 @@ Most skin mods tend to just disable those, but if you want to add support to imp
 
 Otherwise (or for testing) you can disable those with the following code:
 
-```WriteData<1>((int*)0x493730, 0xC3); //disable face motion Sonk
+```
+WriteData<1>((int*)0x493730, 0xC3); //disable face motion Sonk
 WriteData<1>((int*)0x45E470, 0xC3); //disable face motion Tails
 WriteData<1>((int*)0x475660, 0xC3); //disable face motion Knux
 WriteData<1>((int*)0x4867C0, 0xC3); //disable face motion Amy
