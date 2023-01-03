@@ -55,6 +55,20 @@ void __cdecl SetLSDColor()
 WriteCall(reinterpret_cast<void*>(0x4A1705), SetLSDColor);
 ```
 
+# Editing Event Head
+
+Each character with the exception of Gamma have a dedicated event head that use shape motion for animations in cutscene (when characters talk or when they express emotion like "watch out, you gonna crash.
+
+Most skin mods tend to just disable those, but if you want to add support to improve your mod quality, you can use the Blender addon to export the shape motion and replace each head.
+
+Otherwise (or for testing) you can disable those with the following code:
+`WriteData<1>((int*)0x493730, 0xC3); //disable face motion Sonk`
+`WriteData<1>((int*)0x45E470, 0xC3); //disable face motion Tails`
+`WriteData<1>((int*)0x475660, 0xC3); //disable face motion Knux`
+`WriteData<1>((int*)0x4867C0, 0xC3); //disable face motion Amy`
+`WriteData<1>((int*)0x48C6A0, 0xC3); //disable face motion Big`
+`WriteData<1>((int*)0x7B37D0, 0xC3); //disable face motion Tikal`
+
 # Getting the models ingame
 
 Once you've edited all the models/textures you needed to change it is time to try out your mod.
