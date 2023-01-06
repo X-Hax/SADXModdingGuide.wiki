@@ -41,7 +41,7 @@ Sonic and Metal Sonic share the same actions, Metal Sonic being a reskin. Super 
 |17|BACK|Unknown|
 |18|CRSH|Knocked back|
 |19|SLID|Slide|
-|20|PLON|ObjectControl|
+|20|PLON|Object Control|
 |21|PICK|Pick object|
 |22|PUT_|Put object|
 |23|HOLD|Hold object|
@@ -126,7 +126,7 @@ Sonic and Metal Sonic share the same actions, Metal Sonic being a reskin. Super 
 |10|PUSH|Push|
 |11|DAMG|Hurt, damage|
 |12|BACK|Unknown|
-|13|PLON|ObjectControl|
+|13|PLON|Object Control|
 |14|CRSH|Knocked back|
 |15|EVENT|Event|
 |16|KILL|Death|
@@ -153,7 +153,7 @@ Sonic and Metal Sonic share the same actions, Metal Sonic being a reskin. Super 
 |15|FLY_|Fly|
 |16|CRSH|Knocked back|
 |17|SLID|Slide|
-|18|PLON|ObjectControl|
+|18|PLON|Object Control|
 |19|TIRE|Tired|
 |20|TATK|Tail attack|
 |21|PICK|Pick object|
@@ -277,7 +277,7 @@ Sonic and Metal Sonic share the same actions, Metal Sonic being a reskin. Super 
 |5|LNCH|Launched|
 |6|FALL|Fall|
 |7|STOP|Brake|
-|8|PLON|ObjectControl|
+|8|PLON|Object Control|
 |9|EVENT|Event|
 |10|KILL|Death|
 |11|EDIT|Debug|
@@ -298,7 +298,7 @@ Sonic and Metal Sonic share the same actions, Metal Sonic being a reskin. Super 
 |10|PUSH|Push|
 |11|DAMG|Damage|
 |12|BACK|Unknown|
-|13|PLON|ObjectControl|
+|13|PLON|Object Control|
 |14|CRSH|Knocked back|
 |15|HNDL|Handle|
 |16|BLNC|Balance (statue in Hot Shelter)|
@@ -357,7 +357,7 @@ Sonic and Metal Sonic share the same actions, Metal Sonic being a reskin. Super 
 |11|BACK|Unknown|
 |12|CRSH|Knocked back|
 |13|SLID|Slide|
-|14|PLON|ObjectControl|
+|14|PLON|Object Control|
 |15|PICK|Pick object|
 |16|PUT_|Put object|
 |17|HOLD|Hold object|
@@ -422,7 +422,7 @@ Sonic and Metal Sonic share the same actions, Metal Sonic being a reskin. Super 
 |11|DAMG|Damage|
 |12|CRSH|Knocked back|
 |13|SLID|Slide|
-|14|PLON|ObjectControl|
+|14|PLON|Object Control|
 |15|PICK|Pick Object|
 |16|PUT_|Put Object|
 |17|HOLD|Hold Object|
