@@ -343,19 +343,19 @@ Below is a more in-depth look at the different Camera Modes that are used in the
 | Distance          | Unused                     |
 
 ## KLAMATH
-* Description: Focuses on the player. Allows for movement using LR Triggers.
+* Description: Focuses on target horizontally, keeps the player in the center of the view. Checks geometry and camera collisions.
 
 | Data              | Usage                                                                                                             |
 |-------------------|-------------------------------------------------------------------------------------------------------------------|
-| Camera Angle X    | If not 0, used to calculate Y distance, multiplied by 0.1f                                                        |
+| Camera Angle X    | Vertical distance override, multiplied by 0.1f                                                                    |
 | Camera Angle Y    | Unused                                                                                                            |
-| Target Position X | Unused                                                                                                            |
+| Target Position X | Sets the Target Position X                                                                                        |
 | Target Position Y | Unused                                                                                                            |
-| Target Position Z | Unused                                                                                                            |
+| Target Position Z | Sets the Target Position Z                                                                                        |
 | Camera Position X | Unused                                                                                                            |
 | Camera Position Y | Unused                                                                                                            |
 | Camera Position Z | Unused                                                                                                            |
-| Distance          | If Camera Angle X is 0, used to calculate Y distance, multiplied by 0.5f. Used for calculating XZ Distance as is. |
+| Distance          | Distance from player, multiplied by 0.5f. Except vertically if Angle X is set.                                    |
 
 ## LINE
 * Description: Follows player and has a target point. Camera doesn't move vertically.
@@ -378,11 +378,11 @@ Below is a more in-depth look at the different Camera Modes that are used in the
 * **Not used by the base game cam files.**
 
 ## POINT
-* Description: Targets a point and keeps the player between the camera and the point.
+* Description: Targets a point and keeps the player between the camera and the point. Checks geometry and camera collisions.
 
 | Data              | Usage                                                                |
 |-------------------|----------------------------------------------------------------------|
-| Camera Angle X    | If not 0, causes the camera to perform an additional collision check |
+| Camera Angle X    | If not 0, ignores collision with geometry                            |
 | Camera Angle Y    | Unused                                                               |
 | Target Position X | Sets the Target X Position                                           |
 | Target Position Y | Sets the Target Y Position                                           |
@@ -390,7 +390,7 @@ Below is a more in-depth look at the different Camera Modes that are used in the
 | Camera Position X | Unused                                                               |
 | Camera Position Y | Unused                                                               |
 | Camera Position Z | Unused                                                               |
-| Distance          | Used to help calculate distance between the camera and player        |
+| Distance          | Distance from player                                                 |
 
 ## SONIC_P
 * Description: Same as the [Sonic](#sonic) camera except it's customizable.
