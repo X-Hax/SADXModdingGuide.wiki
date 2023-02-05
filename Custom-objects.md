@@ -75,19 +75,19 @@ Once an object is loaded, a task is created, it contains the data of the object.
 ```
 struct task (previously known as "ObjectMaster")
 {
-	task* next; // Reserved, next object in the list
-	task* last; // Reserved, previous object in the list
-	task* ptp; // Reserved, parent object (if loaded with LoadChildObject)
-	task* ctp; // Reserved, child object (if a child was loaded with LoadChildObject)
-	TaskFuncPtr exec; // The function that gets called every unpaused frame
-	TaskFuncPtr disp; // The function that gets called every paused frame
-	TaskFuncPtr dest; // The function that gets called when the object is automatically/manually deleted
-	OBJ_CONDITION* ocp; // Reserved, contains the data from the set file
-	taskwk* twp; // Reserved, necessary for SET objects: contains position, rotation, scale, collision data
-	motionwk* mwp; // Reserved, loaded with LoadObj_Data2
-	forcewk* fwp; // Reserved, loaded with LoadObj_UnknownA
-	anywk* awp; // Reserved, laoded with LoadObj_UnknownB
-	void* thp; // Reserved, unique identifier	
+	task* next;            // Reserved, next object in the list
+	task* last;            // Reserved, previous object in the list
+	task* ptp;             // Reserved, parent object (if loaded with LoadChildObject)
+	task* ctp;             // Reserved, child object (if a child was loaded with LoadChildObject)
+	TaskFuncPtr exec;      // The function that gets called every unpaused frame
+	TaskFuncPtr disp;      // The function that gets called every paused frame
+	TaskFuncPtr dest;      // The function that gets called when the object is automatically/manually deleted
+	OBJ_CONDITION* ocp;    // Reserved, contains the data from the set file
+	taskwk* twp;           // Reserved, necessary for SET objects: contains position, rotation, scale, collision data
+	motionwk* mwp;         // Reserved, loaded with LoadObj_Data2
+	forcewk* fwp;          // Reserved, loaded with LoadObj_UnknownA
+	anywk* awp;            // Reserved, laoded with LoadObj_UnknownB
+	void* thp;             // Reserved, unique identifier	
 };
 ```
 
