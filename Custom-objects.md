@@ -190,7 +190,7 @@ void __cdecl CustomObject_Display(task* obj) {
 		njSetTexture(texlist);
 		njPushMatrixEx(); // Pushes a normal matrix on the stack
 		njTranslateV(0, &twp->Position); // Translate (move) to the object position
-		njRotateXYZ(0, twp->Rotation.x, twp->Rotation.y, twp->Rotation.z); // Rotate to the object rotation
+		njRotateXYZ(0, twp->ang.x, twp->ang.y, twp->ang.z); // Rotate to the object rotation
 		DrawModel(model); // Draw there
 		njPopMatrixEx(); // Pop the matrix from the stack
 	}
