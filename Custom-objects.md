@@ -6,7 +6,7 @@ This tutorial covers the creation of custom objects, you will need a [[DLL mod|C
 1. [Loading or replacing an object definition](#loading-or-replacing-an-object-definition)
 2. [Creating the object definition](#creating-the-object-definition)
     1. [General information](#general-information)
-    2. [The Main Function](#the-main-function)
+    2. [The exec Function](#the-main-function)
     3. [The Display Function](#the-display-function)
         1. [Drawing an object](#drawing-an-object)
         2. [Textures](#textures)
@@ -66,96 +66,94 @@ ObjLists[LevelIDs_EmeraldCoast * 8 /* + ACT */] = CustomObjectList;
 ```
 
 Or we can load a custom object ourselves by doing:
-`LoadObject(LoadObj_Data1, 3, CustomFunction);`
+`CreateElementalTask(LoadObj_Data1, 3, CustomFunction);`
 
 # Creating the object definition
 ## General information
-Once an object is loaded, an ObjectMaster is created, it contains the data of the object.
+Once an object is loaded, a task is created, it contains the data of the object.
 
 ```
-struct ObjectMaster
+struct task (previously known as "ObjectMaster")
 {
-	ObjectMaster *Next;		// Reserved, next object in the list
-	ObjectMaster *Previous;		// Reserved, previous object in the list
-	ObjectMaster *Parent;		// Reserved, parent object (if loaded with LoadChildObject)
-	ObjectMaster *Child;		// Reserved, child object (if a child was loaded with LoadChildObject)
-	ObjectFuncPtr MainSub;		// The function that gets called every unpaused frame
-	ObjectFuncPtr DisplaySub;	// The function that gets called every paused frame
-	ObjectFuncPtr DeleteSub;	// The function that gets called when the object is automatically/manually deleted
-	SETDataUnion SETData;		// Reserved, contains the data from the set file
-	EntityData1 *Data1;		// Reserved, necessary for SET objects: contains position, rotation, scale, collision data
-	void *Data2;			// Reserved, loaded with LoadObj_Data2
-	void *UnknownA_ptr;		// Reserved, loaded with LoadObj_UnknownA
-	void *UnknownB_ptr;		// Reserved, laoded with LoadObj_UnknownB
-	int field_30;			// Reserved, unique identifier
+	task* next; // Reserved, next object in the list
+	task* last; // Reserved, previous object in the list
+	task* ptp; // Reserved, parent object (if loaded with LoadChildObject)
+	task* ctp; // Reserved, child object (if a child was loaded with LoadChildObject)
+	TaskFuncPtr exec; // The function that gets called every unpaused frame
+	TaskFuncPtr disp; // The function that gets called every paused frame
+	TaskFuncPtr dest; // The function that gets called when the object is automatically/manually deleted
+	OBJ_CONDITION* ocp; // Reserved, contains the data from the set file
+	taskwk* twp; // Reserved, necessary for SET objects: contains position, rotation, scale, collision data
+	motionwk* mwp; // Reserved, loaded with LoadObj_Data2
+	forcewk* fwp; // Reserved, loaded with LoadObj_UnknownA
+	anywk* awp; // Reserved, laoded with LoadObj_UnknownB
+	void* thp; // Reserved, unique identifier	
 };
 ```
 
-The MainSub will be the function you set in the ObjectList / in the LoadObject function, if you change it, it will call the new one instead every other frame. 
+The exec will be the function you set in the ObjectList / in the LoadObject function, if you change it, it will call the new one instead every other frame. 
 
-Object functions (MainSub, DisplaySub and DeleteSub) have for argument their ObjectMaster, it is unique to every object. In other words, the function is going to get called by every object, but the data it contains will be different.
+Object functions (exec, disp and dest) have for argument their task, it is unique to every object. In other words, the function is going to get called by every object, but the data it contains will be different.
 
 ```
-void __cdecl CustomObject_Delete(ObjectMaster* obj) {
+void __cdecl CustomObject_Delete(task* obj) {
 	// Remove stuff that the game doesn't automatically
 	// (ie. only needed if you allocate stuff manually: new/delete operators, malloc/free, etc.)
 }
 
-void __cdecl CustomObject_Display(ObjectMaster* obj) {
+void __cdecl CustomObject_Display(task* obj) {
 	if (!MissedFrames) {
 		// Handle display
 	}
 }
 
-void __cdecl CustomObject_Main(ObjectMaster* obj) {
-	obj->DisplaySub(obj); // Call the display function since it's only called automatically on PAUSED frames
+void __cdecl CustomObject_Main(task* obj) {
+	obj->disp(obj); // Call the display function since it's only called automatically on PAUSED frames
 }
 
-void __cdecl CustomObject_Init(ObjectMaster* obj) {
+void __cdecl CustomObject_Init(task* obj) {
 	// Do init stuff
 
-	obj->MainSub = CustomObject_Main;
-	obj->DisplaySub = CustomObject_Display;
-	obj->DeleteSub = CustomObject_Delete;
+	obj->exec = CustomObject_Main;
+	obj->disp = CustomObject_Display;
+	obj->dest = CustomObject_Delete;
 }
 ```
 
-If your object is a SET object, it will automatically have an `EntityData1`, with some informations already filled with its SET data. If your object was loaded manually with the LoadObj_Data1 flag, it will have an empty Data1.
+If your object is a SET object, it will automatically have an `taskwk`, with some informations already filled with its SET data. If your object was loaded manually with the LoadObj_Data1 flag, it will have an empty twp.
 
 ```
-struct EntityData1
+struct taskwk
 {
-	char Action;
-	char NextAction;
-	char Unknown;
-	char Index;
-	short Status;
-	short InvulnerableTime;
-	char CharIndex;
-	char CharID;
-	short field_A;
-	NJS_OBJECT* Object;
-	Loop* LoopData;
-	Rotation3 Rotation;		// Contains the SET rotation
-	NJS_VECTOR Position;		// Contains the SET position
-	NJS_VECTOR Scale;		// Contains the SET parameters
-	CollisionInfo* CollisionInfo;	// Reserved, collision data allocation
-	void *field_3C;			// Reserved, unknown data allocation
+	char mode;
+	char smode;
+	char id;
+	char btimer;
+	__int16 flag;
+	unsigned __int16 wtimer;
+	taskwk_counter counter;
+	taskwk_timer timer;
+	taskwk_timer value;
+	Angle3 ang; // Contains the SET rotation
+	NJS_POINT3 pos; // Contains the SET position
+	NJS_POINT3 scl; // Contains the SET parameters
+	colliwk* cwp; // Reserved, collision data allocation
+	eventwk* ewp; // Reserved, unknown data allocation
 };
 ```
 
 You can edit all the variables as you want, except the reserved ones.
 
-## The Main Function
-The Main function should contain the code that affects the object state. For example if you make your object move up every frame, this code should be put in the main function. Since the main function isn't called on paused frames, the object will automatically stop moving.
+## The exec Function
+The exec function should contain the code that affects the object state. For example if you make your object move up every frame, this code should be put in the main function. Since the main function isn't called on paused frames, the object will automatically stop moving.
 
 ```
-void __cdecl CustomObject_Main(ObjectMaster* obj) {
-	EntityData1* data = obj->Data1;
+void __cdecl CustomObject_Main(task* obj) {
+	taskwk* twp = obj->twp;
 
-	data->Position.y += 1; // Move 1 unit up every frame
+	twp->pos.y += 1; // Move 1 unit up every frame
 
-	obj->DisplaySub(obj);
+	obj->disp(obj);
 }
 ```
 
@@ -164,35 +162,35 @@ If your object was loaded from the set file, it won't handle the removal itself.
 Here is a standard Main function for a set object:
 
 ```
-void __cdecl CustomObject_Main(ObjectMaster* obj) {
+void __cdecl CustomObject_Main(task* obj) {
 	if (!ClipSetObject(obj)) {
-		EntityData1* data = obj->Data1;
+		taskwk* twp = obj->twp;
 
-		obj->DisplaySub(obj);
+		obj->disp(obj);
 	}
 }
 ```
 
 List of useful functions:
-* `IsPlayerInsideSphere(vector, radius);` // Returns `player id + 1` if it's within the sphere boundaries
-* `ClipSetObject(obj)` // Deletes the object if it's beyond its draw distance (default draw distance if not a set object)
+* `CheckCollisionP(vector, radius);` // Returns `player id + 1` if it's within the sphere boundaries (previously known as IsPlayerInsideSphere)
+* `CheckRangeOut(obj)` // Deletes the object if it's beyond its draw distance (default draw distance if not a set object)
 
-## The Display Function
+## The disp Function
 ### Drawing an object
 This should contain the drawing code of the object (the only thing that happens when you pause the game).
 
 Here is a standard drawing function:
 
 ```
-void __cdecl CustomObject_Display(ObjectMaster* obj) {
+void __cdecl CustomObject_Display(task* obj) {
 	// Only draw if the frame is not skipped for performance
 	if (!MissedFrames) { 
-		EntityData1* data = obj->Data1;
+		taskwk* twp = obj->twp;
 
 		njSetTexture(texlist);
 		njPushMatrixEx(); // Pushes a normal matrix on the stack
-		njTranslateV(0, &data->Position); // Translate (move) to the object position
-		njRotateXYZ(0, data->Rotation.x, data->Rotation.y, data->Rotation.z); // Rotate to the object rotation
+		njTranslateV(0, &twp->Position); // Translate (move) to the object position
+		njRotateXYZ(0, twp->Rotation.x, twp->Rotation.y, twp->Rotation.z); // Rotate to the object rotation
 		DrawModel(model); // Draw there
 		njPopMatrixEx(); // Pop the matrix from the stack
 	}
@@ -254,17 +252,23 @@ Shape collision is the most basic collision system of sadx, it does some simple 
 The structure for creating a collision is:
 
 ```
-struct CollisionData
+struct CCL_INFO
 {
-	char field_0; // An ID used to differentiate collisions
-	char field_1; // The Collision Shape
-	char field_2; // The solid flag
-	char field_3; // The interaction flag
-	int field_4; // Bunch of other flags
-	NJS_VECTOR origin; // Position offset from EntityData1->Position
-	Float a, b, c, d; // Parameters, change depending on the collision shape
-	Rotation3 rotation; // offset rotation local to EntityData1->Rotation
+	char kind; // An ID used to differentiate collisions
+	char form; // The Collision Shape
+	char push; // The solid flag
+	char damage; // The interaction flag
+	unsigned int attr; // Bunch of other flags
+	NJS_POINT3 center; // Position offset from twp->pos
+	float a;  // Parameters, change depending on the collision shape
+	float b; // //
+	float c; // //
+	float d; // //
+	int angx; offset rotation local to twp->ang
+	int angy;
+	int angz;
 };
+
 ```
 
 Here is the list of collision shapes, along with the parameter used:
@@ -294,11 +298,11 @@ Here is the list of interaction flags:
 * 0x2F damaging
 
 List of useful functions:
-* `CollisionInit(object, collisiondata, count, collision list);`
-* `AddToCollisionList(data1);` // runs the collision for the current object
-* `GetCollidingEntityA(data1);` // returns the colliding player
-* `GetCollidingEntityB(data1);` // returns a colliding character object
-* `SetCollisionInfoRadius(data1->CollisionInfo, radius);` // set the radius at which the collision starts, usually not needed
+* `CCL_Init(object, collisiondata, count, collision list);`
+* `EntryColliList(twp);` // runs the collision for the current object
+* `CCL_IsHitPlayer(twp);`  // Check if a player collides with twp, returns the player's taskwk or 0
+* `CCL_IsHitBullet,(twp);` // Check if a projectile collides with twp, returns the projectile's taskwk or 0
+* `SET_COLLI_RANGE(twp->cwp, radius);` // set the radius at which the collision starts, usually not needed
 
 The collision lists you want to use are:
 * 2 = Targetable 1
@@ -313,23 +317,23 @@ CollisionData CustomObject_Col[] = {
 	{ ... }
 };
 
-void __cdecl CustomObject_Main(ObjectMaster* obj) {
-	EntityData1* data = obj->Data1;
+void __cdecl CustomObject_Main(task* obj) {
+	taskwk* twp = obj->twp;
 
 	...
 
-	AddToCollisionList(data); // Add the collision for the current frame
+	EntryColliList(twp); // Add the collision for the current frame
 };
 
-void __cdecl CustomObject_Init(ObjectMaster* obj) {
-	Collision_Init(obj, arrayptrandlength(CustomObject), 4); // Initialize the collision in list 4 (normal collision)
+void __cdecl CustomObject_Init(task* obj) {
+	CCL_Init(obj, arrayptrandlength(CustomObject), 4); // Initialize the collision in list 4 (normal collision)
 
-	obj->MainSub = CustomObject_Main;
+	obj->exec = CustomObject_Main;
 	...
 };
 ```
 
-Note: when you initialize a collision, it is copied into `data1->CollisionInfo`. So you can modify the collision all you like by going into `data1->CollisionInfo->CollisionArray[index]`.
+Note: when you initialize a collision, it is copied into `data1->CollisionInfo`. So you can modify the collision all you like by going into `twp->cwp->info[index]`.
 
 ### Dynamic collisions
 These are collisions made out of models, it uses the same system as the level collision but in a different list.
@@ -348,7 +352,7 @@ Final step is initializing the dynamic collision:
 `DynamicCOL_Add(colflag, entity, object);`
 
 1. colflag = the surface flag that your object will have, you most likely want to use `ColFlags_Solid`. You can combine colflags using `|`. For example if you want a collision to be solid and hurting the player, put `(ColFlags)(ColFlags_Solid | ColFlags_Hurt)`
-2. entity = the pointer to the ObjectMaster entity (or "task")
+2. entity = the pointer to the task entity (or "ObjectMaster")
 3. object = the dyncol object
 
 You can the list of ColFlags by looking for the enum in the Mod Loader headers.
