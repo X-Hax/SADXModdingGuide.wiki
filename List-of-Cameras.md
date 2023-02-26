@@ -214,7 +214,7 @@ The Cam Adjustment is how the camera will ease between the active camera and the
 **Editor's Note: Descriptions will come. These are kind of hard to explain. The commonly used one tends to be the RELATIVE3**
 | ID   | Name                 | Description |
 |------|----------------------|-------------|
-| 0x00 | CAMADJ_NONE          |             |
+| 0x00 | CAMADJ_NONE          | No transition, camera will snap into the next location. |
 | 0x01 | CAMADJ_NORMAL        |             |
 | 0x02 | CAMADJ_NORMAL_S      |             |
 | 0x03 | CAMADJ_SLOW          |             |
