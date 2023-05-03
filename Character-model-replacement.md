@@ -55,7 +55,36 @@ void __cdecl SetLSDColor()
 WriteCall(reinterpret_cast<void*>(0x4A1705), SetLSDColor);
 ```
 
-# Editing Event Head
+## Disabling Morph Head
+
+Sometimes, you may need to disable the morph if you can't replace their dedicated model, or if they just don't fit your new model.
+You can do that with the following steps:
+
+1. Create a `Codes.lst` file in your mod folder (Skip if you already have one)
+2. open `mod.ini` and add `Codes=Codes.lst` (Skip if you already have one)
+3. Open `Codes.lst` and choose one of the patches below
+4. Open the Mod Manager and click "save" to apply the code
+
+```
+Patch "Disable Sonic Morph" Required
+write8 4937B0 0xC3
+
+Patch "Disable Tails Morph" Required
+write8 45B840 0xC3
+
+Patch "Disable Knuckles Morph" Required
+write8 473CE0 0xC3
+
+Patch "Disable Amy Morph" Required
+write8 485C50 0xC3
+write8 485F40 0xC3
+
+Patch "Disable Big Morph" Required
+write8 48C720 0xC3
+```
+
+
+## Editing Event Head
 
 Each character with the exception of Gamma have a dedicated event head that use shape motion for animations in cutscene (when characters talk or when they express emotion like "watch out, you gonna crash".
 
@@ -82,7 +111,7 @@ Once you've edited all the models/textures you needed to change it is time to tr
 
 To test out your mod we need to disable welds (only if you changed a welded part: hand, arm, leg or shoe.)
 
-1. Create a `Codes.lst` file in your mod folder
+1. Create a `Codes.lst` file in your mod folder (Skip if you already have one)
 2. open `mod.ini` and add `Codes=Codes.lst`
 3. Open `Codes.lst` and choose one of the patches below
 4. Open the Mod Manager and click "save" to apply the code
