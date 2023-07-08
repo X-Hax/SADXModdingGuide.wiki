@@ -1,3 +1,6 @@
+*This tutorial is WIP.<br>
+To-do: screenshots, new weld method, better cutscene head tutorial, light dash color hack might be possible without dll.*
+
 # Introduction
 <p align=justify>Proper character replacement in Sonic Adventure DX <b>will require some effort</b>. Being an early Dreamcast title, the game does not support skinned / weighted models, this means that characters are made of dozens of different model parts. The leg/arm/shoe parts only appear connected because the game <b>welds</b> them together every frame. This welding process is what makes character replacement difficult, and why almost every mod "cheat" by not replacing the leg/arm models, or by merging the shoes into one object (that can hence no longer bends.)</p>
 
@@ -40,9 +43,9 @@ To change textures, navigate into `SADXPC Game Files` in the Tools Hub, and copy
 
 ## Sonic's Light Dash Aura
 
-The colour of the Light Dash Aura model is overridden in code.
+The colour of the Light Dash Aura model is hardcoded.
 
-If you want to edit it you need to hook the function that sets the material colour override like so:
+If you want to edit it you need a [[DLL mod|Create a DLL Mod]] and use the following hack:
 
 ```
 void __cdecl SetLSDColor()
@@ -55,64 +58,18 @@ void __cdecl SetLSDColor()
 WriteCall(reinterpret_cast<void*>(0x4A1705), SetLSDColor);
 ```
 
-## Disabling Morph Head
-
-Sometimes, you may need to disable the morph if you can't replace their dedicated model, or if they just don't fit your new model.
-You can do that with the following steps:
-
-1. Create a `Codes.lst` file in your mod folder (Skip if you already have one)
-2. open `mod.ini` and add `Codes=Codes.lst` (Skip if you already have one)
-3. Open `Codes.lst` and choose one of the patches below
-4. Open the Mod Manager and click "save" to apply the code
-
-```
-Patch "Disable Sonic Morph" Required
-write8 4937B0 0xC3
-
-Patch "Disable Tails Morph" Required
-write8 45B840 0xC3
-
-Patch "Disable Knuckles Morph" Required
-write8 473CE0 0xC3
-
-Patch "Disable Amy Morph" Required
-write8 485C50 0xC3
-write8 485F40 0xC3
-
-Patch "Disable Big Morph" Required
-write8 48C720 0xC3
-```
-
-
-## Editing Event Head
-
-Each character with the exception of Gamma have a dedicated event head that use shape motion for animations in cutscene (when characters talk or when they express emotion like "watch out, you gonna crash".
-
-Most skin mods tend to just disable those, but if you want to add support to improve your mod quality, you can use the Blender addon to export the shape motion and replace each head.
-
-## Disabling event head
-
-Otherwise (or for testing) you can disable those with the following code:
-
-```
-WriteData<1>((int*)0x493730, 0xC3); //disable face motion Sonk
-WriteData<1>((int*)0x45E470, 0xC3); //disable face motion Tails
-WriteData<1>((int*)0x475660, 0xC3); //disable face motion Knux
-WriteData<1>((int*)0x4867C0, 0xC3); //disable face motion Amy
-WriteData<1>((int*)0x48C6A0, 0xC3); //disable face motion Big
-WriteData<1>((int*)0x7B37D0, 0xC3); //disable face motion Tikal
-```
-
 # Getting the models ingame
 
 Once you've edited all the models/textures you needed to change it is time to try out your mod.
 
 ## Disabling welds
 
-To test out your mod we need to disable welds (only if you changed a welded part: hand, arm, leg or shoe.)
+The game links the vertices of the different character parts together to simulate skinning, we call that welding. To know which vertices to merge together, they hardcoded lists of vertex ids. So if you've modified a welded model (hand, arm, leg, shoe), the vertex ids will be all wrong and will either crash or look completely wrong.
+
+For now, we will disable welding. Your model will appear disjointed in game like it is in SAMDL.
 
 1. Create a `Codes.lst` file in your mod folder (Skip if you already have one)
-2. open `mod.ini` and add `Codes=Codes.lst`
+2. Open `mod.ini` and add `Codes=Codes.lst` (Skip if you already have one)
 3. Open `Codes.lst` and choose one of the patches below
 4. Open the Mod Manager and click "save" to apply the code
 
@@ -134,6 +91,59 @@ write8 7CE860 0xC3
 
 Patch "Disable Gamma Welds" Required
 write8 7CB560 0xC3
+```
+
+## Disabling morphs
+
+The game directly moves the vertices of a few character models to simulate wind (usually ears and quills), this is what we call "morphs". If your edited character does not match the original face, the effect might break your model.
+
+1. Create a `Codes.lst` file in your mod folder (Skip if you already have one)
+2. Open `mod.ini` and add `Codes=Codes.lst` (Skip if you already have one)
+3. Open `Codes.lst` and choose one of the patches below
+4. Open the Mod Manager and click "save" to apply the code
+
+```
+Patch "Disable Sonic Morph" Required
+write8 4937B0 0xC3
+
+Patch "Disable Tails Morph" Required
+write8 45B840 0xC3
+
+Patch "Disable Knuckles Morph" Required
+write8 473CE0 0xC3
+
+Patch "Disable Amy Morph" Required
+write8 485C50 0xC3
+write8 485F40 0xC3
+
+Patch "Disable Big Morph" Required
+write8 48C720 0xC3
+```
+
+## Disabling cutscene head
+
+Each character except Gamma has a special head model (with an added mouth) for cutscenes. Each event head model has a set of expressions (surprised, smiling, frowning...) in the form of vertex animation (shape motion).
+
+They are mainly used for cutscenes ("watch out, you gonna crash!") and one of the head is used when taking damage. If you don't remove them, the game will revert to Sonic's face or crash if you've edited the cutscene head model but not the individual faces.
+
+1. Create a `Codes.lst` file in your mod folder (Skip if you already have one)
+2. Open `mod.ini` and add `Codes=Codes.lst` (Skip if you already have one)
+3. Open `Codes.lst` and choose one of the patches below
+4. Open the Mod Manager and click "save" to apply the code
+
+```
+Patch "Disable Sonic cutscene head" Required
+write8 493730 0xC3
+Patch "Disable Tails cutscene head" Required
+write8 45E470 0xC3
+Patch "Disable Knuckles cutscene head" Required
+write8 475660 0xC3
+Patch "Disable Amy cutscene head" Required
+write8 4867C0 0xC3
+Patch "Disable Big cutscene head" Required
+write8 48C6A0 0xC3
+Patch "Disable Tikal cutscene head" Required
+write8 7B37D0 0xC3
 ```
 
 ## Building the mod
@@ -207,6 +217,17 @@ This links model 12 and 13 ([see model list here](http://info.sonicretro.org/SCH
 You can see example applications of welds in [this guide](https://github.com/X-Hax/SADXModdingGuide/tree/master/Characters/Welds), [SA1Chars](https://github.com/ItsEasyActually/SA1_Chars/blob/master/SA1_Chars/SA1_Chars.cpp#L369), [ShadowSA1](https://github.com/kellsnc/ShadowSA1/blob/master/ShadowSA1/welds.cpp) or [Female Sonic](https://github.com/kawaiikaorichan/Female_Sonic/blob/master/Female_Sonic/Fem_Sonic.cpp#L113). Note that the last two examples use a trampoline to call the original weld init function so that Metal Sonic welds stay intact.
 
 If you fill a weld with zeros, it will be ignored, so you can weld models one by one.
+
+# Editing cutscene faces
+
+Editing the cutscene head is time consuming, and no proper tutorial exist:
+1. Locate the cutscene head model in `figure\[CHARACTER]\models`. Search for a head model with two nodes, that will be the cutscene head.
+2. Locate the cutscene head shape motion in `figure\[CHARACTER]\models`. The file will contain `.nas`.
+3. In SA TOOLS, run `SplitShapeMotion.exe`, and give it the model and motion you located, it will create a new file containing all the faces.
+4. Edit the cutscene head model you found earlier to your liking, make sure the model is finalized before editing the set of faces.
+5. Open one of the faces extracted by splitShapeMotion in the Blender Addon, note what  the expression is so that you can reproduce it. When ready, replace the model with your modified cutscene head model, then *edit it by only moving vertices.* Once done, save the file.
+6. When all your models are done, drag and drop the folder containing all the faces into `BuildShapeMotion.exe`, it will create the new set inside the folder.
+7. Replace the original file with the built one, then build the mod using SAToolsHub
 
 # Final notes
 
