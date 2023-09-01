@@ -8,7 +8,7 @@ To-do: screenshots, new weld method, better cutscene head tutorial, light dash c
 
 **Requirements:**
 * SA TOOLS ([download](http://mm.reimuhakurei.net/SA%20Tools.7z))
-* Justin113D's SA Blender Addon ([download](https://github.com/Justin113D/BlenderSASupport), [guide](https://github.com/Justin113D/BlenderSASupport/wiki#how-to-create-model-mods-for-the-sonic-adventure-games))
+* Justin113D's SA Blender Addon ([download](https://github.com/X-Hax/SonicAdventureBlenderIO/releases/download/2.0/SonicAdventureBlenderIO.zip), [guide](https://x-hax.github.io/SonicAdventureBlenderIODocs/guides/asset_importing/))
 * A DLL Mod for welding ([[tutorial|Create-a-DLL-Mod]])
 
 # Getting character models
