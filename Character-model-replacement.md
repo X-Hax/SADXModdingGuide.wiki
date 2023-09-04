@@ -105,6 +105,7 @@ The game directly moves the vertices of a few character models to simulate wind 
 ```
 Patch "Disable Sonic Morph" Required
 write8 4937B0 0xC3
+write8 493500 0xC3
 
 Patch "Disable Tails Morph" Required
 write8 45B840 0xC3
