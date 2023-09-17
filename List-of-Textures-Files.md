@@ -1,4 +1,4 @@
-The following table lists all PVMs found in the game's `system` folder. For PVRs, see the second table below. 
+The following table lists all PVMs found in the game's `system` folder. **(For PVRs, see the second table below.)**
 
 Files listed as `(Dreamcast)` are not used in SADX. Files listed as `(DX)` are not used in the Dreamcast version.
 
@@ -678,6 +678,9 @@ Files listed as `(Dreamcast)` are not used in SADX. Files listed as `(DX)` are n
 | WING\_T                    | Grey Flicky \(Beta\)                                                             |
 | YOUGAN\_ANIM               | Red Mountain lava textures                                                       |
 | ZOU                        | Elephant \(Chao animal\)                                                         |
+
+______________________________________________________
+
 
 Below is a list of all individual PVR files in the game's system folder. Italicized items are not confirmed to be used ingame.
 
