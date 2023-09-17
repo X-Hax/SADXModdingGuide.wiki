@@ -38,8 +38,7 @@
 
 **[[Useful Lists]]**
 * **[[File Formats]]**
-* **[[List of PVM Files|List-of-PVMs]]**
-* **[[List of PVR Files|List-of-PVRs]]**
+* **[[List of Textures Files|List-of-Textures-Files]]**
 * **[[List of Character Actions]]**
 * **[[List of Character Animations]]**
 * **[[List of Character Motions]]**
