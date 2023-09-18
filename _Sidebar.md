@@ -50,6 +50,7 @@
    * **[[BANK4: Enemy Soundbanks|Enemy-Soundbanks]]**
    * **[[BANK5: Level Background Sounds|Level-Background-Sounds]]**
    * **[[BANK6: Player Gameplay Voices|Player-Gameplay-Voice-Soundbanks]]**
+* **[[List of Voices]]**
 * **[[List of Fish]]**
 
 ***
