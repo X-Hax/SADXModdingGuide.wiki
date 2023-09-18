@@ -5,7 +5,7 @@ In PC ports, voice files are located in the folders `SoundData\voice_us\wma` (En
 The contents of the table below were copied from the [Sonic Community Hacking Guide for SADX](http://info.sonicretro.org/SCHG:Sonic_Adventure/Sound_Editing/Voices) on Sonic Retro.                                                               
 [voices.xlsx](https://github.com/X-Hax/SADXModdingGuide/files/12644841/voices.xlsx)
 
-|File ID|File Name|Character|Contents|Notes|
+|File (.wma)|File (.adx)|Character|Contents|Notes|
 |-|-|-|-|-|
 |0000|adt_01_01_tk|Narrator|"Select a memory card."||
 |0001|adt_01_02_tk|Narrator|"Select a file."||
