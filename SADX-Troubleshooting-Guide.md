@@ -1,10 +1,6 @@
 This guide is meant to help beginner players get SADX working with mods. It addresses some of the common problems and errors related to game and mod installation.
 
 ## Common errors
-### SADX Mod Manager: "CHRMODELS.dll could not be found" with the Steam version
-![image](https://user-images.githubusercontent.com/23312549/163314956-6a72611d-2367-422c-93dd-597bd17596d4.png)
-
-The Mod Loader only works with the old version of SADX released in 2004. You cannot use mods with the Steam version of SADX. However, you can use the [SADX Mod Installer](https://sadxmodinstaller.unreliable.network) or [BetterSADX](https://steamcommunity.com/groups/BetterSADX) to turn the Steam version into the old 2004 version, which lets you use mods.
 
 ### Game doesn't start (no error message)
 1. In Windows Explorer, right click `sonic.exe` and select `Properties`. In the `Compatibility` tab, click `Change high DPI settings`. Tick `Override high DPI scaling behavior` at the bottom and select `Application` in the dropdown.
