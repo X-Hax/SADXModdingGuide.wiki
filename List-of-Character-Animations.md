@@ -574,7 +574,7 @@ There are 102 entries at `0x3C54880`, for 80 different motions in the DLL.<br>
 |68|63|Put down object (ground)|1.00|0.50|Once (4)|0|
 |69|62|Throw object (air)|1.00|0.50|Once (4)|18|
 |70|63|Put down object (air)|1.00|0.50|Once (4)|18|
-|71|22|Take object|1.00|1.00|Reverse (6)|0|
+|71|22|Put down object|1.00|1.00|Reverse (6)|0|
 |72|21|Ladder (up & down in code)|0.50|1.00|Manual (12)|72|
 |73|4|Spring flight (again)|1.00|0.25|Loop (3)|73|
 |74|69|Stand (?)|1.00|0.25|Loop (3)|74|
