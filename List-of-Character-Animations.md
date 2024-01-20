@@ -546,7 +546,7 @@ There are 102 entries at `0x3C54880`, for 80 different motions in the DLL.<br>
 |40|10|Walk in barrel|1.00|1.00|Loop (3)|40|
 |41|9|Put barrel (off)|1.00|1.00|Manual (12)|41|
 |42|29|Victory|0.50|1.00|Once -> stop (5)|42|
-|43|22|Hold object (start)|1.00|0.50|Once (4)|47|
+|43|22|Pick object|1.00|0.50|Once (4)|47|
 |44|18|Walk with object|1.00|0.50|Loop (3)|44|
 |45|23|Brake with object|1.00|0.50|Once (4)|47|
 |46|24|Brake turn with object|1.00|0.50|Once (4)|47|
