@@ -316,8 +316,8 @@ Not in this list: motions 84, 89, 90, 98 and 99 in the DLL are empty motions; 69
 |91|77|Monkey bars (stationary left)|0.25|0.25|Loop (3)|91|
 |92|76|Monkey bars (stationary right)|0.25|0.25|Loop (3)|92|
 |93|31|Ladder up|0.50|1.00|Manual (12)|93|
-|94|81|Ladder|0.50|1.00|Loop (3)|94|
-|95|11|Launch from cannon|1.00|0.25|Loop (3)|95|
+|94|81|Launch from cannon|0.50|1.00|Loop (3)|94|
+|95|11|Spring flight (?)|1.00|0.25|Loop (3)|95|
 |96|79|Stand again (?)|1.00|0.25|Loop (3)|96|
 |97|74|Look Around again (?)|1.00|0.12|Once (4)|98|
 |98|75|Grab stationary again (?)|1.00|0.12|Loop (3)|98|
