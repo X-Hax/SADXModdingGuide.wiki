@@ -455,8 +455,8 @@ Slot 9 in the dll is an empty animation; several other animations are not in thi
 |87|12|Standing with object -> Shaking object|0.50|0.50|Once (4)|88|
 |88|13|Shaking object|0.50|0.50|Loop (3)|88|
 |89|14|Shaking object -> Standing with object|0.50|0.50|Once (4)|74|
-|90|72|Grab Tree (start) again|1.00|0.50|Once (4)|91|
-|91|73|Hold Tree (loop) again|1.00|0.50|Loop (3)|91|
+|90|72|Grab Tree (start)|1.00|0.50|Once (4)|91|
+|91|73|Hold Tree (loop)|1.00|0.50|Loop (3)|91|
 |92|18|Jumping with object|1.00|0.50|Loop (3)|92|
 |93|19|Jumping with object -> falling|1.00|0.50|Once (4)|94|
 |94|20|Falling with object|1.00|0.50|Loop (3)|94|
@@ -560,7 +560,7 @@ There are 102 entries at `0x3C54880`, for 80 different motions in the DLL.<br>
 |54|4|Spring flight (again)|1.00|0.50|Once (4)|16|
 |55|66|Hang from hook|0.50|0.50|Loop (3)|55|
 |56|61|Pull|1.00|0.50|Loop (3)|56|
-|57|55|Hold tree|0.50|0.50|Loop (3)|57|
+|57|55|Shake tree|0.50|0.50|Loop (3)|57|
 |58|11|Shake object/chao (start)|0.50|0.50|Once (4)|59|
 |59|12|Shake object/chao|0.50|0.50|Loop (3)|59|
 |60|13|Shake object/chao (stop)|0.50|0.50|Once (4)|47|
