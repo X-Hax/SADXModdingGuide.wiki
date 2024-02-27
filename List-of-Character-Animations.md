@@ -455,8 +455,8 @@ Slot 9 in the dll is an empty animation; several other animations are not in thi
 |87|12|Standing with object -> Shaking object|0.50|0.50|Once (4)|88|
 |88|13|Shaking object|0.50|0.50|Loop (3)|88|
 |89|14|Shaking object -> Standing with object|0.50|0.50|Once (4)|74|
-|90|72|Push (start) again|1.00|0.50|Once (4)|91|
-|91|73|Push (loop) again|1.00|0.50|Loop (3)|91|
+|90|72|Grab Tree (start) again|1.00|0.50|Once (4)|91|
+|91|73|Hold Tree (loop) again|1.00|0.50|Loop (3)|91|
 |92|18|Jumping with object|1.00|0.50|Loop (3)|92|
 |93|19|Jumping with object -> falling|1.00|0.50|Once (4)|94|
 |94|20|Falling with object|1.00|0.50|Loop (3)|94|
