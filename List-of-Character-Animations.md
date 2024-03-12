@@ -525,7 +525,7 @@ There are 102 entries at `0x3C54880`, for 80 different motions in the DLL.<br>
 |19|69|Stand|1.00|1.00|Once (4)|0|
 |20|56|Brake|1.00|0.25|Once (4)|0|
 |21|57|Brake turn|1.00|1.00|Once (4)|0|
-|22|64|Hold|3.00|0.12|Once (4)|23|
+|22|64|Begin Push|3.00|0.12|Once (4)|23|
 |23|37|Push|1.00|0.25|Loop (3)|23|
 |24|33|Hurt|1.00|0.25|Loop (3)|24|
 |25|34|Hurt recover|1.00|0.25|Once (4)|0|
