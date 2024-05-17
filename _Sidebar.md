@@ -6,6 +6,7 @@
 
 **[[Setting up a mod|Set-up-your-mod]]**
 * **[[Set up automatic updates]]**
+* **[[Set up Mod Config]]**
 * **[[File Replacement|Basic-File-Replacement]]**
    * **[[Texture Pack Replacement]]**
    * **[[Sound Effect Replacement]]**
