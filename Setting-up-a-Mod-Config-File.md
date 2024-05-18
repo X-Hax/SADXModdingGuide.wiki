@@ -135,7 +135,7 @@ Once it's done you will need to make your code read the ini file that the Mod Lo
 
 **Easy method:**
 
-1. Copy `IniFile.hpp`, `IniFile.cpp`, `Utils.h`, `TextConv.hpp` and `TextConv.cpp` in your project folder.
+1. Copy `IniFile.hpp`, `IniFile.cpp`, `Utils.hpp`, `TextConv.hpp` and `TextConv.cpp` in your project folder.
 2. Move the two cpp files next to your other source files in Visual Studio.
 3. If you have `pch.h` instead of `stdafx.h`, rename the `stdafx.h` includes in IniFile.cpp and TextConv.cpp to `pch.h`.
 4. [Remove security warnings](https://docs.microsoft.com/en-us/cpp/error-messages/compiler-warnings/compiler-warning-level-3-c4996?view=msvc-170) (or resolve them.)
