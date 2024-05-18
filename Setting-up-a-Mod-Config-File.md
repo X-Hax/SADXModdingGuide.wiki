@@ -90,8 +90,8 @@ These groups hold different properties for configuration, most commonly they are
 - `Property` is where you actually define a configuration item.
   - `name` is the name of the property. These are reserved under `IncludeDirX` (where X is a number) for codeless configurations. X refers to the index of your folder in the `Include Directories` list. These start at 0, so the first folder in your `Include Directories` would be `IncludeDir0`.
   - `display` is what is displayed in the Configuration menu for the property. If one is not set, this will default to the `name`. It's **highly recommended** to set a `display` value.
-  - `type` is what the property actually is. In the example, both are set to `enum` types, but you can also use a `bool` type which will display as checkbox.
-  - `defaultvalue` is what the default option should be. In most cases, this would be the first listing in an `enum` or would be `True` if using a `bool` type.
+  - `type` is what the property actually is. In the example, both are set to `enum` types.
+  - `defaultvalue` is what the default option should be. In most cases, this would be the first listing in an `enum`.
   - `HelpText` is an element nested within a `Property`. These are essentially descriptions of what the property does.
 
 #### Enum Groups
