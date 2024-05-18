@@ -14,7 +14,7 @@ For this example, we will implement **two different options with multiple choice
 
 First of all, you need to open the SAModManager, **select your mod, right click -> Edit Mod**.
 
-Once the edit window shows up, scroll down to the field `Include Directories`. This is what we want to edit. If you don't see it, make sure you're Mod Manager is version 1.2.9 or higher. The Mod Config uses comma (`,`) separated strings to set the **default** directories that will be used for EACH of the different options. Please note that you can have spaces to help distinguish the options when writing them. These will automatically be trimmed when saving.
+Once the edit window shows up, scroll down to the field `Include Directories`. This is what we want to edit. If you don't see it, make sure your Mod Manager is version 1.2.9 or higher. The Mod Config uses comma (`,`) separated strings to set the **default** directories that will be used for EACH of the different options. Please note that you can have spaces to help distinguish the options when writing them. These will automatically be trimmed when saving.
 
 ![SAModManager_2024-05-17_18-29-40](https://github.com/X-Hax/SADXModdingGuide/assets/50106301/cf5c2d5e-1d4b-4c91-ab6a-077a8a14e2f4)
 
