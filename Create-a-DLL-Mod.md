@@ -57,7 +57,7 @@ In Visual Studio, add a new cpp file in the "Source Files" filter.
 
 Name it whatever you want, and then put the code below. 
 
-```
+```c
 #include "pch.h"
 // or #include "stdafx.h" for previous Visual Studio versions
 
