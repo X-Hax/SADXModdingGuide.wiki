@@ -127,7 +127,7 @@ Additionally, more elements that you can implement in your XML file:
 * `maxvalue`: the maximum value for integer/float property values.
 * `alwaysinclude`: whether the property should be written in the ini if it's using the default value. 
 
-First, you will have to set up a DLL Mod(https://github.com/X-Hax/SADXModdingGuide/wiki/Create-a-DLL-Mod) if you haven't already. 
+First, you will have to set up a [DLL Mod](https://github.com/X-Hax/SADXModdingGuide/wiki/Create-a-DLL-Mod) if you haven't already. 
 
 Once it's done you will need to make your code read the ini file that the Mod Loader will yield, you can use the IniFile class that MainMemory wrote in [mod-manager-common](https://github.com/sonicretro/mod-loader-common).
 
