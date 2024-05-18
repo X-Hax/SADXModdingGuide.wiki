@@ -45,7 +45,7 @@ With the mod files setup, the last step is creating the ConfigSchema (XML) file 
 
 ## Creating a Configuration Schema (XML) File
 
-In the root of your mod's folder (were `mod.ini` is), create a new file called `configschema.xml`. You can use the following base to create your configuration schema:
+In the root of your mod's folder (where `mod.ini` is), create a new file called `configschema.xml`. You can use the following base to create your configuration schema:
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
@@ -82,7 +82,7 @@ This xml file will make the config option in the Mod Manager like this:
 Let's break all of these down:
 
 #### Property Groups
-These groups hold different properties for configuration, most commonly they are `bool` properties, but they can also be `int`, `string`, `enum`, and `float`. Only `bool` and `enum` will be covered in this section.
+These groups hold different properties for configuration, most commonly they are `bool` properties, but they can also be `int`, `string`, `enum`, and `float`. For codeless configuration mods, **only** `enum` types can be used, and that is what we will be going over in this section.
 - `Groups` is the main array needed for storing property groups. These do not have additional groups.
 - `Group` is a grouping of properties. You can have several of these within a `Groups` array.
   - `name` is what will be saved to the config.ini file as the Group Header. You can use any name here.
@@ -90,7 +90,7 @@ These groups hold different properties for configuration, most commonly they are
 - `Property` is where you actually define a configuration item.
   - `name` is the name of the property. These are reserved under `IncludeDirX` (where X is a number) for codeless configurations. X refers to the index of your folder in the `Include Directories` list. These start at 0, so the first folder in your `Include Directories` would be `IncludeDir0`.
   - `display` is what is displayed in the Configuration menu for the property. If one is not set, this will default to the `name`. It's **highly recommended** to set a `display` value.
-  - `type` is what the property actually is. In the example, both are set to `enum` types.
+  - `type` is what the property actually is.
   - `defaultvalue` is what the default option should be. In most cases, this would be the first listing in an `enum`.
   - `HelpText` is an element nested within a `Property`. These are essentially descriptions of what the property does.
 
@@ -99,7 +99,8 @@ These groups hold different properties for configuration, most commonly they are
 - `Enum` is the group where you can create an enum. In the example, `MusicE` and `skinE` are called by their name in the respective `Properties` that utilize them.
   - `name` is how the enum is referenced by a `Property`.
 - `EnumMembers`
-  - `name` is what is actually written to the `config.ini` file. These **MUST** match any subfolder names you create. 
+  - `name` is what is actually written to the `config.ini` file. These **MUST** match any subfolder names you create if you want swappable options. 
+    - If you only want to have an Enable / Disable system as mentioned earlier, you can have one of the `EnumMembers` as an invalid name for a folder. When users select an option that doesn't have a corresponding folder, the Mod Loader will not load anything from that folder. e.g., if you add an option named `Disabled` to the `EnumMembers`, when selected, it will not load any `Include Directories` folders as none have that name.
   - `display` will be what is displayed in the dropdown box for enum selection in the property over the `name` property if it's set. These are great for making things read better to the user.  
 
 With all of this in mind, you should be ready to make your own configuration for your own mod. You can always work from the example as a base, and play around with the values to get a better understanding of how it all works.
