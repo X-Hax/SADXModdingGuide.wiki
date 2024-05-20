@@ -52,10 +52,10 @@ In the root of your mod's folder (where `mod.ini` is), create a new file called 
 <ConfigSchema xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://www.sonicretro.org">
 	<Groups>
 		<Group name="General">
-			<Property name="IncludeDir0" type="MusicE" display="Music Style" defaultvalue="0">
+			<Property name="IncludeDir0" type="MusicE" display="Music Style" defaultvalue="Superstars">
 				<HelpText>Pick the music style.</HelpText>
 			</Property>
-			<Property name="IncludeDir1" type="skinE" display="Skin Style" defaultvalue="0">
+			<Property name="IncludeDir1" type="skinE" display="Skin Style" defaultvalue="Klonoa">
 				<HelpText>Pick the skin style.</HelpText>
 			</Property>
 		</Group>
@@ -91,7 +91,7 @@ These groups hold different properties for configuration, most commonly they are
   - `name` is the name of the property. These are reserved under `IncludeDirX` (where X is a number) for codeless configurations. X refers to the index of your folder in the `Include Directories` list. These start at 0, so the first folder in your `Include Directories` would be `IncludeDir0`.
   - `display` is what is displayed in the Configuration menu for the property. If one is not set, this will default to the `name`. It's **highly recommended** to set a `display` value.
   - `type` is what the property actually is.
-  - `defaultvalue` is what the default option should be. In most cases, this would be the first listing in an `enum`.
+  - `defaultvalue` is what the default option should be. In most cases, this would be the first listing in an `enum`, but it can be any entry. It **must** match the `EnumMember`'s name.
   - `HelpText` is an element nested within a `Property`. These are essentially descriptions of what the property does.
 
 #### Enum Groups
