@@ -123,7 +123,7 @@ If you want more possibilities than just basic file replacement, it is possible 
 
 The configschema file has a lot more features that can be combined with a DLL mod, we used enum for basic replacement, but if you use code you can use string, float, int, bool etc. 
 
-Additionally, more elements that you can implement in your XML file:
+Additionally, more elements that you can implement in your XML file in the `<Property>` part:
 * `minvalue`: the minimum value for integer/float property values.
 * `maxvalue`: the maximum value for integer/float property values.
 * `alwaysinclude`: whether the property should be written in the ini if it's using the default value. 
