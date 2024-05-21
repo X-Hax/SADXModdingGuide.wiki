@@ -125,7 +125,7 @@ If your options don't work in game, please check the following steps:
 
 ![ModIniWrong](https://github.com/X-Hax/SADXModdingGuide/assets/50106301/dfaf9405-2625-4ff3-8f3a-577a20b0070b)
 
-3) Make sure your Enums name matches your subfolders name.
+3) Make sure your `Enums name` matches your subfolders name.
 
 ![3](https://github.com/X-Hax/SADXModdingGuide/assets/50106301/7762b836-821c-44b4-8a0b-29924a3d639c)
 
