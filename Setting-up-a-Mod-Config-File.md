@@ -113,7 +113,23 @@ One final note: while testing your mod configuration, you will notice that a `co
 
 Hopefully you have enough information from this guide to make basic options without needing to learn how to create a DLL mod. 
 
-Feel free to join the x-hax server if you need any help!
+## Troubleshooting your Mod Config
+
+If your options don't work in game, please check the following steps:
+
+1) Make sure each of your `Property Name` uses `IncludeDirX`, this is mandatory for your config to work.
+
+![config](https://github.com/X-Hax/SADXModdingGuide/assets/50106301/62c9f643-4f60-4045-aecc-21fb933a74a1)
+
+2) Check if `mod.ini` is referencing your current enabled options (It should always do it automatically when you swap Config in the Manager.)
+
+![ModIniWrong](https://github.com/X-Hax/SADXModdingGuide/assets/50106301/dfaf9405-2625-4ff3-8f3a-577a20b0070b)
+
+3) Make sure your Enums name matches your subfolders name.
+
+![3](https://github.com/X-Hax/SADXModdingGuide/assets/50106301/7762b836-821c-44b4-8a0b-29924a3d639c)
+
+Feel free to join the X-Hax Discord Server if you need any help!
 
 ---
 
