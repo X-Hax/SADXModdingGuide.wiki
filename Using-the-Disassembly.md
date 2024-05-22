@@ -134,9 +134,9 @@ Let's find out how to find an address/function.
 
 For this part, you will need Cheat Engine. Not to cheat no, but to do some research, this is a very powerful tool when it comes to that.
 
-Once you have it, open Cheat Engine, then open SADX Mod Loader. Use test spawn to boot on Emerald Coast Act 1.
+Once you have it, open Cheat Engine, then open SA Mod Manager (previously SADX Mod Manager) and use Test Spawn to boot on Emerald Coast Act 1.
 
-![image](https://user-images.githubusercontent.com/50106301/210169706-54f747f2-b2dd-4bb7-8258-0fbf9415a0a2.png)
+![image](https://github.com/X-Hax/SADXModdingGuide/assets/50106301/79331bb9-98ed-47a1-8305-2f0e46561506)
 
 Once SADX is open, go back to Cheat Engine and do "File -> Open Process" and pick sonic.exe (Sonic Adventure)
 
