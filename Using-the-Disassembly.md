@@ -25,8 +25,10 @@
 When it comes to making DLL mods, you will often have to use the disassembly of the game. Sometimes to take a look at how the game does something, sometimes to get an address to edit the game code, or even just to mess around. Although nowadays most game use C++, both Adventure games were coded in C since it was pretty common for early 3D game to do that.
 
 In this guide, we will learn the basic of how to explore the disasembly of the game with some tips here and there. This tutorial assume you already have some basic knowledge in C, so you could at least understand a bit how that works. If you don't, please use Google and learn the basic first; at least variable, functions, conditions, array and loop. 
-No need to be a programmer or a pro at all btw, just try to get the main idea of those things I listed.
+No need to be a programmer or a pro at all, just try to get the main idea of those things I listed.
 Just for reference, my first mod was the SADX Randomizer and I had basically 0 knowledge in C. So yeah, if I can do it, you can do it.
+
+Worth to specify, this guide was made with SADX in mind, but the same logic applies for SA2.
 
 ## What is the disassembly?
 
