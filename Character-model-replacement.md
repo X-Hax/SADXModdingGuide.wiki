@@ -119,6 +119,8 @@ write8 485F40 0xC3
 
 Patch "Disable Big Morph" Required
 write8 48C720 0xC3
+write8 491325 0xC3
+write8 491355 0xC3
 ```
 
 ## Disabling cutscene head
