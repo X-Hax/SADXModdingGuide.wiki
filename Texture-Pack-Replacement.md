@@ -6,7 +6,7 @@ Texture edits are the easiest mods to make. They usually don’t require custom 
 * [PVR Viewer tool](https://segaretro.org/PVR_Viewer) and Adobe Photoshop with the [PVR Plugin](https://sf94.reimuhakurei.net/sa1/tools/pvrtex.8bi) for the **PVR** file format.
 * (Optional) the [oxipng](https://github.com/shssoichiro/oxipng/releases) tool to optimize PNG textures
 
-Of course, you also need to know where the texture you want to edit is located. Use [[this page|list-of-pvms]] to locate the PVM archive with the textures you need to edit.
+Of course, you also need to know where the texture you want to edit is located. Use [[this page|List-of-Textures-Files]] to locate the PVM archive with the textures you need to edit.
 
 # Understanding textures
 
