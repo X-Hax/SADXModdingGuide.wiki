@@ -57,7 +57,7 @@ Below you will find the current documentation on cameras used within SADX. This 
 ## Camera Entry
 Camera data can be found inside of the CAM binary files. These files follow the same naming scheme found with SET files. The first two digits are the stage, second two are the act, and the letter at the end is the character.
 
-The files are formatted similarly to SET files as well. Each entry in the file is 0x40 (96) bytes. A "null" cam object is stored initially which indicates the number of cameras inside of the file. The number is stored as an Integer while the rest of the entry is empty.
+The files are formatted similarly to SET files as well. Each entry in the file is 0x40 (64) bytes. A "null" cam object is stored initially which indicates the number of cameras inside of the file. The number is stored as an Integer while the rest of the entry is empty.
 
 The actual camera entries are formatted as follows. Each section is explained more in depth later. 
 | Address | Name        | Data Type        | Description                                                    |
