@@ -15,6 +15,7 @@ Italics indicate that the program is part of the [SA Tools](https://github.com/s
 | NB                      | Models+animations binary                                                                              | _Split_, _NBTool_                                                                    |
 | PB                      | Dreamcast texture archive (headerless)                                                                | _ArchiveTool_                                                                |
 | MLT                     | Dreamcast soundbank                                                                                   | _MLTExtract_                                                                |
+| DAT                     | SADX PC soundbank                                                                                      | _SADXSndSharp_                                                                |
 | DLL                     | Binaries containing models for characters, Adventure Fields, Chaos 0 and the Mystic Ruins Chao garden | _SA Tools Hub_, _Split_, _SAMDL_                                                   |
 
 
