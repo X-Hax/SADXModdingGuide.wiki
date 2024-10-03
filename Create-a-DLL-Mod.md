@@ -33,8 +33,8 @@ Navigate to the location you've chose for the project.
 
 The Mod Loader includes contain the location of a lot of SADX functions and variables.
 
-1. Open the `programming` folder that is shipped with the [Mod Loader](http://mm.reimuhakurei.net/sadxmods/SADXModLoader.7z).
-2. Copy the files into your *project folder* <br> _Note that only the files in the screenshots are necessary, the rest is optional._
+1. Download the [programming folder here](https://mm.reimuhakurei.net/sadxmods/Programming.7z).
+2. Copy and extract the files into your *project folder* <br> _Note that only the files in the screenshots are necessary, the rest is optional._
 
 ![Screenshot of the necessary include files](https://user-images.githubusercontent.com/32032763/85241482-43fe5400-b43c-11ea-8493-9d2d2ad5583a.jpg)
 
