@@ -1,4 +1,4 @@
-If the Mod Loader is enabled, you can launch `sonic.exe` with the following commands.
+If the Mod Loader is enabled, you can launch `sonic.exe` with the following command line parameters.
 
 ## Level commands
 
