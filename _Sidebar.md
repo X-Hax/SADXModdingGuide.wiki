@@ -38,7 +38,7 @@
 
 **[[Useful Lists]]**
 * **[[File Formats]]**
-* **[[List of Textures Files|List-of-Textures-Files]]**
+* **[[List of Texture Files|List-of-Texture-Files]]**
 * **[[List of Character Actions]]**
 * **[[List of Character Animations]]**
 * **[[List of Character Motions]]**
