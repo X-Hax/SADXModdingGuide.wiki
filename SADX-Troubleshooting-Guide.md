@@ -3,16 +3,7 @@ This guide is meant to help beginner players get SADX working with mods. It addr
 ## Common errors
 
 ### Game doesn't start (no error message)
-1. In Windows Explorer, right click `sonic.exe` and select `Properties`. In the `Compatibility` tab, click `Change high DPI settings`. Tick `Override high DPI scaling behavior` at the bottom and select `Application` in the dropdown.
-
-![image](https://user-images.githubusercontent.com/23312549/163316092-9ee96825-e85f-47e7-8411-1e8c0da35514.png)
-
-To avoid this issue in the future, use the [SADX Mod Installer](https://sadxmodinstaller.unreliable.network), which patches the game to not require this workaround.
-
-2. If the above fix doesn't help, see if you have the file `dsound.dll` in your SADX folder. This is a DirectSound wrapper used by the Sound Overhaul mod. Try renaming this file to something else.
-
-
-3. If you have multiple monitors, try changing the Screen in SADX Mod Manager's Display tab.
+If you have multiple monitors, try changing the Screen in SADX Mod Manager's Display tab.
 
 ### "Windows Media Player 9 is not installed" error
 SADX relies on Windows Media Player components, which are missing in some versions of Windows. To install Windows Media features on Windows 10, do the following:
@@ -42,13 +33,13 @@ If you can't find them, use the [SADX Mod Installer](https://sadxmodinstaller.un
 
 2. Make sure music and voices are enabled in SADX Mod Manager. In the Sound tab, make sure Music Volume and Voice Volume are not 0 and `Enable Music` is checked. In the Codes tab, make sure `Disable Music` and `Disable Voices` are unchecked.
 
-3. Click the volume icon in Windows' system tray and check if the sound is going through the correct output device. If you have multiple output devices and don't know which one is correct, try switching between them. For most cases, it should be Speakers or Headphones, or the model of your monitor if it has built-in speakers. Don't select S/PDIF or Optical if you aren't sure you're using it.
+3. Click the volume icon in Windows system tray and check if the sound is going through the correct output device. If you have multiple output devices and don't know which one is correct, try switching between them. For most cases, it should be Speakers or Headphones, or the model of your monitor if it has built-in speakers. Don't select S/PDIF or Optical if you aren't sure you're using it.
 
 ### Missing sound effects
 
 1. Check if your game has sound effect files. There should be `DAT` files in `Sonic Adventure DX\SoundData\SE` or in `Sonic Adventure DX\system\sounddata\se`. If they are missing, you need to reinstall the game or copy these files manually from the original game's CD 2. If you have the Steam version, reinstall it and use the SADX Mod Installer.
 
-2. Click the volume icon in Windows' system tray and check if the sound is going through the correct output device. If you have multiple output devices and don't know which one is correct, try switching between them. For most cases, it should be Speakers or Headphones, or the model of your monitor if it has built-in speakers. Don't select S/PDIF or Optical if you aren't using it.
+2. Click the volume icon in Windows system tray and check if the sound is going through the correct output device. If you have multiple output devices and don't know which one is correct, try switching between them. For most cases, it should be Speakers or Headphones, or the model of your monitor if it has built-in speakers. Don't select S/PDIF or Optical if you aren't using it.
 
 3. Look for the file `dsound.dll` in your SADX folder. Try renaming this file to something else and see if sound effects come back.
 
