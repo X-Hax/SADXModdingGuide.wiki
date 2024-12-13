@@ -2,7 +2,7 @@ The following table lists all PVMs found in the game's `system` folder. **(For P
 
 Files listed as `(Dreamcast)` are not used in SADX. Files listed as `(DX)` are not used in the Dreamcast version.
 
-| PVM file name              | Description                                                                      |TWINKLE01
+| PVM file name              | Description                                                                      |
 |----------------------------|----------------------------------------------------------------------------------|
 | A\_HEAD                    | Unused / Amy's talking head (used textures are in AMY_EGGROBO)                   |
 | A\_MASTER                  | Unused / Amy body (used textures are in AMY_EGGROBO)                             |
