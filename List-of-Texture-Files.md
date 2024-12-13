@@ -2,7 +2,7 @@ The following table lists all PVMs found in the game's `system` folder. **(For P
 
 Files listed as `(Dreamcast)` are not used in SADX. Files listed as `(DX)` are not used in the Dreamcast version.
 
-| PVM file name              | Description                                                                      |
+| PVM file name              | Description                                                                      |TWINKLE01
 |----------------------------|----------------------------------------------------------------------------------|
 | A\_HEAD                    | Unused / Amy's talking head (used textures are in AMY_EGGROBO)                   |
 | A\_MASTER                  | Unused / Amy body (used textures are in AMY_EGGROBO)                             |
@@ -651,9 +651,9 @@ Files listed as `(Dreamcast)` are not used in SADX. Files listed as `(DX)` are n
 | TUTOMSG\_TAILS\_G          | German Tails tutorial texts                                                      |
 | TUTOMSG\_TAILS\_S          | Spanish Tails tutorial texts                                                     |
 | TVSETTING                  | TV 50\-60 hz test screen \(Dreamcast\)                                           |
-| TWINKLE01                  | Act 1 \(Sonic\)                                                                  |
-| TWINKLE02                  | Act 2 \(Sonic, Amy, Big\)                                                        |
-| TWINKLE03                  | Act 3 \(Amy\)                                                                    |
+| TWINKLE01                  | Twinkle Park Act 1 \(Sonic\)                                                     |
+| TWINKLE02                  | Twinkle Park Act 2 \(Sonic, Amy, Big\)                                           |
+| TWINKLE03                  | Twinkle Park Act 3 \(Amy\)                                                       |
 | TX\_CHNAM                  | Japanese character names for the emblem results screen \(bottom\)                |
 | TX\_CHNAM\_E               | English character names for the emblem results screen \(bottom\)                 |
 | UNAGI                      | Fish                                                                             |
