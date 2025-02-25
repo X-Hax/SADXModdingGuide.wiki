@@ -59,7 +59,18 @@ If you can't find them, use the [SADX Mod Installer](https://sadxmodinstaller.un
 ![image](https://user-images.githubusercontent.com/23312549/163322364-7908897b-f9d4-4a8c-afe3-7f672c402f90.png)
 
 There are several things that can cause this error:
-- The required Visual C++ runtimes are missing. Most mods are compiled with Visual Studio 2015-2022, so you need [this runtime](https://aka.ms/vs/17/release/vc_redist.x86.exe) to load them. Older mods may be compiled with Visual Studio 2013 or 2012. There is a list of runtimes with download links on [this page](https://docs.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170). **You need the x86 version of each runtime.**
+- The required Visual C++ runtimes are missing. Most mods are compiled with Visual Studio 2015-2022, so you need [this runtime](https://aka.ms/vs/17/release/vc_redist.x86.exe) to load them. Older mods may be compiled with Visual Studio 2013 or 2012. Download and install all of the runtimes using the links below:
+
+[2010 SP1](https://download.microsoft.com/download/C/6/D/C6D0FD4E-9E53-4897-9B91-836EBA2AACD3/vcredist_x86.exe)
+
+[2012 Update 4](https://download.microsoft.com/download/1/6/B/16B06F60-3B20-4FF2-B699-5E9B7962F9AE/VSU_4/vcredist_x86.exe)
+
+[2013 Update 5 + AVX fix](http://download.microsoft.com/download/0/5/6/056dcda9-d667-4e27-8001-8a0c6971d6b1/vcredist_x86.exe)
+
+[2015-2022](https://aka.ms/vs/17/release/vc_redist.x86.exe)
+
+Alternatively, there is a list of runtimes with download links on [this page](https://docs.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170). **You need the x86 version of each runtime.**
+
 
 
 - DirectX 9.0c end-user runtime is missing. You can download it [here](https://www.microsoft.com/en-us/download/details.aspx?id=8109).
