@@ -1,5 +1,5 @@
-*This tutorial is WIP.<br>
-To-do: screenshots, new weld method, better cutscene head tutorial, light dash color hack might be possible without dll.*
+> [!WARNING]
+> This guide is partially outdated, newer options for welds and cutscene faces are not covered yet. The new [mod template](https://github.com/X-Hax/SADXWeightedCharacters) that allows you to make weighted models, and thus skip welds, is also not covered here.
 
 # Introduction
 <p align=justify>Proper character replacement in Sonic Adventure DX <b>will require some effort</b>. Being an early Dreamcast title, the game does not support skinned / weighted models, this means that characters are made of dozens of different model parts. The leg/arm/shoe parts only appear connected because the game <b>welds</b> them together every frame. This welding process is what makes character replacement difficult, and why almost every mod "cheat" by not replacing the leg/arm models, or by merging the shoes into one object (that can hence no longer bends.)</p>
@@ -8,7 +8,7 @@ To-do: screenshots, new weld method, better cutscene head tutorial, light dash c
 
 **Requirements:**
 * SA TOOLS ([download](http://mm.reimuhakurei.net/SA%20Tools.7z))
-* Justin113D's SA Blender Addon ([download](https://github.com/X-Hax/SonicAdventureBlenderIO/releases/download/2.0/SonicAdventureBlenderIO.zip), [guide](https://x-hax.github.io/SonicAdventureBlenderIODocs/guides/asset_importing/))
+* Justin113D's SA Blender Addon ([download](https://x-hax.github.io/SonicAdventureBlenderIO/guides/installation/))
 * A DLL Mod for welding ([[tutorial|Create-a-DLL-Mod]])
 
 # Getting character models
@@ -27,7 +27,7 @@ Since we're editing character models, we will need to edit most .sa1mdl files
 
 # Editing character models
 
-I strongly recommend you edit models using Blender and the SA Addon. It allows you to open `.sa1mdl` files directly in blender and save them as such. It also makes editing faster as you don't need to extract each part into .obj and import them manually in SAMDL. Just import in the blender, edit, export back. You also loose less information with only one conversion.
+We recommend to edit models using Blender and the SA Addon. It allows you to import and export `.sa1mdl` files directly in blender. It also makes editing faster as you don't need to extract each part into .obj and import them manually in SAMDL. Just import in Blender, edit, export back. You also loose less information with only one conversion.
 
 ## Main model
 
@@ -35,7 +35,7 @@ Find the main model, it usually contains "kihonXX", for example sonic's main mod
 
 Note that the game often has copies of several models to be used for morphing and other stuff. For example, every character has a duplicate head (`sonic_z`, `tails_head_z`...) which you will need to replace with the head from your main model, unmodified. Click [here](http://info.sonicretro.org/SCHG:Sonic_Adventure_DX:_PC/CHRMODELS.DLL) for a list of what all the models are for.
 
-Please follow the [addon guide](https://github.com/Justin113D/BlenderSASupport/wiki/Ripping-models#importing-a-model-or-stage) to import the model, its textures, and eventually animations.
+Please follow the [addon guide](https://x-hax.github.io/SonicAdventureBlenderIO/guides/asset_importing/) to import the model, its textures, and eventually animations.
 
 You can now edit the main model, the morph target models and all additional models to your liking. [Here's an example of how to replace a mesh on Blender.](https://gamebanana.com/tuts/14718)
 
