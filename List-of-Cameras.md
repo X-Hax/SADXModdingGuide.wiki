@@ -534,7 +534,6 @@ Below is a more in-depth look at the different Camera Modes that are used in the
 ## AVOID
 * Description: Change the Camera's mode based on the avoid flag currently set. Examples of this can be found in Casinopolis being used for doorways. 
 * **Parameters are not used.**
-* **Not used by the base game cam files.**
 
 ## EDITOR
 * Description: This originally would have been used for editing the camera's data, but the functionality for it was stripped out. It crashes the game now.
