@@ -49,7 +49,7 @@ Thankfully SADX had years of research already and thanks to some awesome modders
 - IDA Pro 7.5 or more (you can easily find that on Google or a certain Discord.)
 - [SADX Disassembly]( http://sf94.reimuhakurei.net/share/sonic.7z)
 - Some basic C knowledge
-- [Cheat Engine](https://github.com/cheat-engine/cheat-engine/releases/download/7.3/CheatEngine73.exe) and [SADX Cheat Engine Table](https://cdn.discordapp.com/attachments/446023672147345420/1010655062814642196/sonic.CT) (if you want to learn how to find addresses)
+- [Cheat Engine](https://github.com/cheat-engine/cheat-engine/releases/download/7.3/CheatEngine73.exe) and [SADX Cheat Engine Table](https://www.codenamegamma.com/mods/Sonic%20Adventure%20DX%20-%20Ultimate%20Cheat%20Table%20V1.1/68218969_attachment_158087096_SADX-UltimateCheatTableR11.zip) (if you want to learn how to find addresses)
 - A brain? And a lot of patience.
 
 
